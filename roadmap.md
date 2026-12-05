@@ -41,3 +41,7 @@
 - [x] Check office identity against the managed Google listing and add local areas plus Chennai/Kochi port references.
 - [x] Link the citations page from service templates and include it in the sitemap.
 - [x] Verify service-to-citations navigation, office details and mobile layout (22 tests pass; four service links and WhatsApp checked; no runtime errors or mobile overflow).
+
+# Citation SEO & AEO (5 Dec 2026)
+- [x] Strengthen the existing citation page with useful local answers, consistent business identity and service references.
+- [x] Align AI-readable references and verify page navigation, contact destinations and structured data (14 tests passed; desktop/mobile checked; external WhatsApp delivery not tested).

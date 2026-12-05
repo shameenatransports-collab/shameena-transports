@@ -8,3 +8,4 @@
 - Recover external PRs as reviewed file changes in the current checkout, preserving analytics and managed configuration; close superseded PRs only after local verification and a recovery commit.
 - Keep retired URL aliases in the shared fallback redirect resolver, not as advertised page routes; this preserves old links while keeping the preview page list and sitemap focused on current pages.
 - Share office identity through the local-content module and citation areas through the local-citations catalogue; service links and the citations page must not drift or imply additional branches.
+- Keep citation answers and business structured data in the local-citations catalogue; publish only first-party facts and verified profile URLs, never directory search links as identity endorsements.
