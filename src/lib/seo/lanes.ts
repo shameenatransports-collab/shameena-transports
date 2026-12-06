@@ -27,6 +27,33 @@ export const INDUSTRIES = [
   { slug: "packed-goods", name: "Bagged & Packed Goods", cargo: "Bagged grain, feed, sacks and packed commercial cartons", vehicle: "truck", preparation: "Bag or carton count, weight, commodity compatibility and weather-protection needs" },
 ] as const;
 export const laneUrl = (destination: string, vehicle?: string) => `${LANES_HUB_PATH}/${destination}${vehicle ? `/${vehicle}` : ""}`;
+
+export const INDUSTRY_GUIDES: Record<string, { keywords: string[]; checks: string[]; faqs: { q: string; a: string }[] }> = {
+  "engineering-pumps": {
+    keywords: ["pump and motor transport coimbatore", "engineering goods lorry coimbatore", "crated machinery transport coimbatore"],
+    checks: ["Provide a packing list with dimensions and weight for each pump, motor or machine crate.", "Identify fragile projections, lifting points and whether the cargo can be stacked.", "Confirm forklift or crane capacity and access at both factory gates. Loading equipment is not automatically included."],
+    faqs: [
+      { q: "Can I book a lorry for pumps and motors from Coimbatore?", a: "Send crate counts, dimensions, weight per piece and both address pins. Our Podanur office checks a suitable lorry, truck or trailer for the actual load; a vehicle is confirmed only after review." },
+      { q: "What is needed for textile machinery or engineering equipment shifting?", a: "Provide individual machine dimensions and weights, packing and lifting points. Confirm disconnection, loading and unloading equipment with your factory team. Transport enquiries do not include dismantling, installation or a guarantee for oversize loads." },
+    ],
+  },
+  "foundry-castings": {
+    keywords: ["foundry castings transport coimbatore", "metal parts lorry coimbatore", "casting pallet transport coimbatore"],
+    checks: ["State the weight of each casting, bin or pallet as well as the total consignment.", "Describe packing, sharp edges, securing points and any uneven weight distribution.", "Confirm suitable lifting equipment at pickup and unloading; vehicle selection depends on permitted load and safe access."],
+    faqs: [
+      { q: "How do I enquire for foundry casting transport in Coimbatore?", a: "Share casting descriptions, individual and total weights, pallet or bin dimensions and loading gate pins. The Podanur office reviews the cargo and loading arrangements before confirming a vehicle." },
+      { q: "Is a trailer always needed for heavy castings?", a: "No. Suitability depends on individual piece weights, dimensions, load distribution, lifting arrangements and route access. Do not assume a trailer or any particular capacity until the booking is reviewed." },
+    ],
+  },
+  "textiles-yarn": {
+    keywords: ["textile mill transport coimbatore", "yarn carton truck coimbatore", "textile bale transport sulur annur"],
+    checks: ["List bale or carton counts, total weight and package dimensions for mill dispatches.", "Confirm stacking limits, packing and rain-protection arrangements before loading.", "Provide the mill gate pin, dispatch hours and receiving-godown hours, including Sulur or Annur pickup details where applicable."],
+    faqs: [
+      { q: "Can I enquire for textile mill dispatches from Sulur or Annur?", a: "Yes. Sulur and Annur enquiries are coordinated from Podanur. Send mill addresses, bale or yarn carton counts, weights, loading date and receiving hours. Vehicle availability is checked individually; there is no guaranteed daily service." },
+      { q: "Are textile bales protected from rain automatically?", a: "Do not assume weather protection. Discuss packing, covering and stacking requirements before booking an open-body vehicle. Customers should confirm suitable protection for their goods before loading." },
+    ],
+  },
+};
 export const industryUrl = (slug: string) => `/transportation/industries/${slug}`;
 export const laneKeywords = (destination: typeof DESTINATIONS[number], vehicle?: typeof VEHICLES[number]) => {
   const types = vehicle ? [vehicle] : VEHICLES;

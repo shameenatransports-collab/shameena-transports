@@ -1,6 +1,6 @@
 import { useParams, useLocation, Link, Navigate } from "react-router-dom";
 import { getPillar } from "@/lib/seo/pillars";
-import { getCity, HUB_CITIES } from "@/lib/seo/cities";
+import { getCity, CITIES } from "@/lib/seo/cities";
 import {
   PillarPageShell,
 } from "@/components/seo/PillarPageShell";
@@ -10,7 +10,8 @@ import {
   pillarCitySubUrl,
   pillarSubUrl,
 } from "@/lib/seo/slugs";
-import { COIMBATORE_OFFICE_CONTENT, localPageContent } from "@/lib/seo/local-content";
+import { COIMBATORE_OFFICE_CONTENT, localPageContent, districtTransportFaqs } from "@/lib/seo/local-content";
+import { LocalSearchReferences } from "@/components/seo/LocalSearchReferences";
 import { CoimbatoreOfficeContent } from "@/components/seo/CoimbatoreOfficeContent";
 import { ArrowUpRight } from "lucide-react";
 import { TransportEnquirySection } from "@/components/lead/TransportEnquirySection";
@@ -35,12 +36,7 @@ export default function PillarCityPage() {
   const content = localPageContent(pillar, city);
   const { metaTitle, metaDescription } = content;
   const keywords = [content.heading.toLowerCase(), `${pillar.shortName.toLowerCase()} ${city.stateName.toLowerCase()}`];
-  const faqs = city.slug === "coimbatore" ? COIMBATORE_OFFICE_CONTENT.faqs : [
-    { q: `How do I enquire from ${city.name}?`, a: `WhatsApp +91 94430 33055 with your location and requirements. Enquiries are coordinated from our Coimbatore address; availability is confirmed individually.` },
-    { q: `What should I prepare for ${pillar.shortName.toLowerCase()} support?`, a: content.preparation.join(". ") + "." },
-    { q: `What should I confirm before booking?`, a: content.boundary },
-    { q: `Does STA have an office in ${city.name}?`, a: "Our confirmed office is No 10/135-G, Gurusamy Pillai St Extn, Podanur, Coimbatore, Coimbatore South, Tamil Nadu, India, 641023. This page is for enquiries from your city and does not indicate a separate branch." },
-  ];
+  const faqs = city.slug === "coimbatore" ? COIMBATORE_OFFICE_CONTENT.faqs : districtTransportFaqs(city);
 
   return (
     <PillarPageShell
@@ -63,7 +59,7 @@ export default function PillarCityPage() {
       faqs={faqs}
       keywords={keywords}
     >
-      {city.slug === "coimbatore" && <TransportEnquirySection path={path} route="Coimbatore to " service="Goods transport" />}
+      <TransportEnquirySection path={path} route={`${city.name} to `} service="Goods transport" />
       {city.slug === "coimbatore" && <CoimbatoreOfficeContent />}
       {/* Sub-services grid */}
       <section className="py-20 md:py-24 bg-background">
@@ -129,7 +125,7 @@ export default function PillarCityPage() {
         <div className="container mx-auto px-4">
           <p className="text-eyebrow text-primary mb-4">{pillar.name} in Coimbatore district</p>
           <div className="flex flex-wrap gap-2">
-            {HUB_CITIES.filter((c) => c.slug !== city.slug).map((c) => (
+            {CITIES.filter((c) => c.slug !== city.slug).map((c) => (
               <Link
                 key={c.slug}
                 to={pillarCityUrl(pillar, c.slug)}
@@ -149,6 +145,7 @@ export default function PillarCityPage() {
           </div>
         </div>
       </section>
+      <LocalSearchReferences path={path} />
     </PillarPageShell>
   );
 }

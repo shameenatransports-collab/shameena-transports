@@ -6,6 +6,7 @@ import { CTASection } from "@/components/home/CTASection";
 import { Button } from "@/components/ui/button";
 import { ChevronRight, Phone, MessageCircle, CheckCircle2 } from "lucide-react";
 import { canonical } from "@/lib/seo/slugs";
+import { citationBusinessSchema } from "@/lib/seo/local-citations";
 
 export interface Crumb { name: string; url: string }
 export interface FAQ { q: string; a: string }
@@ -56,7 +57,7 @@ export function PillarPageShell({
     "@context": "https://schema.org",
     "@type": "Service",
     name: serviceName,
-    provider: { "@type": "LocalBusiness", "@id": canonical("/#localbusiness"), name: "STA Corporate Solutions", telephone: "+91-94430-33055", address: { "@type": "PostalAddress", streetAddress: "No 10/135-G, Gurusamy Pillai St Extn, Podanur", addressLocality: "Coimbatore", addressRegion: "Tamil Nadu", postalCode: "641023", addressCountry: "IN" } },
+    provider: citationBusinessSchema(),
     areaServed: serviceArea ?? "Coimbatore district, Tamil Nadu",
     description: metaDescription,
     url,

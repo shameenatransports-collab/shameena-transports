@@ -48,3 +48,9 @@
 
 # Approved SEO failures review (6 Dec 2026)
 - [x] Refresh the outdated foundation checks and fix any confirmed failing findings — all nine checks passed; no failures or website changes needed.
+
+# Coimbatore search improvements (6 Dec 2026)
+- [ ] Add contextual WhatsApp forms to all locality and buyer-intent pages.
+- [ ] Improve existing district hubs and industry cargo pages without duplicate routes.
+- [ ] Connect locality, district and industry pages with shared office identity and citations.
+- [ ] Verify enquiry handoffs, navigation, sitemap and mobile layouts.
