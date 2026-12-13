@@ -15,7 +15,6 @@ export function FloatingButtons() {
         aria-label="Chat on WhatsApp"
         onClick={handleWhatsAppClick}
       >
-        <span aria-hidden className="absolute inset-0 rounded-full bg-[#25D366] opacity-50 animate-ping group-hover:opacity-0" />
         <MessageCircle className="relative h-5 w-5 sm:h-6 sm:w-6" />
       </a>
 

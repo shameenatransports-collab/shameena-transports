@@ -54,11 +54,10 @@ export function Footer() {
                   No 10/135-G, Gurusamy Pillai St Extn, Podanur, Coimbatore, Coimbatore South, Tamil Nadu, India, 641023
                 </span>
               </div>
-              <div className="flex items-center gap-3">
+              <div className="flex items-start gap-3">
                 <Phone className="h-4 w-4 flex-shrink-0 opacity-70" />
-                <div className="text-sm text-primary-foreground/80">
+                <div className="flex min-w-0 flex-wrap gap-x-3 gap-y-1 text-sm text-primary-foreground/80">
                   <a href="tel:+919443033055" className="hover:text-secondary transition-colors">+91 94430 33055</a>
-                  <span className="opacity-40 mx-1.5">·</span>
                   <a href="tel:+919047721209" className="hover:text-secondary transition-colors">+91 90477 21209</a>
                 </div>
               </div>

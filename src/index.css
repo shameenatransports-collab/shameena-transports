@@ -58,9 +58,9 @@
     --ease-apple-in: cubic-bezier(0.4, 0, 0.2, 1);
 
     /* Tracking — Apple display tracking */
-    --tracking-display: -0.025em;
-    --tracking-tight: -0.018em;
-    --tracking-eyebrow: 0.18em;
+    --tracking-display: 0;
+    --tracking-tight: 0;
+    --tracking-eyebrow: 0;
 
     /* Sidebar (kept) */
     --sidebar-background: 0 0% 98%;
@@ -162,6 +162,7 @@
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     text-rendering: optimizeLegibility;
+    scroll-padding-top: 6rem;
   }
 
   body {
@@ -173,6 +174,38 @@
   h1, h2, h3, .display {
     letter-spacing: var(--tracking-display);
     font-feature-settings: "ss01", "cv11";
+  }
+
+  /* Let real content wrap rather than force flex/grid tracks outside the viewport. */
+  main, section, article, nav, footer {
+    min-width: 0;
+  }
+
+  h1, h2, h3, h4, p, address, li, summary {
+    overflow-wrap: anywhere;
+  }
+
+  main .grid > *, footer .grid > * {
+    min-width: 0;
+  }
+
+  main a, footer a {
+    overflow-wrap: anywhere;
+  }
+
+  /* Reserve a reading gutter for the fixed Call and WhatsApp controls. */
+  main .container, footer .container {
+    padding-right: 5rem;
+  }
+
+  @media (min-width: 640px) {
+    main .container, footer .container {
+      padding-right: 6.5rem;
+    }
+  }
+
+  main :is(h1, h2, h3, h4, summary, input, textarea, button, [id]) {
+    scroll-margin-top: 6rem;
   }
 
   /* Better focus rings */
@@ -196,38 +229,38 @@
 @layer utilities {
   /* Apple-grade type scale */
   .text-display-2xl {
-    font-size: clamp(3rem, 8vw, 6rem);
-    line-height: 1;
+    font-size: 3rem;
+    line-height: 1.1;
     letter-spacing: var(--tracking-display);
     font-weight: 700;
   }
   .text-display-xl {
-    font-size: clamp(2.5rem, 6.5vw, 4.75rem);
+    font-size: 2.5rem;
     line-height: 1.02;
     letter-spacing: var(--tracking-display);
     font-weight: 700;
   }
   .text-display-lg {
-    font-size: clamp(2rem, 5vw, 3.75rem);
+    font-size: 2rem;
     line-height: 1.05;
     letter-spacing: var(--tracking-display);
     font-weight: 700;
   }
   .text-display-md {
-    font-size: clamp(1.75rem, 4vw, 2.75rem);
+    font-size: 1.75rem;
     line-height: 1.1;
     letter-spacing: var(--tracking-display);
     font-weight: 600;
   }
   .text-headline {
-    font-size: clamp(1.25rem, 2vw, 1.5rem);
+    font-size: 1.25rem;
     line-height: 1.4;
     letter-spacing: var(--tracking-tight);
     font-weight: 500;
   }
   .text-eyebrow {
     font-size: 0.75rem;
-    line-height: 1;
+    line-height: 1.5;
     letter-spacing: var(--tracking-eyebrow);
     font-weight: 600;
     text-transform: uppercase;
@@ -286,5 +319,20 @@
   .hover-lift:hover {
     transform: translateY(-4px);
     box-shadow: var(--shadow-lg);
+  }
+
+  @media (min-width: 768px) {
+    .text-display-2xl { font-size: 4rem; }
+    .text-display-xl { font-size: 3.5rem; }
+    .text-display-lg { font-size: 2.75rem; }
+    .text-display-md { font-size: 2.25rem; }
+    .text-headline { font-size: 1.5rem; }
+  }
+
+  @media (min-width: 1280px) {
+    .text-display-2xl { font-size: 5rem; }
+    .text-display-xl { font-size: 4.5rem; }
+    .text-display-lg { font-size: 3.5rem; }
+    .text-display-md { font-size: 2.75rem; }
   }
 }

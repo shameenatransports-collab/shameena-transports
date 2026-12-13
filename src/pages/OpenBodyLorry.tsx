@@ -144,15 +144,15 @@ const OpenBodyLorry = () => {
 
         <section className="py-8 sm:py-12 bg-accent">
           <div className="container mx-auto px-4">
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
+            <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-x-8 gap-y-6">
               {features.map((feature) => (
-                <div key={feature.title} className="flex flex-col sm:flex-row items-center gap-2 sm:gap-3 text-center sm:text-left">
+                <div key={feature.title} className="flex min-w-0 items-start gap-3">
                   <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-lg bg-primary flex items-center justify-center flex-shrink-0">
                     <feature.icon className="h-5 w-5 sm:h-6 sm:w-6 text-primary-foreground" />
                   </div>
-                  <div>
+                  <div className="min-w-0 flex-1">
                     <div className="text-sm sm:text-base font-semibold text-foreground">{feature.title}</div>
-                    <div className="text-xs sm:text-sm text-muted-foreground hidden sm:block">{feature.description}</div>
+                    <div className="mt-1 text-sm leading-relaxed text-foreground/80">{feature.description}</div>
                   </div>
                 </div>
               ))}
