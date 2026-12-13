@@ -27,7 +27,7 @@ const dprSchema = z.object({
   requestType: z.enum(["access", "correction", "erasure", "withdraw", "nomination", "grievance"]),
   reference: z.string().trim().max(200).optional(),
   message: z.string().trim().min(10, "Describe your request (min 10 chars)").max(1500, "Keep under 1500 characters"),
-  consent: z.literal(true, { errorMap: () => ({ message: "You must confirm identity to proceed" }) }),
+  consent: z.literal(true, { error: "You must confirm identity to proceed" }),
 });
 
 type DPRForm = z.infer<typeof dprSchema>;
