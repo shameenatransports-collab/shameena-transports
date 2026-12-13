@@ -10,3 +10,4 @@
 - Share office identity through the local-content module and citation areas through the local-citations catalogue; service links and the citations page must not drift or imply additional branches.
 - Keep citation answers and business structured data in the local-citations catalogue; publish only first-party facts and verified profile URLs, never directory search links as identity endorsements.
 - Reuse existing district and industry routes for local search improvements, with shared office references and catalogue-based cargo guidance; this avoids competing duplicate landing pages and inconsistent branch claims.
+- Filter retired sections from sitemap enumeration and omit modification dates without page-specific evidence; this prevents removed services and build-time dates from being advertised to crawlers.

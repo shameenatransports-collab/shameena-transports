@@ -5,6 +5,7 @@ import { Pillar, PILLARS } from "./pillars";
 import { LOCAL_CITATIONS_PATH } from "./local-citations";
 import { AREAS, AREAS_HUB_PATH, areaUrl } from "./coimbatore-coverage";
 import { INTENTS, INTENT_PATHS } from "./intents";
+import { isRetiredSection } from "./legacy-routes";
 
 export const SITE_URL = "https://sta-corporate.in";
 
@@ -101,5 +102,6 @@ export function enumerateAllUrls(): SitemapEntry[] {
     for (const v of VEHICLES) out.push({ path: laneUrl(d.slug, v.slug), priority: "0.7", changefreq: "monthly" });
   }
   for (const i of INDUSTRIES) out.push({ path: industryUrl(i.slug), priority: "0.7", changefreq: "monthly" });
-  return out;
+  // Retired finance/loan sections must never be advertised to crawlers again.
+  return out.filter(entry => !isRetiredSection(entry.path));
 }

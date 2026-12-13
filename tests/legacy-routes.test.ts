@@ -24,3 +24,9 @@ test("the sitemap lists the renamed Coimbatore page instead of its alias", () =>
   expect(paths).not.toContain("/coimbatore");
   expect(paths).toContain("/transportation/coimbatore");
 });
+test("sitemap excludes all retired loan pages while retaining the Coimbatore transport office", () => {
+  const paths = enumerateAllUrls().map(e => e.path);
+  expect(paths.filter(isRetiredSection)).toEqual([]);
+  expect(paths.some(path => /loan|financial|funding/.test(path))).toBe(false);
+  expect(paths.filter(path => path === "/transportation/coimbatore")).toHaveLength(1);
+});
