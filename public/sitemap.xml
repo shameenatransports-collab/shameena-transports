@@ -651,66 +651,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://sta-corporate.in/transportation/return-load/tirupur</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/return-load/erode</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/return-load/salem</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/return-load/karur</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/return-load/namakkal</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/return-load/dindigul</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/return-load/trichy</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/return-load/madurai</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/return-load/tirunelveli</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/return-load/hosur</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/return-load/vellore</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/return-load/chennai</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://sta-corporate.in/transportation/return-load/bangalore</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>

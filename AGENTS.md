@@ -12,3 +12,4 @@
 - Reuse existing district and industry routes for local search improvements, with shared office references and catalogue-based cargo guidance; this avoids competing duplicate landing pages and inconsistent branch claims.
 - Filter retired sections from sitemap enumeration and omit modification dates without page-specific evidence; this prevents removed services and build-time dates from being advertised to crawlers.
 - Keep shared typography breakpoint-based and grid children shrinkable with natural text wrapping; this prevents long content from overflowing across page templates.
+- Derive inbound search pages from the outbound destination catalogue and share search service areas across business schemas; geographic SEO changes then stay consistent in routes, citations and sitemap.

@@ -58,3 +58,8 @@
 # Professional presentation (13 Dec 2026)
 - [x] Correct cramped feature layout and shared text wrapping, typography and footer contacts; reserve reading space for floating contact buttons.
 - [x] Check twelve representative pages at mobile, tablet and desktop sizes (36 checks), verify mobile navigation and confirm no runtime errors; independent review found no issues.
+
+
+# Geographic SEO & AEO scope (13 Dec 2026)
+- [x] Restrict search coverage, citations, structured data and AI references to Coimbatore district and Kerala/Karnataka routes.
+- [x] Verify allowed routes, excluded origins, citation navigation and sitemap — 42 tests passed; Kerala/Karnataka citation navigation, excluded Chennai noindex, 219-URL sitemap and mobile fit verified; independent review clean.

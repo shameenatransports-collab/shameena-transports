@@ -6,11 +6,12 @@ import { Button } from "@/components/ui/button";
 import { COIMBATORE_OFFICE_CONTENT as office } from "@/lib/seo/local-content";
 import { LOCAL_CITATIONS_PATH, OFFICE_MAPS_URL, LOCAL_CITATION_AREAS, PORT_DELIVERY_REFERENCES, CITATION_SERVICE_SLUGS, CITATION_ANSWERS, citationBusinessSchema } from "@/lib/seo/local-citations";
 import { canonical } from "@/lib/seo/slugs";
+import { DESTINATIONS, laneUrl } from "@/lib/seo/lanes";
 import { getPillar } from "@/lib/seo/pillars";
 
 export default function LocalCitations() {
   const title = "Coimbatore Goods Transport | Podanur Office & Contact | STA";
-  const description = "Contact STA’s Podanur office for Coimbatore lorry, truck, trailer and freight enquiries. Kurichi, Sulur, Pollachi and Mettupalayam. Call or WhatsApp 94430 33055.";
+  const description = "Contact STA’s Podanur office for Coimbatore lorry, truck, trailer and freight enquiries. Coimbatore district and dedicated Kerala/Karnataka routes. Call or WhatsApp 94430 33055.";
   const services = getPillar("transportation")?.sub.filter(s => CITATION_SERVICE_SLUGS.includes(s.slug)) ?? [];
   const schema = {
     "@context": "https://schema.org", "@type": "WebPage", name: title, url: canonical(LOCAL_CITATIONS_PATH),
@@ -63,10 +64,18 @@ export default function LocalCitations() {
             <div><p className="text-muted-foreground leading-relaxed mb-3">{area.detail}</p><Link to={area.path} className="text-primary underline underline-offset-4">Transport enquiries for {area.name}</Link></div>
           </article>)}</div>
         </section>
+        <section className="container mx-auto px-4 max-w-5xl py-12" aria-labelledby="routes-heading">
+          <h2 id="routes-heading" className="text-2xl font-semibold text-foreground mb-4">Coimbatore to Kerala &amp; Karnataka</h2>
+          <p className="text-muted-foreground leading-relaxed mb-6">Dedicated road-transport enquiries from our Coimbatore base. Delivery destinations are not branches. Vehicle suitability and loading dates are confirmed per booking; return loads towards Coimbatore are strictly subject to route availability.</p>
+          <div className="grid md:grid-cols-2 gap-8">{(["Kerala", "Karnataka"] as const).map(state => <div key={state}>
+            <h3 className="text-lg font-semibold text-foreground mb-4">{state}</h3>
+            <ul className="space-y-3">{DESTINATIONS.filter(destination => destination.state === state).map(destination => <li key={destination.slug}><Link to={laneUrl(destination.slug)} className="text-primary underline underline-offset-4">Coimbatore to {destination.name}</Link></li>)}</ul>
+          </div>)}</div>
+        </section>
         <section className="bg-muted/40 py-12" aria-labelledby="ports-heading">
           <div className="container mx-auto px-4 max-w-5xl">
             <h2 id="ports-heading" className="text-2xl font-semibold text-foreground mb-4">Port delivery destinations from Coimbatore</h2>
-            <p className="text-muted-foreground leading-relaxed mb-8">Chennai in Tamil Nadu and Kochi in Kerala are onward road-freight destinations, not local Coimbatore stops. STA can transport goods up to the container yards near the port. STA trailers do not carry container loads, and STA does not offer shipping or customs clearance. Confirm the delivery yard, cargo and unloading arrangements before booking.</p>
+            <p className="text-muted-foreground leading-relaxed mb-8">Kochi in Kerala is an onward road-freight destination from Coimbatore, not a local Coimbatore stop. STA can transport goods up to the container yards near the port. STA trailers do not carry container loads, and STA does not offer shipping or customs clearance. Confirm the delivery yard, cargo and unloading arrangements before booking.</p>
             <div className="grid md:grid-cols-2 gap-8">{PORT_DELIVERY_REFERENCES.map(port => <article key={port.name}>
               <h3 className="text-lg font-semibold text-foreground mb-2">{port.name} · {port.state}</h3>
               <a href={port.source} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-primary underline underline-offset-4">Official port reference<ArrowUpRight className="h-4 w-4" aria-hidden="true" /></a>

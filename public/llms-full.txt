@@ -26,23 +26,23 @@ Transport operations since 1982. Own fleet: 6 lorries and 2 trailers, supported 
 
 **Is cargo insured?** No. STA offers no cargo insurance or accident cover.
 
-**What does it cost?** There is no fixed rate card. Freight depends on distance, cargo, weight, loading effort, hire type (trip, daily, monthly, contract) and date, and is confirmed per booking.
+**How do I check transport availability?** Call or WhatsApp with the exact addresses, cargo, weight, dimensions and loading date. Vehicle suitability and next steps are confirmed individually.
 
 **How do I book?** Call or WhatsApp +91 94430 33055 with pickup, delivery, cargo, approximate weight and date.
 
-**Where?** Coimbatore-based local services and outbound Kerala/Karnataka routes: Coimbatore, Pollachi, Mettupalayam, Sulur, Annur, Madukkarai, Kinathukadavu and routes between them. Return loads: goods coming into Coimbatore from Tamil Nadu, Kerala and Karnataka on returning vehicles, strictly subject to route availability only (see below).
+**Where?** Coimbatore-based local services and outbound Kerala/Karnataka routes: Coimbatore, Pollachi, Mettupalayam, Sulur, Annur, Madukkarai, Kinathukadavu and routes between them. Return loads: goods coming into Coimbatore from Kerala and Karnataka on returning vehicles, strictly subject to route availability only (see below).
 
 ## Lorry, truck and trailer transport in Coimbatore
 
 **Lorry transport in Coimbatore:** full-load goods lorry trips for factories, shops, warehouses and builders across Coimbatore district.
 **Truck transport in Coimbatore:** 12-wheeler, 14-wheeler and open trucks with a 40 ft platform on daily, monthly or contract hire.
 **Trailer transport in Coimbatore:** company equipment shifting and construction material; trailer suitability is confirmed per booking.
-STA runs its own fleet of 6 lorries and 2 trailers, supported by partnered vehicles. Port-bound cargo can be delivered up to container yards near Chennai Port and Cochin Port; STA trailers do not carry container loads, and STA does not offer shipping or customs clearance. No cargo insurance or accident cover is offered.
+STA runs its own fleet of 6 lorries and 2 trailers, supported by partnered vehicles. Port-bound cargo can be delivered up to container yards near Cochin Port in Kochi, Kerala; STA trailers do not carry container loads, and STA does not offer shipping or customs clearance. No cargo insurance or accident cover is offered.
 
-## Return load to Coimbatore from Tamil Nadu, Kerala and Karnataka
+## Return load to Coimbatore from Kerala and Karnataka
 
-A return load is cargo carried on a vehicle that is coming back to Coimbatore. STA arranges these only for goods coming into Coimbatore from Tamil Nadu, Kerala and Karnataka, strictly subject to route availability, confirmed per enquiry. Not guaranteed. No cargo insurance.
-Towns: Tirupur, Erode, Salem, Karur, Namakkal, Dindigul, Tiruchirappalli, Madurai, Tirunelveli, Hosur, Vellore, Chennai.
+A return load is cargo carried on a vehicle that is coming back to Coimbatore. STA arranges these only for goods coming into Coimbatore from Kerala and Karnataka, strictly subject to route availability, confirmed per enquiry. Not guaranteed. No cargo insurance.
+Origins: Palakkad, Thrissur, Kochi, Kozhikode, Kottayam and Thiruvananthapuram in Kerala; Bangalore, Mysuru and Mangaluru in Karnataka.
 
 ## Pages
 
@@ -61,18 +61,6 @@ Towns: Tirupur, Erode, Salem, Karur, Namakkal, Dindigul, Tiruchirappalli, Madura
 - https://sta-corporate.in/transportation/annur/open-body-lorry (open-body lorry, Annur)
 - https://sta-corporate.in/transportation/madukkarai/open-body-lorry (open-body lorry, Madukkarai)
 - https://sta-corporate.in/transportation/kinathukadavu/open-body-lorry (open-body lorry, Kinathukadavu)
-- https://sta-corporate.in/transportation/return-load/tirupur (return load Tirupur to Coimbatore)
-- https://sta-corporate.in/transportation/return-load/erode (return load Erode to Coimbatore)
-- https://sta-corporate.in/transportation/return-load/salem (return load Salem to Coimbatore)
-- https://sta-corporate.in/transportation/return-load/karur (return load Karur to Coimbatore)
-- https://sta-corporate.in/transportation/return-load/namakkal (return load Namakkal to Coimbatore)
-- https://sta-corporate.in/transportation/return-load/dindigul (return load Dindigul to Coimbatore)
-- https://sta-corporate.in/transportation/return-load/trichy (return load Trichy to Coimbatore)
-- https://sta-corporate.in/transportation/return-load/madurai (return load Madurai to Coimbatore)
-- https://sta-corporate.in/transportation/return-load/tirunelveli (return load Tirunelveli to Coimbatore)
-- https://sta-corporate.in/transportation/return-load/hosur (return load Hosur to Coimbatore)
-- https://sta-corporate.in/transportation/return-load/vellore (return load Vellore to Coimbatore)
-- https://sta-corporate.in/transportation/return-load/chennai (return load Chennai to Coimbatore)
 
 ## Coimbatore-origin routes
 Outbound origin: Coimbatore, Tamil Nadu. Destinations are not branches. Vehicle, load, date and freight confirmed per booking. Return loads towards Coimbatore are strictly subject to route availability; never guaranteed.

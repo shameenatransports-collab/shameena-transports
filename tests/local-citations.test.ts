@@ -13,8 +13,8 @@ test("requested local areas represent one Podanur office", () => {
   expect(LOCAL_CITATION_AREAS.map(a => a.name)).toEqual(["Podanur", "Kurichi", "Sulur", "Pollachi", "Mettupalayam"]);
   expect(LOCAL_CITATION_AREAS.filter(a => a.office).map(a => a.name)).toEqual(["Podanur"]);
 });
-test("port references are limited to Chennai and Kochi", () => {
-  expect(PORT_DELIVERY_REFERENCES.map(p => [p.name, p.state])).toEqual([["Chennai Port", "Tamil Nadu"], ["Cochin Port (Kochi)", "Kerala"]]);
+test("port citations are limited to Kochi in Kerala", () => {
+  expect(PORT_DELIVERY_REFERENCES.map(p => [p.name, p.state])).toEqual([["Cochin Port (Kochi)", "Kerala"]]);
 });
 test("local citations are discoverable once in the sitemap", () => {
   expect(enumerateAllUrls().filter(e => e.path === LOCAL_CITATIONS_PATH)).toHaveLength(1);

@@ -1,14 +1,15 @@
-import { useParams, Link, Navigate } from "react-router-dom";
+import { useParams, Link } from "react-router-dom";
 import { PillarPageShell, KeywordList } from "@/components/seo/PillarPageShell";
 import { PILLAR_BY_ID } from "@/lib/seo/pillars";
 import { RETURN_ORIGINS, RETURN_ORIGIN_BY_SLUG, returnOriginUrl, RETURN_HUB_PATH } from "@/lib/seo/return-origins";
+import NotFound from "../NotFound";
 import { CheckCircle2, ArrowRight } from "lucide-react";
 
-/** Return load into Coimbatore from a Tamil Nadu town: /transportation/return-load/:origin */
+/** Return load into Coimbatore from Kerala or Karnataka: /transportation/return-load/:origin */
 export default function ReturnLoadPage() {
   const { origin } = useParams();
   const o = origin ? RETURN_ORIGIN_BY_SLUG[origin] : undefined;
-  if (!o) return <Navigate to={RETURN_HUB_PATH} replace />;
+  if (!o) return <NotFound />;
   const pillar = PILLAR_BY_ID["transportation"];
   const n = o.name.toLowerCase();
   const path = returnOriginUrl(o.slug);
@@ -18,7 +19,7 @@ export default function ReturnLoadPage() {
     { q: `Is there a return load from ${o.name} to Coimbatore?`, a: `Only when a vehicle is returning on that route. It is confirmed on enquiry, so call or WhatsApp +91 94430 33055 with your cargo, weight and date.` },
     { q: `What cargo moves from ${o.name} to Coimbatore?`, a: `Share your cargo type, packing, weight and dimensions. Tell us what you have and we confirm if the returning vehicle suits it.` },
     { q: "Is a return load guaranteed?", a: "No. It depends on a vehicle coming back to Coimbatore on that day. If none is available we say so plainly." },
-    { q: "Do you take return loads out of Coimbatore to other places?", a: "Return-load enquiries here are for goods coming into Coimbatore from Tamil Nadu, Kerala or Karnataka." },
+    { q: "Do you take return loads out of Coimbatore to other places?", a: "Return-load enquiries here are for goods coming into Coimbatore from Kerala or Karnataka." },
     { q: `How do I enquire for a ${o.name} to Coimbatore return load?`, a: `Use the WhatsApp form on this page or call +91 94430 33055 (Mon–Sat, 9 AM–7 PM) with pickup point in ${o.name}, delivery address in Coimbatore, cargo, weight and date. Flexible dates improve the chance of a match.` },
     { q: "Is cargo insurance included?", a: "No. STA does not offer cargo insurance or accident cover, so arrange your own cover if your goods need it." },
   ];

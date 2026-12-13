@@ -1,5 +1,7 @@
+import { SEARCH_SERVICE_AREAS } from "./seo/local-citations";
+
 // Centralized JSON-LD Schema definitions for SEO
-// Optimized for local search dominance in Coimbatore & Tamil Nadu
+// Optimized for local search dominance in Coimbatore district and Kerala/Karnataka routes
 
 export const organizationSchema = {
   "@context": "https://schema.org",
@@ -40,12 +42,7 @@ export const organizationSchema = {
     "Full Load Lorry Transport",
     "Factory Shifting"
   ],
-  "areaServed": [
-    { "@type": "City", "name": "Coimbatore" },
-    { "@type": "AdministrativeArea", "name": "Coimbatore District" },
-    { "@type": "State", "name": "Kerala" },
-    { "@type": "State", "name": "Karnataka" }
-  ],
+  "areaServed": SEARCH_SERVICE_AREAS,
   "sameAs": []
 };
 
@@ -72,7 +69,6 @@ export const localBusinessSchema = {
   },
   "url": "https://sta-corporate.in",
   "telephone": "+91-94430-33055",
-  "priceRange": "$$",
   "currenciesAccepted": "INR",
   "paymentAccepted": "Cash, UPI, Bank Transfer",
   "foundingDate": "1982",
@@ -82,12 +78,7 @@ export const localBusinessSchema = {
     "opens": "09:00",
     "closes": "19:00"
   },
-  "areaServed": [
-    { "@type": "City", "name": "Coimbatore" },
-    { "@type": "AdministrativeArea", "name": "Coimbatore District" },
-    { "@type": "State", "name": "Kerala" },
-    { "@type": "State", "name": "Karnataka" }
-  ],
+  "areaServed": SEARCH_SERVICE_AREAS,
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "STA Corporate Solutions Services",
@@ -119,12 +110,7 @@ export const transportServiceSchema = {
     "name": "STA Corporate Solutions",
     "@id": "https://sta-corporate.in/#localbusiness"
   },
-  "areaServed": [
-    { "@type": "City", "name": "Coimbatore" },
-    { "@type": "AdministrativeArea", "name": "Coimbatore District" },
-    { "@type": "State", "name": "Kerala" },
-    { "@type": "State", "name": "Karnataka" }
-  ],
+  "areaServed": SEARCH_SERVICE_AREAS,
   "description": "Lorry, truck and trailer transport from Coimbatore since 1982; outbound Kerala and Karnataka routes confirmed per booking, inbound return loads strictly subject to route availability."
 };
 
@@ -132,11 +118,10 @@ export const transportBusinessSchema = {
   "@context": "https://schema.org",
   "@type": ["LocalBusiness", "MovingCompany"],
   "@id": "https://sta-corporate.in/#transport-business",
-  "name": "STA Corporate Solutions Transport — Tamil Nadu",
+  "name": "STA Corporate Solutions Transport — Coimbatore",
   "url": "https://sta-corporate.in/transportation",
   "telephone": "+91-94430-33055",
   "image": "https://sta-corporate.in/logo.png",
-  "priceRange": "$$",
   "foundingDate": "1982",
   "description": "Full load lorry transport in Coimbatore district since 1982.",
   "address": localBusinessSchema.address,

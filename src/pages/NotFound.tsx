@@ -34,7 +34,7 @@ const NotFound = () => {
                 Go to Homepage
               </Button>
             </Link>
-            <a href="tel:+919876543210">
+            <a href="tel:+919443033055">
               <Button variant="outline" size="lg" className="gap-2">
                 <Phone className="h-5 w-5" />
                 Call Us

@@ -26,7 +26,7 @@ export const COIMBATORE_OFFICE_CONTENT = {
     { q: "Are these distances measured from your Podanur office?", a: "No. They are approximate published Coimbatore-to-town road references. Your factory or godown address, the delivery gate and the route suitable for the allotted vehicle determine the actual journey distance. They are not freight quotes or delivery-time promises." },
     { q: "What details are needed for pump, casting or textile cargo?", a: "Send the cargo description, number of packages, total weight, largest-piece dimensions, packing and loading photos if available. For machinery or heavy castings, also confirm lifting equipment at pickup and delivery; for textile bales, include stacking and rain-protection requirements." },
     { q: "Do you arrange transport from Coimbatore to Kerala or Karnataka?", a: "Outbound enquiries originate in Coimbatore and can be checked for Kerala and Karnataka destinations. Share the exact delivery address and date. Vehicle suitability and freight are confirmed per booking; destination cities are not STA branches." },
-    { q: "Can I ask about a vehicle returning to Coimbatore?", a: "Only on enquiry, and strictly subject to route availability. A vehicle returning from Tamil Nadu, Kerala or Karnataka is not guaranteed, and an outbound booking does not guarantee a reverse journey." },
+    { q: "Can I ask about a vehicle returning to Coimbatore?", a: "Only on enquiry, and strictly subject to route availability. A vehicle returning from Kerala or Karnataka is not guaranteed, and an outbound booking does not guarantee a reverse journey." },
     { q: "Does STA provide cargo insurance or accident cover?", a: "No. STA does not provide cargo insurance or accident cover. Customers should arrange their own cover for goods in transit." },
   ],
 };
@@ -53,7 +53,7 @@ export function districtTransportFaqs(city: City) {
     { q: `What should I prepare for a ${city.name} goods pickup?`, a: local?.planning ?? "Share exact addresses, cargo details, site access and loading arrangements." },
     { q: `Which goods can I enquire about in ${city.name}?`, a: `Enquiry categories include ${local?.typical ?? "packed commercial goods"}. Acceptance depends on the actual cargo, packing, permitted load, vehicle and access at both ends; this is not a guarantee of handling every load.` },
     { q: `Does STA have a branch in ${city.name}?`, a: `Our office is at ${COIMBATORE_OFFICE_CONTENT.address}. ${city.name} is a Coimbatore district enquiry area, not an additional branch. Confirm a visit by Call or WhatsApp before travelling.` },
-    { q: "Can I request a returning vehicle towards Coimbatore?", a: "Return loads from Tamil Nadu, Kerala or Karnataka towards Coimbatore are strictly subject to route availability and vehicle suitability. No daily departure or reverse journey is guaranteed." },
+    { q: "Can I request a returning vehicle towards Coimbatore?", a: "Return loads from Kerala or Karnataka towards Coimbatore are strictly subject to route availability and vehicle suitability. No daily departure or reverse journey is guaranteed." },
     { q: "Is cargo insurance included?", a: "No. STA does not provide cargo insurance or accident cover. Customers should arrange their own cover for goods in transit." },
   ];
 }

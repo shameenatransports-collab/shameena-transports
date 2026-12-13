@@ -23,7 +23,7 @@ export default function LanePages() {
   const faqs = isLocalHub ? COIMBATORE_OFFICE_CONTENT.faqs : [
     ...(guide?.faqs ?? []),
     { q: destination ? `Can I book ${vehicle?.name.toLowerCase() ?? "goods"} transport from Coimbatore to ${destination.name}?` : "Where do outbound trips originate?", a: intro },
-    { q: destination ? `Is ${destination.name} to Coimbatore return transport guaranteed?` : "Are inbound return loads guaranteed?", a: `No. ${RETURN_AVAILABILITY} Enquiries are for vehicles returning from Tamil Nadu, Kerala or Karnataka towards Coimbatore, not fixed departures.` },
+    { q: destination ? `Is ${destination.name} to Coimbatore return transport guaranteed?` : "Are inbound return loads guaranteed?", a: `No. ${RETURN_AVAILABILITY} Enquiries are for vehicles returning from Kerala or Karnataka towards Coimbatore, not fixed departures.` },
     { q: "What determines the quote?", a: "Pickup and delivery addresses, cargo type, permitted load, dimensions, loading and unloading effort, date and waiting time. No fixed rate or transit-time promise is made." },
     { q: "Does STA provide cargo insurance?", a: "No. STA does not provide cargo insurance or accident cover; customers should arrange their own cover for goods in transit." },
   ];
