@@ -119,7 +119,7 @@ export const PILLARS: Pillar[] = [
         slug: "freight-transport", name: "Freight Transport in Coimbatore", shortName: "Freight Transport",
         description: "Full-load freight transport from Coimbatore by lorry, truck and trailer, within Coimbatore district and to Kerala and Karnataka, coordinated from our Podanur office.",
         answer: "STA Corporate Solutions moves full-load freight from Coimbatore by lorry, truck and trailer, within the district and on Kerala and Karnataka corridors such as Kochi and Bangalore. Freight is quoted per trip after you share pickup, destination, cargo, weight and date on +91 94430 33055.",
-        keywords: ["freight transport coimbatore", "freight services in coimbatore", "goods freight coimbatore", "coimbatore to kerala freight", "coimbatore to bangalore freight", "full load freight coimbatore", "freight charges coimbatore"],
+        keywords: ["freight transport coimbatore", "freight services in coimbatore", "goods freight coimbatore", "coimbatore to kerala freight", "coimbatore to bangalore freight", "full load freight coimbatore", "road freight logistics coimbatore"],
         benefits: ["Full-load, one dedicated vehicle per trip", "Lorry, truck or trailer to suit the cargo", "Coimbatore district plus Kerala and Karnataka corridors", "Per-trip quote, no fixed rate card"],
         tell: ["Pickup and delivery addresses", "Cargo type, weight and dimensions", "Loading and unloading help needed", "Preferred date"],
         caution: "Full-load trips only. Freight is confirmed per booking and STA does not offer cargo insurance.",
