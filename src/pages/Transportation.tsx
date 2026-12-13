@@ -25,7 +25,7 @@ import {
 import fleetBg from "@/assets/fleet-bg.webp";
 import { GetQuoteModal } from "@/components/transportation/GetQuoteModal";
 import { LeadEnquiryForm } from "@/components/lead/LeadEnquiryForm";
-import { localBusinessSchema, transportBusinessSchema, transportServiceSchema } from "@/lib/structured-data";
+import { transportServiceSchema } from "@/lib/structured-data";
 import { BuyerAnswers } from "@/components/seo/BuyerAnswers";
 
 
@@ -118,8 +118,6 @@ const Transportation = () => {
         <meta property="og:description" content="Full Load lorry transport in Coimbatore district. 44+ years from Coimbatore." />
         <meta property="og:url" content="https://sta-corporate.in/transportation" />
         <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
-        <script type="application/ld+json">{JSON.stringify(localBusinessSchema)}</script>
-        <script type="application/ld+json">{JSON.stringify(transportBusinessSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(transportServiceSchema)}</script>
       </Helmet>
       <Layout>

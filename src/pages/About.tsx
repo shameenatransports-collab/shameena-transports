@@ -5,7 +5,7 @@ import { CTASection } from "@/components/home/CTASection";
 import { Picture } from "@/components/ui/picture";
 import fleetBg from "@/assets/fleet-bg.webp";
 
-import { organizationSchema, localBusinessSchema, createBreadcrumbSchema } from "@/lib/structured-data";
+import { organizationSchema, createBreadcrumbSchema } from "@/lib/structured-data";
 
 const values = [
   {
@@ -57,7 +57,6 @@ const About = () => {
         <meta property="og:url" content="https://sta-corporate.in/about" />
         <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(organizationSchema)}</script>
-        <script type="application/ld+json">{JSON.stringify(localBusinessSchema)}</script>
       </Helmet>
       <Layout>
         {/* Hero Section */}

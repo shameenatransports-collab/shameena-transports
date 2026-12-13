@@ -6,7 +6,7 @@ import { CTASection } from "@/components/home/CTASection";
 import { BackgroundPicture } from "@/components/ui/picture";
 import { ServiceFAQ } from "@/components/seo/ServiceFAQ";
 import fleetBg from "@/assets/fleet-bg.webp";
-import { localBusinessSchema, createBreadcrumbSchema, openBodyLorrySchema } from "@/lib/structured-data";
+import { createBreadcrumbSchema, openBodyLorrySchema } from "@/lib/structured-data";
 import { CITIES } from "@/lib/seo/cities";
 
 const industries = [
@@ -109,7 +109,6 @@ const OpenBodyLorry = () => {
         <meta property="og:description" content="Open-body lorry for building material, steel, packed goods and bales in Coimbatore district." />
         <meta property="og:url" content="https://sta-corporate.in/open-body-lorry-coimbatore" />
         <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
-        <script type="application/ld+json">{JSON.stringify(localBusinessSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(openBodyLorrySchema)}</script>
         <script type="application/ld+json">{JSON.stringify(howToSchema)}</script>
       </Helmet>

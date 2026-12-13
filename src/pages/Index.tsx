@@ -10,7 +10,7 @@ import { CTASection } from "@/components/home/CTASection";
 import { AnimatedSection } from "@/components/ui/animated-section";
 import { Link } from "react-router-dom";
 import { LeadEnquiryForm } from "@/components/lead/LeadEnquiryForm";
-import { organizationSchema, localBusinessSchema, websiteSchema, transportBusinessSchema } from "@/lib/structured-data";
+import { organizationSchema, websiteSchema, transportBusinessSchema } from "@/lib/structured-data";
 import { BuyerAnswers } from "@/components/seo/BuyerAnswers";
 
 const Index = () => {
@@ -31,11 +31,7 @@ const Index = () => {
         <meta property="og:locale" content="en_IN" />
         <meta name="geo.region" content="IN-TN" />
         <meta name="geo.placename" content="Coimbatore" />
-        <meta name="geo.position" content="11.0168;76.9558" />
-        <meta name="ICBM" content="11.0168, 76.9558" />
         <script type="application/ld+json">{JSON.stringify(organizationSchema)}</script>
-        <script type="application/ld+json">{JSON.stringify(localBusinessSchema)}</script>
-        <script type="application/ld+json">{JSON.stringify(transportBusinessSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(websiteSchema)}</script>
       </Helmet>
       <Layout>

@@ -14,7 +14,7 @@ import {
   trackPhoneClick,
   trackWhatsAppClick,
 } from "@/lib/analytics";
-import { localBusinessSchema, createBreadcrumbSchema } from "@/lib/structured-data";
+import { createBreadcrumbSchema } from "@/lib/structured-data";
 const contactInfo = [
   {
     icon: Phone,
@@ -144,7 +144,6 @@ const Contact = () => {
         <meta property="og:description" content="Call +91 94430 33055 or WhatsApp for instant quotes. Complete business solutions." />
         <meta property="og:url" content="https://sta-corporate.in/contact" />
         <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
-        <script type="application/ld+json">{JSON.stringify(localBusinessSchema)}</script>
       </Helmet>
       <Layout>
         {/* Hero Section */}

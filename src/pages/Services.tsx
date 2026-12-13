@@ -5,8 +5,6 @@ import { Truck, Package, Factory, Building2, Warehouse, CheckCircle, Clock, Aler
 import { CTASection } from "@/components/home/CTASection";
 import { Badge } from "@/components/ui/badge";
 import {
-  localBusinessSchema,
-  transportBusinessSchema,
   fullLoadServiceSchema,
   createBreadcrumbSchema,
 } from "@/lib/structured-data";
@@ -105,8 +103,6 @@ const Services = () => {
         <meta property="og:url" content="https://sta-corporate.in/services" />
         <meta property="og:type" content="website" />
         <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
-        <script type="application/ld+json">{JSON.stringify(localBusinessSchema)}</script>
-        <script type="application/ld+json">{JSON.stringify(transportBusinessSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(fullLoadServiceSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(serviceListSchema)}</script>
       </Helmet>

@@ -1,3 +1,9 @@
+# Current SEO audit corrections (13 Dec 2026)
+- [ ] Unify business identity markup and remove the unsupported contact-page search declaration.
+- [ ] Correct conflicting indexing directives on retired pages and verify live AI-reference access.
+- [ ] Update Google Business Profile hours to confirmed Monday–Saturday, 9 AM–7 PM; verify the saved result.
+- [ ] Verify tests, browser behavior and build health; record remaining Google verification limits.
+
 # Education guidance
 - [x] Add and verify AI-powered education pathway suggestions with consent and WhatsApp handoff.
 - [x] Remove or qualify unsupported Edu Consultancy and homepage education claims.

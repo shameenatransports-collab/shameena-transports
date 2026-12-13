@@ -15,3 +15,5 @@
 - Derive inbound search pages from the outbound destination catalogue and share search service areas across business schemas; geographic SEO changes then stay consistent in routes, citations and sitemap.
 
 - Generate buyer FAQ structured data and plain-text answer references from the same citation catalogue as visible answers; shared content avoids contradictory advice across search surfaces.
+- Emit one sitewide business identity from the citation catalogue through the generated static head; page schemas reference its ID to avoid duplicate business entities.
+- Mark static crawler directives as Helmet-managed and override all crawler-specific directives on not-found pages; retired URLs must not retain contradictory indexing instructions.

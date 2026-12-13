@@ -94,6 +94,13 @@ export function citationBusinessSchema() {
     telephone: office.phone,
     url: office.website,
     foundingDate: "1982",
+    image: `${office.website}logo.png`,
+    openingHoursSpecification: {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      opens: "09:00",
+      closes: "19:00",
+    },
     address: { "@type": "PostalAddress", streetAddress: "No 10/135-G, Gurusamy Pillai St Extn, Podanur", addressLocality: "Coimbatore", addressRegion: "Tamil Nadu", postalCode: "641023", addressCountry: "IN" },
     areaServed: SEARCH_SERVICE_AREAS,
     hasMap: OFFICE_MAPS_URL,

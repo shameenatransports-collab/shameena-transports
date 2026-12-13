@@ -17,6 +17,8 @@ const NotFound = () => {
       <Helmet>
         <title>Page Not Found | STA</title>
         <meta name="robots" content="noindex, follow" />
+        <meta name="googlebot" content="noindex, follow" />
+        <meta name="bingbot" content="noindex, follow" />
       </Helmet>
       <div className="flex min-h-[60vh] items-center justify-center bg-background">
         <div className="text-center px-4">
