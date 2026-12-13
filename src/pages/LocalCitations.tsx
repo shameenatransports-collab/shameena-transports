@@ -8,9 +8,10 @@ import { LOCAL_CITATIONS_PATH, OFFICE_MAPS_URL, LOCAL_CITATION_AREAS, PORT_DELIV
 import { canonical } from "@/lib/seo/slugs";
 import { DESTINATIONS, laneUrl } from "@/lib/seo/lanes";
 import { getPillar } from "@/lib/seo/pillars";
+import { BuyerAnswers } from "@/components/seo/BuyerAnswers";
 
 export default function LocalCitations() {
-  const title = "Coimbatore Goods Transport | Podanur Office & Contact | STA";
+  const title = "Coimbatore Transport & Logistics Answers | Podanur | STA";
   const description = "Contact STA’s Podanur office for Coimbatore lorry, truck, trailer and freight enquiries. Coimbatore district and dedicated Kerala/Karnataka routes. Call or WhatsApp 94430 33055.";
   const services = getPillar("transportation")?.sub.filter(s => CITATION_SERVICE_SLUGS.includes(s.slug)) ?? [];
   const schema = {
@@ -94,6 +95,7 @@ export default function LocalCitations() {
             <p className="text-muted-foreground leading-relaxed">{answer.a}</p>
           </article>)}</div>
         </section>
+        <BuyerAnswers />
         <section className="container mx-auto px-4 max-w-5xl pt-12" aria-labelledby="links-heading">
           <h2 id="links-heading" className="text-2xl font-semibold text-foreground mb-4">More Coimbatore transport pages</h2>
           <p className="text-muted-foreground leading-relaxed mb-6">Looking for a lorry service in Coimbatore, truck transport from Podanur or trailer hire for heavy cargo? These pages cover vehicles and routes from our Coimbatore base.</p>

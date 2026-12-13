@@ -101,3 +101,9 @@ Outbound origin: Coimbatore, Tamil Nadu. Destinations are not branches. Vehicle,
 - https://sta-corporate.in/transportation/return-load/kottayam
 - https://sta-corporate.in/transportation/from-coimbatore/thiruvananthapuram
 - https://sta-corporate.in/transportation/return-load/thiruvananthapuram
+
+
+## Transport buyer questions and source references
+
+https://sta-corporate.in/transport-answers.txt provides plain-text answers generated from the same catalogue shown on the website: vehicle choice, factory dispatches, pumps and castings, textiles, trader deliveries, construction cargo, house and office moving enquiries, Kerala/Karnataka routes and availability-only returns. First-party service information, not a verified third-party endorsement.
+Human-readable source: https://sta-corporate.in/local-citations

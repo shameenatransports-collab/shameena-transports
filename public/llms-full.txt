@@ -125,3 +125,9 @@ Pages written around what buyers search: hire, rent, booking, transporters, fact
 - https://sta-corporate.in/transportation/coimbatore/areas/kuniyamuthur
 - https://sta-corporate.in/transportation/coimbatore/areas/eachanari
 - https://sta-corporate.in/transportation/coimbatore/areas/malumichampatti
+
+
+## Transport buyer questions and source references
+
+https://sta-corporate.in/transport-answers.txt provides plain-text answers generated from the same catalogue shown on the website: vehicle choice, factory dispatches, pumps and castings, textiles, trader deliveries, construction cargo, house and office moving enquiries, Kerala/Karnataka routes and availability-only returns. First-party service information, not a verified third-party endorsement.
+Human-readable source: https://sta-corporate.in/local-citations

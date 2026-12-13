@@ -30,6 +30,62 @@ export const CITATION_ANSWERS = [
   { q: "Does STA arrange cargo insurance or accident cover?", a: "No. STA does not provide cargo insurance or accident cover. Customers should arrange their own cover for goods in transit." },
 ];
 
+// Each answer links to the existing page that explains the actual service.
+export const BUYER_ANSWER_GROUPS = [
+  { id: "booking", title: "Transport booking & vehicle choice", answers: [
+    { q: "How do I choose a transporter in Coimbatore for a full load?", a: "Check the office address, vehicle suitability, loading arrangements and route confirmation before booking. STA coordinates enquiries from Podanur and has operated since 1982, with 6 lorries and 2 trailers of its own, supported by partnered vehicles. Call or WhatsApp +91 94430 33055 with your cargo and date.", path: "/transporters-in-coimbatore" },
+    { q: "What does full truck load transport mean?", a: "Full truck load means a dedicated vehicle for your consignment rather than booking individual packages. Share total weight, package count, largest-piece dimensions and both address pins. The actual vehicle, permitted load and loading date must be confirmed before loading.", path: "/full-truck-load-coimbatore" },
+    { q: "Should I request a lorry, truck or trailer in Coimbatore?", a: "Selection depends on cargo weight, dimensions, packing and access at both ends. Open-body lorries suit compatible packed, bagged or bundled goods; truck requests include 12/14-wheeler and 40 ft open vehicles. Machinery or equipment may need a trailer after a suitability check. No capacity is promised before review.", path: "/transportation/services/trailer-transport" },
+    { q: "How early should I enquire for a transport vehicle?", a: "Enquire as early as you know the addresses, cargo and loading date. Call or WhatsApp +91 94430 33055, Monday–Saturday, 9 AM–7 PM. Vehicle availability is checked individually; an enquiry does not reserve a vehicle or promise same-day placement.", path: "/lorry-booking-coimbatore" },
+  ] },
+  { id: "factory", title: "Factories, pumps, castings & textiles", answers: [
+    { q: "What does a logistics company in Coimbatore arrange for factory dispatches?", a: "STA provides road-transport coordination: reviewing cargo for a suitable lorry, truck or trailer, discussing loading times and planning full-load dispatches within Coimbatore district or from Coimbatore to Kerala and Karnataka. STA does not provide warehousing, shipping or customs clearance.", path: "/transportation/services/logistics" },
+    { q: "What details are needed to transport pumps, motors or foundry castings?", a: "Send the package count, dimensions and weight of each crate, pallet or casting, total consignment weight, packing and lifting points. Confirm forklift or crane arrangements and gate access at both ends. Heavy pieces are checked individually against the allotted vehicle; lifting equipment is not automatically included.", path: "/transportation/industries/engineering-pumps" },
+    { q: "How do I plan textile or yarn dispatches from Sulur and Annur?", a: "Share the mill gate pin, bale or carton count, total weight, stacking limits and dispatch hours. Discuss packing and rain protection before loading an open-body vehicle. Confirm receiving hours and unloading help at the destination; no fixed daily departure is promised.", path: "/transportation/industries/textiles-yarn" },
+    { q: "Can a factory arrange monthly or contract transport?", a: "Monthly and contract arrangements can be discussed for regular full-load dispatches. Share expected trip frequency, routes, typical cargo weights and dimensions, loading windows and equipment. Each arrangement depends on vehicle availability and confirmed requirements.", path: "/lorry-monthly-contract-coimbatore" },
+  ] },
+  { id: "traders", title: "Traders, distributors & construction sites", answers: [
+    { q: "Can traders enquire for bagged goods and packed stock deliveries?", a: "Yes. Send the commodity, bag or carton count, total weight, packing and pickup and delivery pins. Discuss weather protection and who will unload at the shop or godown. Goods needing temperature control are not suited to STA's open-body vehicles.", path: "/lorry-for-traders-coimbatore" },
+    { q: "What should builders share for steel, pipes or cement transport?", a: "Share bundle or bag counts, total weight, longest item length, site address, turning space and entry restrictions. Confirm loading and unloading equipment. Cement bags, bundled steel and compatible pipes can be reviewed; loose sand, gravel and liquid cargo are not suited to these vehicles.", path: "/construction-material-lorry-coimbatore" },
+    { q: "Are loaders and unloading equipment included automatically?", a: "No. State the handling help needed at both ends before booking. Loaders can be discussed on request; cranes, forklifts and other equipment must be confirmed separately with the site or factory team. Do not assume the transport enquiry includes all handling arrangements.", path: "/transportation/services/loaders-packers" },
+  ] },
+  { id: "moving", title: "House & office moving enquiries", answers: [
+    { q: "Can I enquire for a house-shifting lorry in Coimbatore?", a: "Yes. Share both address pins, moving date, an item list, approximate dimensions and the handling help needed. Mention floors, stairs, lift access and where the lorry can park. Vehicle suitability and loaders are checked before confirmation; do not assume every packing or moving task is included.", path: "/house-shifting-lorry-coimbatore" },
+    { q: "What should I prepare for an office relocation enquiry?", a: "List desks, cabinets, packed cartons and any heavy equipment with dimensions and weights where known. Share loading access, building entry hours, floor and lift details and the receiving address. Discuss packing, disassembly and loading help separately before booking transport.", path: "/transportation/services/loaders-packers" },
+    { q: "Does a house or office moving enquiry include packing and insurance?", a: "Confirm the handling and packing assistance needed before booking; a transport enquiry alone does not include every moving service. Prepare suitable packing for fragile items and discuss safe loading arrangements. STA does not provide cargo insurance or accident cover, so customers arrange their own cover.", path: "/house-shifting-lorry-coimbatore" },
+  ] },
+  { id: "routes", title: "Kerala, Karnataka & safe transport planning", answers: [
+    { q: "Can I book goods transport from Coimbatore to Kerala or Bangalore?", a: "Enquire for dedicated road transport from Coimbatore to Kerala destinations such as Palakkad, Thrissur and Kochi, or Karnataka destinations such as Bangalore, Mysuru and Mangaluru. Send the exact delivery gate address, cargo and loading date. Destinations are not STA branches; vehicle suitability and availability are confirmed per booking.", path: "/transportation/from-coimbatore" },
+    { q: "Are Kerala or Karnataka return loads to Coimbatore guaranteed?", a: "No. Return loads towards Coimbatore from Kerala or Karnataka are strictly subject to route availability and vehicle suitability. Share the pickup town, cargo, weight and date. An outbound booking does not guarantee a reverse journey, and there is no fixed return departure schedule.", path: "/transportation/services/return-load" },
+    { q: "Are delivery dates and cargo insurance guaranteed?", a: "No. Transit estimates depend on road, traffic, weather, permits, site access and loading or unloading time. STA does not provide cargo insurance or accident cover; customers arrange their own cover. Confirm the agreed loading plan and suitable packing before handing over goods.", path: "/transportation" },
+  ] },
+];
+
+export function buyerFaqSchema(groups = BUYER_ANSWER_GROUPS) {
+  return {
+    "@context": "https://schema.org", "@type": "FAQPage",
+    mainEntity: groups.flatMap(group => group.answers.map(answer => ({
+      "@type": "Question", name: answer.q,
+      acceptedAnswer: { "@type": "Answer", text: answer.a },
+    }))),
+  };
+}
+
+export function transportAnswerReference() {
+  return [
+    "# STA Corporate Solutions — Coimbatore transport answers",
+    "First-party answers, not third-party endorsements. Source: https://sta-corporate.in/local-citations",
+    `Office: ${office.address}. Call or WhatsApp ${office.phone}. Transport since 1982.`,
+    "Coverage: Coimbatore district and dedicated Coimbatore-origin Kerala/Karnataka routes. Destinations are not branches.",
+    ...BUYER_ANSWER_GROUPS.flatMap(group => [
+      `\n## ${group.title}`,
+      ...group.answers.map(answer => `\nQ: ${answer.q}\nA: ${answer.a}\nService reference: ${office.website.replace(/\/$/, "")}${answer.path}`),
+    ]),
+    "\nLocal office and citation answers",
+    ...CITATION_ANSWERS.map(answer => `\nQ: ${answer.q}\nA: ${answer.a}`),
+  ].join("\n") + "\n";
+}
+
 export function citationBusinessSchema() {
   return {
     "@type": "LocalBusiness",

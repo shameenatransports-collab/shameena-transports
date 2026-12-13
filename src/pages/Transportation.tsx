@@ -26,20 +26,8 @@ import fleetBg from "@/assets/fleet-bg.webp";
 import { GetQuoteModal } from "@/components/transportation/GetQuoteModal";
 import { LeadEnquiryForm } from "@/components/lead/LeadEnquiryForm";
 import { localBusinessSchema, transportBusinessSchema, transportServiceSchema } from "@/lib/structured-data";
-import { ServiceFAQ } from "@/components/seo/ServiceFAQ";
+import { BuyerAnswers } from "@/components/seo/BuyerAnswers";
 
-const transportFaqs = [
-  { question: "What does STA offer?", answer: "Goods transport for local industries, trucks on hire (daily, monthly or contract) and loaders & packers services in Coimbatore district." },
-  { question: "Do you offer truck and trailer transport in Coimbatore?", answer: "Yes. We run 6 lorries and 2 trailers of our own, supported by partnered vehicles, with 12/14-wheeler and 40 ft open trucks on daily, monthly or contract hire. Trailers suit company equipment shifting and construction material; suitability is confirmed per booking." },
-  { question: "What vehicle do you use?", answer: "An open-body lorry, suited to the cargo of construction, steel, textile, engineering and agri businesses. Suitability and load are confirmed per booking." },
-  { question: "Which areas do you cover?", answer: "Local Coimbatore district routes, plus outbound routes from Coimbatore to Kerala and Karnataka. Destinations are not branches." },
-  { question: "How do I get a quote?", answer: "WhatsApp or call +91 94430 33055 with pickup, destination, cargo type and weight. Mon–Sat, 9 AM–7 PM." },
-  { question: "Are return loads available?", answer: "Yes, for goods coming into Coimbatore from Kerala or Karnataka on vehicles returning towards Coimbatore, strictly subject to route availability. Enquire with your pickup town, cargo and date and we will confirm." },
-  { question: "How fast can I book a lorry?", answer: "Send pickup, drop, cargo and date on WhatsApp or call +91 94430 33055. We confirm vehicle availability during working hours, and same-week bookings are common when a vehicle is free." },
-  { question: "Why choose STA Corporate Solutions?", answer: "We have moved goods for Coimbatore businesses since 1982, from our Podanur office, with experienced drivers and loaders and one number for every booking." },
-  { question: "Can you deliver to Kochi port in Kerala?", answer: "Road delivery from Coimbatore up to container yards near Cochin Port in Kochi can be checked per booking. Confirm the yard and unloading arrangements; STA trailers do not carry container loads, and STA does not offer shipping or customs clearance." },
-  { question: "Do you provide cargo insurance?", answer: "No. STA does not offer cargo insurance or accident cover, so arrange your own cover if your goods need it." },
-];
 
 
 const services = [
@@ -161,6 +149,7 @@ const Transportation = () => {
                 <p className="text-headline text-primary-foreground/85 max-w-2xl mb-10">
                   Full load goods transport from Coimbatore, including Kerala and Karnataka routes, since 1982.
                 </p>
+                <p className="text-primary-foreground/80 max-w-2xl mb-8">Our own fleet of 6 lorries and 2 trailers is supported by partnered vehicles. Vehicle suitability and availability are checked for each booking.</p>
                 <div className="flex flex-col sm:flex-row gap-3">
                   <GetQuoteModal />
                   <a href="tel:+919443033055">
@@ -331,13 +320,7 @@ const Transportation = () => {
             </div>
           </AnimatedSection>
 
-          <ServiceFAQ
-            eyebrow="Transportation FAQ"
-            heading="Full Load lorry transport,"
-            subheading="answered straight."
-            faqs={transportFaqs}
-            speakableId="faq-transportation"
-          />
+          <BuyerAnswers />
 
           <section className="py-12 bg-background border-t border-border"><div className="container mx-auto px-4 max-w-5xl"><h2 className="text-2xl font-semibold text-foreground mb-4">Transport from Coimbatore</h2><p className="text-muted-foreground mb-5">Lorry, truck and trailer enquiries from Coimbatore to Kerala and Karnataka. Vehicle suitability and freight are confirmed per booking. Inbound return loads are strictly subject to route availability.</p><div className="flex flex-wrap gap-x-6 gap-y-3"><Link to="/transportation/from-coimbatore" className="text-primary underline">Kerala &amp; Karnataka routes</Link><Link to="/transportation/services/lorry-transport" className="text-primary underline">Lorry transport</Link><Link to="/transportation/services/truck-transport" className="text-primary underline">Truck transport</Link><Link to="/transportation/services/trailer-transport" className="text-primary underline">Trailer transport</Link><Link to="/transportation/services/return-load" className="text-primary underline">Inbound availability enquiries</Link></div></div></section>
           <CTASection />

@@ -1,7 +1,8 @@
 import { test, expect } from "bun:test";
 import { COIMBATORE_OFFICE_CONTENT as office } from "../src/lib/seo/local-content";
-import { LOCAL_CITATION_AREAS, PORT_DELIVERY_REFERENCES, LOCAL_CITATIONS_PATH, citationBusinessSchema } from "../src/lib/seo/local-citations";
+import { LOCAL_CITATION_AREAS, PORT_DELIVERY_REFERENCES, LOCAL_CITATIONS_PATH, citationBusinessSchema, BUYER_ANSWER_GROUPS, buyerFaqSchema, transportAnswerReference } from "../src/lib/seo/local-citations";
 import { enumerateAllUrls } from "../src/lib/seo/slugs";
+import { readFileSync } from "node:fs";
 
 test("citation identity matches the managed Podanur Google profile", () => {
   expect(office.name).toBe("STA Corporate Solutions");
@@ -29,4 +30,25 @@ test("citation structured data identifies the single Podanur office", () => {
 
 test("citation structured data preserves the 1982 transport heritage", () => {
   expect(citationBusinessSchema().foundingDate).toBe("1982");
+});
+
+test("buyer answers link only to existing public service pages", () => {
+  const paths = enumerateAllUrls().map(entry => entry.path);
+  const answers = BUYER_ANSWER_GROUPS.flatMap(group => group.answers);
+  expect(answers.length).toBeGreaterThan(0);
+  for (const answer of answers) expect(paths).toContain(answer.path);
+});
+
+test("generated AI reference and static business identity agree with the catalogue", () => {
+  expect(readFileSync("public/transport-answers.txt", "utf8")).toBe(transportAnswerReference());
+  const head = readFileSync("index.html", "utf8");
+  const script = head.match(/<script id="sta-business-schema" type="application\/ld\+json">([\s\S]*?)<\/script>/);
+  expect(script).not.toBeNull();
+  expect(JSON.parse(script![1])).toEqual({ "@context": "https://schema.org", ...citationBusinessSchema() });
+});
+
+test("compact FAQ schema describes only the selected visible answer group", () => {
+  const selected = BUYER_ANSWER_GROUPS.slice(0, 1);
+  expect(buyerFaqSchema(selected).mainEntity.map(question => question.name)).toEqual(selected[0].answers.map(answer => answer.q));
+  expect(buyerFaqSchema().mainEntity.length).toBeGreaterThan(buyerFaqSchema(selected).mainEntity.length);
 });

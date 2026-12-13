@@ -63,3 +63,11 @@
 # Geographic SEO & AEO scope (13 Dec 2026)
 - [x] Restrict search coverage, citations, structured data and AI references to Coimbatore district and Kerala/Karnataka routes.
 - [x] Verify allowed routes, excluded origins, citation navigation and sitemap — 42 tests passed; Kerala/Karnataka citation navigation, excluded Chennai noindex, 219-URL sitemap and mobile fit verified; independent review clean.
+
+
+# Search audience & FAQ improvement (13 Dec 2026)
+- [x] Research relevant Indian search demand and competing transport content.
+- [x] Expand useful buyer FAQs and source links without broader geography, pricing or invented endorsements.
+- [x] Verify visible answers, navigation, generated references and mobile presentation — 45 tests passed; homepage and full 17-answer pages, service links, plain-text reference, static business metadata and 390/843px layouts verified. Independent review clean.
+
+- [x] Include and verify house and office moving enquiries alongside factories, traders and construction audiences.
