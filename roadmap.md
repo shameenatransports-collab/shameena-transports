@@ -50,7 +50,7 @@
 - [x] Refresh the outdated foundation checks and fix any confirmed failing findings — all nine checks passed; no failures or website changes needed.
 
 # Coimbatore search improvements (6 Dec 2026)
-- [ ] Add contextual WhatsApp forms to all locality and buyer-intent pages.
-- [ ] Improve existing district hubs and industry cargo pages without duplicate routes.
-- [ ] Connect locality, district and industry pages with shared office identity and citations.
-- [ ] Verify enquiry handoffs, navigation, sitemap and mobile layouts.
+- [x] Add contextual WhatsApp forms to all locality and buyer-intent pages.
+- [x] Improve existing district hubs and industry cargo pages without duplicate routes.
+- [x] Connect locality, district and industry pages with shared office identity and citations.
+- [x] Verify enquiry handoffs, navigation, sitemap and mobile layouts — 34 tests passed; ten pages checked, valid handoff and citations navigation verified, mobile overflow and runtime checks passed. External WhatsApp delivery was not tested.

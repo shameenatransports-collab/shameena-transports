@@ -59,7 +59,7 @@ export default function PillarCityPage() {
       faqs={faqs}
       keywords={keywords}
     >
-      <TransportEnquirySection path={path} route={`${city.name} to `} service="Goods transport" />
+      <TransportEnquirySection path={path} city={city.name} route={`${city.name} to `} service="Goods transport" />
       {city.slug === "coimbatore" && <CoimbatoreOfficeContent />}
       {/* Sub-services grid */}
       <section className="py-20 md:py-24 bg-background">

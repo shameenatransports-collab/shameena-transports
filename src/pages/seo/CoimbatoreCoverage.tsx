@@ -57,7 +57,7 @@ export function AreaPage() {
         { q: `Do you serve companies and individuals in ${a.name}?`, a: "Yes. We handle company dispatches as well as house shifting and personal goods." },
         { q: "Is cargo insured?", a: "No. STA does not provide cargo insurance or accident cover." },
       ]}>
-      <TransportEnquirySection path={areaUrl(a.slug)} route={`${a.name}, Coimbatore to `} service="Lorry, truck or trailer transport" />
+      <TransportEnquirySection path={areaUrl(a.slug)} city={a.name} route={`${a.name}, Coimbatore to `} service="Lorry, truck or trailer transport" />
       <section className="py-16 bg-background"><div className="container mx-auto px-4 max-w-5xl grid md:grid-cols-2 gap-10">
         <div><h2 className="text-2xl font-semibold text-foreground mb-4">Share for a {a.name} pickup</h2><p className="text-muted-foreground mb-6">{a.share}</p><h3 className="font-semibold text-foreground mb-3">Vehicles</h3><VehicleLinks slugs={["lorry", "truck", "trailer"]} /></div>
         <div><h2 className="text-2xl font-semibold text-foreground mb-4">Popular searches</h2><div className="flex flex-wrap gap-2">{forWho.map((x) => <Link key={x.slug} to={INTENT_PATHS(x.slug)} className={pill}>{x.h1}</Link>)}</div>
