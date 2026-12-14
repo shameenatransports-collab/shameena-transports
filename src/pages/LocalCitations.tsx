@@ -18,7 +18,7 @@ export default function LocalCitations() {
     "@context": "https://schema.org", "@type": "WebPage", name: title, url: canonical(LOCAL_CITATIONS_PATH),
     "@id": canonical(`${LOCAL_CITATIONS_PATH}#webpage`),
     description, inLanguage: "en-IN",
-    about: citationBusinessSchema(),
+    about: { "@id": citationBusinessSchema()["@id"] },
     relatedLink: services.map(service => canonical(`/transportation/services/${service.slug}`)),
     breadcrumb: { "@type": "BreadcrumbList", itemListElement: [
       { "@type": "ListItem", position: 1, name: "Home", item: canonical("/") },

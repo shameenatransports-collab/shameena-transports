@@ -50,3 +50,13 @@ Browser checks at the development server covered the homepage, local citations, 
 ## Coverage and limits
 
 The broader content and metadata scanners are stale (June 2026), so their stored passing findings were not treated as current evidence. This audit did not exhaustively review all 219 pages, measure Core Web Vitals, validate external directory registrations, inspect every URL in Google, or test citation inclusion in non-Google AI apps. No new build verification was performed: no app code changed and no build-errors log was available in this session. No SEO findings were marked fixed, and no website content or publishing state was changed.
+
+## Correction verification — 14 December 2026
+
+- Removed the homepage import of the retired `transportBusinessSchema` export. The homepage now renders in the development browser.
+- Service and citation page schemas reference the business ID instead of emitting additional complete business identities. Six sampled pages each contain one complete LocalBusiness identity; parsed JSON-LD is valid JSON.
+- Contact copy explicitly displays Monday–Saturday, 9 AM–7 PM and Closed Sunday. Existing structured data and AI references retain the same hours.
+- Development-browser checks confirmed `/financial-services` and `/edu-consultancy/kochi` each render Page Not Found, with exactly one `noindex, follow` directive for robots, Googlebot and Bingbot. This does not establish a server-level HTTP 404 or completed removal from Google's index.
+- The development sitemap contains 219 unique URLs with no checked retired finance, loan, legal, education, Chennai or Thanjavur paths. The AI answer reference is accessible and contains the confirmed hours.
+- Homepage, local citations, logistics, contact and two retired URLs passed browser checks; the moving FAQ expanded, mobile homepage fit and no JavaScript runtime errors were recorded.
+- These corrections are verified in preview, not yet published. Google Business Profile verification, external directory registrations, Google deindexing and non-Google AI citations were not confirmed in this verification.

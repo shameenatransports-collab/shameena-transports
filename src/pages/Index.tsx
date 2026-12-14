@@ -10,7 +10,7 @@ import { CTASection } from "@/components/home/CTASection";
 import { AnimatedSection } from "@/components/ui/animated-section";
 import { Link } from "react-router-dom";
 import { LeadEnquiryForm } from "@/components/lead/LeadEnquiryForm";
-import { organizationSchema, websiteSchema, transportBusinessSchema } from "@/lib/structured-data";
+import { organizationSchema, websiteSchema } from "@/lib/structured-data";
 import { BuyerAnswers } from "@/components/seo/BuyerAnswers";
 
 const Index = () => {

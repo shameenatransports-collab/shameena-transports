@@ -57,7 +57,7 @@ export function PillarPageShell({
     "@context": "https://schema.org",
     "@type": "Service",
     name: serviceName,
-    provider: citationBusinessSchema(),
+    provider: { "@id": citationBusinessSchema()["@id"] },
     areaServed: serviceArea ?? "Coimbatore district, Tamil Nadu",
     description: metaDescription,
     url,

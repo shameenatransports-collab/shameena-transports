@@ -37,7 +37,7 @@ const contactInfo = [
   {
     icon: Clock,
     title: "Working Hours",
-    details: ["Office: 9 AM - 7 PM", "Booking support by call"],
+    details: ["Mon–Sat, 9 AM–7 PM", "Closed Sunday"],
     action: null,
   },
 ];
