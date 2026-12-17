@@ -1,3 +1,9 @@
+# Coimbatore search page — 17 December 2026
+- [x] Inspect Google's indexed version of the existing Coimbatore transport page — URL unknown to Google.
+- [x] Improve road-transport scope, cargo preparation, buyer FAQs and existing destination links.
+- [ ] Verify the page, shared-content checks and latest build result.
+- [ ] Publish the content and request indexing in Search Console — awaiting owner approval and manual indexing request.
+
 # Google Tag Manager — 17 December 2026
 - [x] Install the supplied GTM container through the existing cookie-choice flow.
 - [x] Verify rejection, acceptance, saved choices and single container loading in the browser.

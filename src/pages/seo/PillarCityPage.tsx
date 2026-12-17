@@ -15,6 +15,7 @@ import { LocalSearchReferences } from "@/components/seo/LocalSearchReferences";
 import { CoimbatoreOfficeContent } from "@/components/seo/CoimbatoreOfficeContent";
 import { ArrowUpRight } from "lucide-react";
 import { TransportEnquirySection } from "@/components/lead/TransportEnquirySection";
+import { DESTINATIONS, laneUrl, LANES_HUB_PATH } from "@/lib/seo/lanes";
 
 /**
  * Programmatic city page for any pillar.
@@ -35,7 +36,9 @@ export default function PillarCityPage() {
   const path = pillarCityUrl(pillar, city.slug);
   const content = localPageContent(pillar, city);
   const { metaTitle, metaDescription } = content;
-  const keywords = [content.heading.toLowerCase(), `${pillar.shortName.toLowerCase()} ${city.stateName.toLowerCase()}`];
+  const keywords = city.slug === "coimbatore"
+    ? ["transporters in coimbatore", "road logistics coimbatore", "lorry transport coimbatore", "truck transport coimbatore", "trailer transport coimbatore", "coimbatore transport office"]
+    : [content.heading.toLowerCase(), `${pillar.shortName.toLowerCase()} ${city.name.toLowerCase()}`];
   const faqs = city.slug === "coimbatore" ? COIMBATORE_OFFICE_CONTENT.faqs : districtTransportFaqs(city);
 
   return (
@@ -53,14 +56,29 @@ export default function PillarCityPage() {
         { name: pillar.name, url: pillarUrl(pillar) },
         { name: city.name, url: path },
       ]}
-      serviceName={`${pillar.name} in ${city.name}`}
+      serviceName={city.slug === "coimbatore" ? "Coimbatore goods transport and road logistics" : `${pillar.name} in ${city.name}`}
       serviceArea={`${city.name}, ${city.stateName}, India`}
-      answer={`STA Corporate Solutions provides open-body lorry transport for pickups in ${city.name}${content.typical ? `, including ${content.typical}` : ""}. Call or WhatsApp +91 94430 33055 with cargo, weight and date to confirm the vehicle and freight.`}
+      answer={city.slug === "coimbatore" ? "STA Corporate Solutions is a Podanur-based goods-transport business serving Coimbatore since 1982. Enquire for lorry, truck or trailer transport of pumps, motors, castings, textiles and packed commercial goods within Coimbatore district or from Coimbatore to Kerala and Karnataka. Call or WhatsApp +91 94430 33055 with both addresses, cargo weight, dimensions and loading date; vehicle suitability and availability are checked before booking." : `STA Corporate Solutions provides open-body lorry transport for pickups in ${city.name}${content.typical ? `, including ${content.typical}` : ""}. Call or WhatsApp +91 94430 33055 with cargo, weight and date to confirm the vehicle and freight.`}
       faqs={faqs}
       keywords={keywords}
     >
       <TransportEnquirySection path={path} city={city.name} route={`${city.name} to `} service="Goods transport" />
       {city.slug === "coimbatore" && <CoimbatoreOfficeContent />}
+      {city.slug === "coimbatore" && (
+        <section className="py-12 md:py-16 bg-muted/40" aria-label="Coimbatore road logistics planning">
+          <div className="container mx-auto px-4 max-w-5xl">
+            <h2 className="text-2xl font-semibold text-foreground mb-4">{COIMBATORE_OFFICE_CONTENT.roadLogistics.heading}</h2>
+            <p className="text-muted-foreground leading-relaxed mb-8">{COIMBATORE_OFFICE_CONTENT.roadLogistics.description}</p>
+            <ol className="grid md:grid-cols-3 gap-6 list-decimal list-inside">
+              {COIMBATORE_OFFICE_CONTENT.roadLogistics.steps.map(step => <li key={step.title} className="rounded-lg border border-border bg-background p-5 font-semibold text-foreground"><span>{step.title}</span><p className="mt-3 font-normal text-muted-foreground leading-relaxed">{step.detail}</p></li>)}
+            </ol>
+            <h3 className="text-xl font-semibold text-foreground mt-10 mb-3">From Coimbatore to Kerala and Karnataka</h3>
+            <p className="text-muted-foreground leading-relaxed mb-5">Choose the actual delivery city for route-specific cargo and access guidance. These are outbound enquiry destinations, not STA branches or scheduled departures. Return journeys towards Coimbatore are strictly subject to route availability.</p>
+            <div className="flex flex-wrap gap-x-6 gap-y-3">{DESTINATIONS.map(destination => <Link key={destination.slug} to={laneUrl(destination.slug)} className="text-primary underline underline-offset-4">Coimbatore to {destination.alias === "Bengaluru" ? destination.alias : destination.name}</Link>)}</div>
+            <Link to={LANES_HUB_PATH} className="inline-block mt-5 text-primary underline underline-offset-4">All Kerala &amp; Karnataka transport routes</Link>
+          </div>
+        </section>
+      )}
       {/* Sub-services grid */}
       <section className="py-20 md:py-24 bg-background">
         <div className="container mx-auto px-4">
