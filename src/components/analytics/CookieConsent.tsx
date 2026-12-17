@@ -10,7 +10,7 @@ import {
 } from "@/components/ui/dialog";
 import { Switch } from "@/components/ui/switch";
 import { Label } from "@/components/ui/label";
-import { trackPageView } from "@/lib/analytics";
+import { initTagManager, trackPageView } from "@/lib/analytics";
 
 interface ConsentPreferences {
   necessary: boolean;
@@ -64,6 +64,9 @@ export function CookieConsent() {
         ad_personalization: prefs.marketing ? "granted" : "denied",
       });
     }
+
+    // Consent updates precede the container bootstrap, including saved choices.
+    initTagManager(prefs);
 
     // The initial SPA page view can run while Consent Mode is still denied.
     // Send it again after analytics consent so GA4 records the visit normally.

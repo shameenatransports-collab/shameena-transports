@@ -92,6 +92,8 @@
         'wait_for_update': 500
       });
       
+      // GTM-PGQNX4PJ loads from the existing consent flow only after both
+      // analytics and marketing permission. No noscript iframe bypasses consent.
       // The real GA4 Measurement ID is injected by the Lovable connector env
       // var and gtag.js is loaded from src/lib/analytics.ts (initAnalytics),
       // after these Consent Mode v2 defaults. No placeholder property is

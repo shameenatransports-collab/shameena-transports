@@ -1,3 +1,9 @@
+# Google Tag Manager — 17 December 2026
+- [x] Install the supplied GTM container through the existing cookie-choice flow.
+- [x] Verify rejection, acceptance, saved choices and single container loading in the browser.
+- [x] Explain GTM's SEO/AEO measurement benefits and its ranking limitations.
+- [ ] Publish the installation — awaiting the owner's publishing approval.
+
 # Publish readiness — 14 December 2026
 - [x] Remove the homepage import of the retired business-schema export.
 - [x] Keep one business identity in the static head; reference it from service and citation pages.

@@ -9,6 +9,22 @@ declare global {
 }
 
 // ============ BOT / AUTOMATION GUARD ============
+export const GTM_CONTAINER_ID = "GTM-PGQNX4PJ";
+
+// Unknown container tags may use either purpose. Require both permissions;
+// analytics-only visitors retain the existing independently configured GA4.
+export const initTagManager = (consent: { analytics: boolean; marketing: boolean }): void => {
+  if (typeof window === "undefined" || !consent.analytics || !consent.marketing) return;
+  if (document.getElementById("sta-google-tag-manager")) return;
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({ "gtm.start": Date.now(), event: "gtm.js" });
+  const script = document.createElement("script");
+  script.id = "sta-google-tag-manager";
+  script.async = true;
+  script.src = `https://www.googletagmanager.com/gtm.js?id=${GTM_CONTAINER_ID}`;
+  document.head.appendChild(script);
+};
+
 // Suppresses GA4 events fired by crawlers, headless browsers, link-preview
 // fetchers and synthetic monitoring so GSC/GA4 numbers reflect real users.
 
