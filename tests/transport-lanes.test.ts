@@ -1,9 +1,8 @@
 import { test, expect } from "bun:test";
 import { bookingDirection, DESTINATIONS, VEHICLES, laneUrl } from "../src/lib/seo/lanes";
-import { RETURN_ORIGINS, returnOriginUrl } from "../src/lib/seo/return-origins";
-import { enumerateAllUrls, isIndexableCitySub } from "../src/lib/seo/slugs";
-import { CITIES } from "../src/lib/seo/cities";
-import { AREAS, areaUrl, AREAS_HUB_PATH } from "../src/lib/seo/coimbatore-coverage";
+import { RETURN_ORIGINS, RETURN_HUB_PATH } from "../src/lib/seo/return-origins";
+import { enumerateAllUrls } from "../src/lib/seo/slugs";
+import { AREAS, AREAS_HUB_PATH } from "../src/lib/seo/coimbatore-coverage";
 import { INTENTS, INTENT_PATHS } from "../src/lib/seo/intents";
 
 test("outbound Bangalore bookings originate in Coimbatore", () => {
@@ -24,19 +23,17 @@ test("return origins are limited to Karnataka and Kerala", () => {
 test("the vehicle catalogue contains only lorry, truck and trailer", () => {
   expect(VEHICLES.map(v => v.slug)).toEqual(["lorry", "truck", "trailer"]);
 });
-test("all outbound lanes and inbound origin pages are in a unique sitemap", () => {
+test("each outbound destination has one page and inbound enquiries share the return-load hub", () => {
   const paths = enumerateAllUrls().map(e => e.path);
   expect(new Set(paths).size).toBe(paths.length);
-  for (const d of DESTINATIONS) for (const v of VEHICLES) expect(paths).toContain(laneUrl(d.slug, v.slug));
-  for (const o of RETURN_ORIGINS) expect(paths).toContain(returnOriginUrl(o.slug));
+  for (const d of DESTINATIONS) expect(paths.filter(p => p.startsWith(laneUrl(d.slug)))).toEqual([laneUrl(d.slug)]);
+  expect(paths).toContain(RETURN_HUB_PATH);
+  expect(paths.some(p => p.startsWith("/transportation/return-load/"))).toBe(false);
 });
-test("return loads do not create misleading local city service combinations", () => {
-  for (const city of CITIES) expect(isIndexableCitySub(city, "return-load")).toBe(false);
-});
-test("Coimbatore areas and customer types are in the sitemap and well-formed", () => {
+test("the areas hub covers every locality and customer types are in the sitemap", () => {
   const paths = enumerateAllUrls().map(e => e.path);
   expect(paths).toContain(AREAS_HUB_PATH);
-  for (const a of AREAS) { expect(paths).toContain(areaUrl(a.slug)); for (const n of a.near) expect(AREAS.map(x => x.slug)).toContain(n); }
+  for (const a of AREAS) expect(a.share.length).toBeGreaterThan(20);
   for (const i of INTENTS) { expect(paths).toContain(INTENT_PATHS(i.slug)); for (const r of i.related) expect(INTENTS.map(x => x.slug)).toContain(r); }
   expect(new Set(AREAS.map(a => a.slug)).size).toBe(AREAS.length);
 });

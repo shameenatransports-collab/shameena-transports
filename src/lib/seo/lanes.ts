@@ -20,13 +20,10 @@ export const DESTINATIONS = [
 ] as const;
 export const INDUSTRIES = [
   { slug: "engineering-pumps", name: "Engineering, Pumps & Motors", cargo: "Crated pumps, motors, machine parts and engineering goods", vehicle: "lorry", preparation: "Crate dimensions, weight per piece, forklift or crane arrangements and tie-down points" },
-  { slug: "foundry-castings", name: "Foundry Castings & Metal Parts", cargo: "Castings and machined metal parts in bins, crates or pallets", vehicle: "lorry", preparation: "Weight per pallet or bin, total load and lifting equipment at both ends" },
+  { slug: "foundry-castings", name: "Foundry Castings", cargo: "Castings and machined metal parts in bins, crates or pallets", vehicle: "lorry", preparation: "Weight per pallet or bin, total load and lifting equipment at both ends" },
   { slug: "textiles-yarn", name: "Textiles & Yarn", cargo: "Textile bales, yarn cartons and packed garment loads", vehicle: "truck", preparation: "Bale or carton count, total weight, packing and rain-protection requirements" },
-  { slug: "construction-steel", name: "Construction Material & Steel", cargo: "Cement bags, bundled steel, TMT bars, pipes and plywood", vehicle: "lorry", preparation: "Longest item length, total weight, site access and unloading equipment" },
-  { slug: "equipment-shifting", name: "Company Equipment Shifting", cargo: "Machinery, company equipment and construction material suitable for a trailer", vehicle: "trailer", preparation: "Equipment dimensions, weight, lifting arrangements, permits and route-access restrictions" },
-  { slug: "packed-goods", name: "Bagged & Packed Goods", cargo: "Bagged grain, feed, sacks and packed commercial cartons", vehicle: "truck", preparation: "Bag or carton count, weight, commodity compatibility and weather-protection needs" },
 ] as const;
-export const laneUrl = (destination: string, vehicle?: string) => `${LANES_HUB_PATH}/${destination}${vehicle ? `/${vehicle}` : ""}`;
+export const laneUrl = (destination: string) => `${LANES_HUB_PATH}/${destination}`;
 
 export const INDUSTRY_GUIDES: Record<string, { keywords: string[]; checks: string[]; faqs: { q: string; a: string }[] }> = {
   "engineering-pumps": {
@@ -35,6 +32,7 @@ export const INDUSTRY_GUIDES: Record<string, { keywords: string[]; checks: strin
     faqs: [
       { q: "Can I book a lorry for pumps and motors from Coimbatore?", a: "Send crate counts, dimensions, weight per piece and both address pins. Our Podanur office checks a suitable lorry, truck or trailer for the actual load; a vehicle is confirmed only after review." },
       { q: "What is needed for textile machinery or engineering equipment shifting?", a: "Provide individual machine dimensions and weights, packing and lifting points. Confirm disconnection, loading and unloading equipment with your factory team. Transport enquiries do not include dismantling, installation or a guarantee for oversize loads." },
+      { q: "What size of crate can you carry?", a: "It depends on the vehicle allotted. Share crate dimensions and weight at booking and we confirm whether it fits within the body height." },
     ],
   },
   "foundry-castings": {
@@ -43,6 +41,7 @@ export const INDUSTRY_GUIDES: Record<string, { keywords: string[]; checks: strin
     faqs: [
       { q: "How do I enquire for foundry casting transport in Coimbatore?", a: "Share casting descriptions, individual and total weights, pallet or bin dimensions and loading gate pins. The Podanur office reviews the cargo and loading arrangements before confirming a vehicle." },
       { q: "Is a trailer always needed for heavy castings?", a: "No. Suitability depends on individual piece weights, dimensions, load distribution, lifting arrangements and route access. Do not assume a trailer or any particular capacity until the booking is reviewed." },
+      { q: "Is the weight of a casting load limited?", a: "Every vehicle has a permitted load. Castings are dense, so weight matters more than volume: share the weight per pallet and in total and we check it before confirming the booking." },
     ],
   },
   "textiles-yarn": {
@@ -55,9 +54,8 @@ export const INDUSTRY_GUIDES: Record<string, { keywords: string[]; checks: strin
   },
 };
 export const industryUrl = (slug: string) => `/transportation/industries/${slug}`;
-export const laneKeywords = (destination: typeof DESTINATIONS[number], vehicle?: typeof VEHICLES[number]) => {
-  const types = vehicle ? [vehicle] : VEHICLES;
-  return [...new Set(types.flatMap(v => [
+export const laneKeywords = (destination: typeof DESTINATIONS[number]) => {
+  return [...new Set(VEHICLES.flatMap(v => [
     `coimbatore to ${destination.name.toLowerCase()} ${v.name.toLowerCase()} transport`,
     `${v.name.toLowerCase()} transport from coimbatore to ${destination.alias.toLowerCase()}`,
   ]))];

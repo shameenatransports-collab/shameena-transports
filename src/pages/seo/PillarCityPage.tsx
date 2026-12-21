@@ -7,9 +7,9 @@ import {
 import {
   pillarUrl,
   pillarCityUrl,
-  pillarCitySubUrl,
   pillarSubUrl,
 } from "@/lib/seo/slugs";
+import NotFound from "../NotFound";
 import { COIMBATORE_OFFICE_CONTENT, localPageContent, districtTransportFaqs } from "@/lib/seo/local-content";
 import { LocalSearchReferences } from "@/components/seo/LocalSearchReferences";
 import { CoimbatoreOfficeContent } from "@/components/seo/CoimbatoreOfficeContent";
@@ -30,7 +30,7 @@ export default function PillarCityPage() {
   const city = getCity(citySlug);
 
   if (!pillar) return <Navigate to="/" replace />;
-  if (!city) return <Navigate to={pillar.path} replace />;
+  if (!city) return <NotFound />;
 
 
   const path = pillarCityUrl(pillar, city.slug);
@@ -79,8 +79,17 @@ export default function PillarCityPage() {
           </div>
         </section>
       )}
-      {/* Sub-services grid */}
-      <section className="py-20 md:py-24 bg-background">
+      {/* Towns link to the service pages; only the Coimbatore hub repeats their summaries. */}
+      {!city.hub && (
+        <section className="py-12 md:py-16 bg-background">
+          <div className="container mx-auto px-4 max-w-5xl">
+            <h2 className="text-2xl font-semibold text-foreground mb-3">Transport services for {city.name} pickups</h2>
+            <p className="text-muted-foreground mb-5">Each page explains what the vehicle carries, its limits and what to tell us for a quote.</p>
+            <div className="flex flex-wrap gap-x-6 gap-y-3">{pillar.sub.map((s) => <Link key={s.slug} to={pillarSubUrl(pillar, s.slug)} className="text-primary underline underline-offset-4">{s.shortName}</Link>)}</div>
+          </div>
+        </section>
+      )}
+      {city.hub && <section className="py-20 md:py-24 bg-background">
         <div className="container mx-auto px-4">
           <div className="max-w-2xl mb-12">
             <span className="text-eyebrow text-primary">{pillar.subLabel}s in {city.name}</span>
@@ -92,7 +101,7 @@ export default function PillarCityPage() {
             {pillar.sub.map((s) => (
               <Link
                 key={s.slug}
-                to={pillarCitySubUrl(pillar, city.slug, s.slug)}
+                to={pillarSubUrl(pillar, s.slug)}
                 className="group rounded-lg border border-border/60 bg-card p-6 hover:border-primary/40 transition-opacity hover:opacity-90"
               >
                 <div className="flex items-start justify-between mb-4">
@@ -104,7 +113,7 @@ export default function PillarCityPage() {
             ))}
           </div>
         </div>
-      </section>
+      </section>}
 
       <section className="py-16 md:py-20 bg-muted/40">
         <div className="container mx-auto px-4 grid lg:grid-cols-2 gap-10">
@@ -129,12 +138,12 @@ export default function PillarCityPage() {
           </div>
         </section>
       )}
-      {pillar.id === "transportation" && content.corridors.length > 0 && (
-        <section className="py-16 bg-background">
-          <div className="container mx-auto px-4">
-            <h2 className="text-2xl font-semibold text-foreground mb-3">Freight route enquiries for {city.name}</h2>
-            <p className="text-muted-foreground mb-6">Route pages are planning references, not fixed departure schedules. Confirm direction and availability for your booking.</p>
-            <div className="flex flex-wrap gap-4">{content.corridors.map((route) => <Link key={route.slug} to={`/transportation/routes/${route.slug}`} className="text-primary underline underline-offset-4">{route.fromName} to {route.toName}</Link>)}</div>
+      {!city.hub && (
+        <section className="py-12 bg-background">
+          <div className="container mx-auto px-4 max-w-5xl">
+            <h2 className="text-2xl font-semibold text-foreground mb-3">Beyond {city.name}</h2>
+            <p className="text-muted-foreground mb-4">Local connections: {content.connections}. Kerala and Karnataka journeys are confirmed per booking.</p>
+            <Link to={LANES_HUB_PATH} className="text-primary underline underline-offset-4">Kerala &amp; Karnataka routes from Coimbatore</Link>
           </div>
         </section>
       )}
@@ -158,7 +167,6 @@ export default function PillarCityPage() {
             >
               All {pillar.name} →
             </Link>
-            <Link to="/services" className="px-4 py-2 text-primary underline">All services</Link>
             <Link to="/service-areas" className="px-4 py-2 text-primary underline">Coimbatore directory</Link>
           </div>
         </div>

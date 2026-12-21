@@ -6,11 +6,6 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://sta-corporate.in/services/transport-categories</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://sta-corporate.in/about</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -49,11 +44,6 @@
     <loc>https://sta-corporate.in/transportation</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/services/open-body-lorry</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sta-corporate.in/transportation/services/return-load</loc>
@@ -106,37 +96,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://sta-corporate.in/transportation/services/pump-motor-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/services/foundry-casting-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/services/full-load</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/services/textile-cargo</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/services/construction-material</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://sta-corporate.in/transportation/services/factory-shifting</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/services/trucks-on-hire</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -146,119 +106,9 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://sta-corporate.in/transportation/services/door-to-door</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/services/intercity-freight</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://sta-corporate.in/transportation/coimbatore</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/coimbatore/open-body-lorry</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/coimbatore/lorry-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/coimbatore/truck-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/coimbatore/trailer-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/coimbatore/freight-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/coimbatore/logistics</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/coimbatore/cement-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/coimbatore/steel-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/coimbatore/pipe-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/coimbatore/bagged-goods-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/coimbatore/pump-motor-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/coimbatore/foundry-casting-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/coimbatore/full-load</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/coimbatore/textile-cargo</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/coimbatore/construction-material</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/coimbatore/factory-shifting</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/coimbatore/trucks-on-hire</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/coimbatore/loaders-packers</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/coimbatore/door-to-door</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/coimbatore/intercity-freight</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
   </url>
   <url>
     <loc>https://sta-corporate.in/transportation/pollachi</loc>
@@ -266,119 +116,9 @@
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://sta-corporate.in/transportation/pollachi/open-body-lorry</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/pollachi/lorry-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/pollachi/truck-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/pollachi/trailer-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/pollachi/cement-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/pollachi/steel-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/pollachi/bagged-goods-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/pollachi/full-load</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/pollachi/construction-material</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/pollachi/trucks-on-hire</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/pollachi/loaders-packers</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
     <loc>https://sta-corporate.in/transportation/mettupalayam</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/mettupalayam/open-body-lorry</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/mettupalayam/lorry-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/mettupalayam/truck-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/mettupalayam/trailer-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/mettupalayam/cement-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/mettupalayam/steel-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/mettupalayam/bagged-goods-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/mettupalayam/full-load</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/mettupalayam/construction-material</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/mettupalayam/trucks-on-hire</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/mettupalayam/loaders-packers</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
   </url>
   <url>
     <loc>https://sta-corporate.in/transportation/sulur</loc>
@@ -386,119 +126,9 @@
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://sta-corporate.in/transportation/sulur/open-body-lorry</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/sulur/lorry-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/sulur/truck-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/sulur/trailer-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/sulur/cement-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/sulur/steel-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/sulur/bagged-goods-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/sulur/full-load</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/sulur/construction-material</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/sulur/trucks-on-hire</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/sulur/loaders-packers</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
     <loc>https://sta-corporate.in/transportation/annur</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/annur/open-body-lorry</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/annur/lorry-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/annur/truck-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/annur/trailer-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/annur/cement-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/annur/steel-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/annur/bagged-goods-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/annur/full-load</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/annur/construction-material</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/annur/trucks-on-hire</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/annur/loaders-packers</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
   </url>
   <url>
     <loc>https://sta-corporate.in/transportation/madukkarai</loc>
@@ -506,194 +136,9 @@
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://sta-corporate.in/transportation/madukkarai/open-body-lorry</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/madukkarai/lorry-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/madukkarai/truck-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/madukkarai/trailer-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/madukkarai/cement-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/madukkarai/steel-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/madukkarai/bagged-goods-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/madukkarai/full-load</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/madukkarai/construction-material</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/madukkarai/trucks-on-hire</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/madukkarai/loaders-packers</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
     <loc>https://sta-corporate.in/transportation/kinathukadavu</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/kinathukadavu/open-body-lorry</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/kinathukadavu/lorry-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/kinathukadavu/truck-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/kinathukadavu/trailer-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/kinathukadavu/cement-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/kinathukadavu/steel-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/kinathukadavu/bagged-goods-transport</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/kinathukadavu/full-load</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/kinathukadavu/construction-material</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/kinathukadavu/trucks-on-hire</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/kinathukadavu/loaders-packers</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/routes/coimbatore-to-pollachi</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/routes/coimbatore-to-mettupalayam</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/routes/coimbatore-to-sulur</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/routes/coimbatore-to-annur</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/routes/coimbatore-to-madukkarai</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/routes/coimbatore-to-kinathukadavu</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/return-load/bangalore</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/return-load/mysuru</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/return-load/mangaluru</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/return-load/kochi</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/return-load/thrissur</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/return-load/palakkad</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/return-load/kozhikode</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/return-load/kottayam</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/return-load/thiruvananthapuram</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://sta-corporate.in/transportation/from-coimbatore</loc>
@@ -701,104 +146,54 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://sta-corporate.in/transportation/from-coimbatore/bangalore</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sta-corporate.in/transportation/from-coimbatore/mysuru</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sta-corporate.in/transportation/from-coimbatore/mangaluru</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sta-corporate.in/transportation/from-coimbatore/kochi</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sta-corporate.in/transportation/from-coimbatore/thrissur</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sta-corporate.in/transportation/from-coimbatore/palakkad</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sta-corporate.in/transportation/from-coimbatore/kozhikode</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sta-corporate.in/transportation/from-coimbatore/kottayam</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sta-corporate.in/transportation/from-coimbatore/thiruvananthapuram</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://sta-corporate.in/transportation/coimbatore/areas</loc>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/coimbatore/areas/podanur</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/coimbatore/areas/kurichi</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/coimbatore/areas/ganapathy</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/coimbatore/areas/singanallur</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/coimbatore/areas/peelamedu</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/coimbatore/areas/saravanampatti</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/coimbatore/areas/thudiyalur</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/coimbatore/areas/kalapatti</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/coimbatore/areas/vilankurichi</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/coimbatore/areas/neelambur</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/coimbatore/areas/irugur</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/coimbatore/areas/ukkadam</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/coimbatore/areas/town-hall-oppanakara-street</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/coimbatore/areas/rs-puram</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/coimbatore/areas/vadavalli</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/coimbatore/areas/kovaipudur</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/coimbatore/areas/kuniyamuthur</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/coimbatore/areas/eachanari</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/coimbatore/areas/malumichampatti</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sta-corporate.in/lorry-on-hire-coimbatore</loc>
@@ -806,22 +201,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://sta-corporate.in/lorry-on-rent-coimbatore</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/lorry-booking-coimbatore</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://sta-corporate.in/truck-on-hire-coimbatore</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/truck-rental-coimbatore</loc>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -837,11 +217,6 @@
   </url>
   <url>
     <loc>https://sta-corporate.in/transporters-in-coimbatore</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transport-company-coimbatore</loc>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -886,186 +261,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://sta-corporate.in/transportation/from-coimbatore/bangalore</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/from-coimbatore/bangalore/lorry</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/from-coimbatore/bangalore/truck</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/from-coimbatore/bangalore/trailer</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/from-coimbatore/mysuru</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/from-coimbatore/mysuru/lorry</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/from-coimbatore/mysuru/truck</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/from-coimbatore/mysuru/trailer</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/from-coimbatore/mangaluru</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/from-coimbatore/mangaluru/lorry</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/from-coimbatore/mangaluru/truck</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/from-coimbatore/mangaluru/trailer</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/from-coimbatore/kochi</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/from-coimbatore/kochi/lorry</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/from-coimbatore/kochi/truck</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/from-coimbatore/kochi/trailer</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/from-coimbatore/thrissur</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/from-coimbatore/thrissur/lorry</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/from-coimbatore/thrissur/truck</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/from-coimbatore/thrissur/trailer</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/from-coimbatore/palakkad</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/from-coimbatore/palakkad/lorry</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/from-coimbatore/palakkad/truck</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/from-coimbatore/palakkad/trailer</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/from-coimbatore/kozhikode</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/from-coimbatore/kozhikode/lorry</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/from-coimbatore/kozhikode/truck</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/from-coimbatore/kozhikode/trailer</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/from-coimbatore/kottayam</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/from-coimbatore/kottayam/lorry</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/from-coimbatore/kottayam/truck</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/from-coimbatore/kottayam/trailer</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/from-coimbatore/thiruvananthapuram</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/from-coimbatore/thiruvananthapuram/lorry</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/from-coimbatore/thiruvananthapuram/truck</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/from-coimbatore/thiruvananthapuram/trailer</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://sta-corporate.in/transportation/industries/engineering-pumps</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1077,21 +272,6 @@
   </url>
   <url>
     <loc>https://sta-corporate.in/transportation/industries/textiles-yarn</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/industries/construction-steel</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/industries/equipment-shifting</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sta-corporate.in/transportation/industries/packed-goods</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

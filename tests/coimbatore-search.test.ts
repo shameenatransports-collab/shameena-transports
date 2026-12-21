@@ -1,6 +1,6 @@
 import { test, expect } from "bun:test";
 import { CITIES } from "../src/lib/seo/cities";
-import { AREAS, areaUrl } from "../src/lib/seo/coimbatore-coverage";
+import { AREAS, AREAS_HUB_PATH } from "../src/lib/seo/coimbatore-coverage";
 import { INTENTS, INTENT_PATHS } from "../src/lib/seo/intents";
 import { INDUSTRY_GUIDES, industryUrl } from "../src/lib/seo/lanes";
 import { enumerateAllUrls } from "../src/lib/seo/slugs";
@@ -9,7 +9,7 @@ import { transportEnquiryUrl } from "../src/lib/transport-enquiry";
 test("all 19 locality and buyer-intent handoffs retain service and source at one WhatsApp destination", () => {
   expect(AREAS).toHaveLength(19);
   const contexts = [
-    ...AREAS.map(area => ({ path: areaUrl(area.slug), route: `${area.name}, Coimbatore to Kochi`, service: "Goods transport" })),
+    ...AREAS.map(area => ({ path: AREAS_HUB_PATH, route: `${area.name}, Coimbatore to Kochi`, service: "Goods transport" })),
     ...INTENTS.map(intent => ({ path: INTENT_PATHS(intent.slug), route: "Coimbatore to Pollachi", service: intent.h1 })),
   ];
   for (const context of contexts) {

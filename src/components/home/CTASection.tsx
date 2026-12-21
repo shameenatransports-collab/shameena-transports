@@ -30,7 +30,7 @@ export function CTASection() {
             </h2>
             <p className="text-headline text-background/70 max-w-2xl mx-auto mb-12">
               Need a lorry or a freight quote? Call or WhatsApp for a guided enquiry
-              across Coimbatore and all of Tamil Nadu.
+              across Coimbatore district, and from Coimbatore to Kerala and Karnataka.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-3 justify-center">

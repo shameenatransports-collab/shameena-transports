@@ -1,10 +1,5 @@
 import { Helmet } from "react-helmet-async";
-import {
-  Accordion,
-  AccordionContent,
-  AccordionItem,
-  AccordionTrigger,
-} from "@/components/ui/accordion";
+import { ChevronDown } from "lucide-react";
 import { ScrollReveal } from "@/components/ui/scroll-reveal";
 
 export interface FAQ {
@@ -68,25 +63,23 @@ export function ServiceFAQ({
 
         <ScrollReveal>
           <div className="max-w-3xl mx-auto">
-            <Accordion type="single" collapsible className="space-y-3">
-              {faqs.map((faq, i) => (
-                <AccordionItem
-                  key={i}
-                  value={`faq-${i}`}
-                  className="bg-card rounded-2xl border border-border/60 px-6 data-[state=open]:shadow-md transition-shadow duration-500 ease-apple"
+            {/* Native disclosure: closed answers stay in the HTML for search and AI crawlers. */}
+            <div className="space-y-3">
+              {faqs.map((faq) => (
+                <details
+                  key={faq.question}
+                  className="group bg-card rounded-2xl border border-border/60 px-6 open:shadow-md transition-shadow duration-500 ease-apple"
                 >
-                  <AccordionTrigger className="text-left text-[15px] font-semibold text-foreground hover:no-underline tracking-tight py-5">
+                  <summary className="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden text-left text-[15px] font-semibold text-foreground tracking-tight py-5">
                     {faq.question}
-                  </AccordionTrigger>
-                  <AccordionContent
-                    className="text-muted-foreground leading-relaxed pb-5 text-[14.5px]"
-                    data-speakable="true"
-                  >
+                    <ChevronDown className="h-4 w-4 shrink-0 transition-transform duration-200 group-open:rotate-180" />
+                  </summary>
+                  <p className="text-muted-foreground leading-relaxed pb-5 text-[14.5px]" data-speakable="true">
                     {faq.answer}
-                  </AccordionContent>
-                </AccordionItem>
+                  </p>
+                </details>
               ))}
-            </Accordion>
+            </div>
           </div>
         </ScrollReveal>
       </div>

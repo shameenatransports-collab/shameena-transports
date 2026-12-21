@@ -37,14 +37,14 @@ const services = [
     description: "Dedicated truck for your exclusive cargo across Coimbatore district. Complete control, faster delivery with no intermediate stops.",
     isPrimary: true,
     features: ["Dedicated lorry", "Direct delivery", "Experienced handling"],
-    link: "/transportation/services/full-load"
+    link: "/full-truck-load-coimbatore"
   },
   {
     icon: Truck,
     title: "Trucks on Hire",
     description: "Trucks on hire for local and long-distance needs: 12-wheeler / 14-wheeler and open trucks (40 ft platform), on a daily, monthly or contract basis.",
     features: ["12 / 14-wheeler", "40 ft open trucks", "Daily · Monthly · Contract"],
-    link: "/transportation/services/trucks-on-hire"
+    link: "/truck-on-hire-coimbatore"
   },
   {
     icon: Warehouse,
@@ -58,14 +58,14 @@ const services = [
     title: "Textile & Industrial Cargo",
     description: "Specialized handling for textile bales and industrial equipment in Coimbatore.",
     features: ["Expert handling", "Textile specialist", "Industrial cargo"],
-    link: "/transportation/services/textile-cargo"
+    link: "/transportation/industries/textiles-yarn"
   },
   {
     icon: Building2,
     title: "Construction Material",
     description: "Transport for cement bags, bundled steel, pipes and building material; cargo suitability confirmed per booking.",
     features: ["Heavy loads", "Open-body vehicles", "Material safety"],
-    link: "/transportation/services/construction-material"
+    link: "/construction-material-lorry-coimbatore"
   },
   {
     icon: Warehouse,

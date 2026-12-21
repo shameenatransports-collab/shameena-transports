@@ -54,49 +54,29 @@ Origins: Palakkad, Thrissur, Kochi, Kozhikode, Kottayam and Thiruvananthapuram i
 
 - https://sta-corporate.in/open-body-lorry-coimbatore
 - https://sta-corporate.in/transportation
-- https://sta-corporate.in/transportation/coimbatore/open-body-lorry (open-body lorry, Coimbatore)
-- https://sta-corporate.in/transportation/pollachi/open-body-lorry (open-body lorry, Pollachi)
-- https://sta-corporate.in/transportation/mettupalayam/open-body-lorry (open-body lorry, Mettupalayam)
-- https://sta-corporate.in/transportation/sulur/open-body-lorry (open-body lorry, Sulur)
-- https://sta-corporate.in/transportation/annur/open-body-lorry (open-body lorry, Annur)
-- https://sta-corporate.in/transportation/madukkarai/open-body-lorry (open-body lorry, Madukkarai)
-- https://sta-corporate.in/transportation/kinathukadavu/open-body-lorry (open-body lorry, Kinathukadavu)
 
 ## Coimbatore-origin routes
 Outbound origin: Coimbatore, Tamil Nadu. Destinations are not branches. Vehicle, load, date and freight confirmed per booking. Return loads towards Coimbatore are strictly subject to route availability; never guaranteed.
 - https://sta-corporate.in/transportation/from-coimbatore
 - https://sta-corporate.in/transportation/from-coimbatore/bangalore
-- https://sta-corporate.in/transportation/return-load/bangalore
 - https://sta-corporate.in/transportation/from-coimbatore/mysuru
-- https://sta-corporate.in/transportation/return-load/mysuru
 - https://sta-corporate.in/transportation/from-coimbatore/mangaluru
-- https://sta-corporate.in/transportation/return-load/mangaluru
 - https://sta-corporate.in/transportation/from-coimbatore/kochi
-- https://sta-corporate.in/transportation/return-load/kochi
 - https://sta-corporate.in/transportation/from-coimbatore/thrissur
-- https://sta-corporate.in/transportation/return-load/thrissur
 - https://sta-corporate.in/transportation/from-coimbatore/palakkad
-- https://sta-corporate.in/transportation/return-load/palakkad
 - https://sta-corporate.in/transportation/from-coimbatore/kozhikode
-- https://sta-corporate.in/transportation/return-load/kozhikode
 - https://sta-corporate.in/transportation/from-coimbatore/kottayam
-- https://sta-corporate.in/transportation/return-load/kottayam
 - https://sta-corporate.in/transportation/from-coimbatore/thiruvananthapuram
-- https://sta-corporate.in/transportation/return-load/thiruvananthapuram
 
 ## Coimbatore search-intent pages (lorry, truck and trailer)
 
 Pages written around what buyers search: hire, rent, booking, transporters, factories, builders, contractors, traders and house shifting. No prices published; no cargo insurance; return loads on availability only.
 
-- https://sta-corporate.in/lorry-on-hire-coimbatore (Lorry on Hire in Coimbatore)
-- https://sta-corporate.in/lorry-on-rent-coimbatore (Lorry on Rent in Coimbatore)
-- https://sta-corporate.in/lorry-booking-coimbatore (Book a Lorry in Coimbatore)
-- https://sta-corporate.in/truck-on-hire-coimbatore (Truck on Hire in Coimbatore)
-- https://sta-corporate.in/truck-rental-coimbatore (Truck Rental in Coimbatore)
+- https://sta-corporate.in/lorry-on-hire-coimbatore (Lorry on Hire and Rent in Coimbatore)
+- https://sta-corporate.in/truck-on-hire-coimbatore (Truck on Hire and Rent in Coimbatore)
 - https://sta-corporate.in/trailer-on-hire-coimbatore (Trailer on Hire in Coimbatore)
 - https://sta-corporate.in/full-truck-load-coimbatore (Full Truck Load (FTL) Transport in Coimbatore)
-- https://sta-corporate.in/transporters-in-coimbatore (Transporters in Coimbatore)
-- https://sta-corporate.in/transport-company-coimbatore (Transport Company in Coimbatore)
+- https://sta-corporate.in/transporters-in-coimbatore (Transporters and Transport Company in Coimbatore)
 - https://sta-corporate.in/goods-transport-service-coimbatore (Goods Transport Service in Coimbatore for Companies)
 - https://sta-corporate.in/factory-goods-transport-coimbatore (Factory Goods Transport in Coimbatore)
 - https://sta-corporate.in/machinery-transport-coimbatore (Machinery and Equipment Transport in Coimbatore)
@@ -105,26 +85,7 @@ Pages written around what buyers search: hire, rent, booking, transporters, fact
 - https://sta-corporate.in/transport-contractor-coimbatore (Transport Contractor in Coimbatore for Building Sites)
 - https://sta-corporate.in/lorry-for-traders-coimbatore (Lorry for Traders and Dealers in Coimbatore)
 - https://sta-corporate.in/house-shifting-lorry-coimbatore (Lorry for House Shifting in Coimbatore)
-- https://sta-corporate.in/transportation/coimbatore/areas (hub and area pages)
-- https://sta-corporate.in/transportation/coimbatore/areas/podanur
-- https://sta-corporate.in/transportation/coimbatore/areas/kurichi
-- https://sta-corporate.in/transportation/coimbatore/areas/ganapathy
-- https://sta-corporate.in/transportation/coimbatore/areas/singanallur
-- https://sta-corporate.in/transportation/coimbatore/areas/peelamedu
-- https://sta-corporate.in/transportation/coimbatore/areas/saravanampatti
-- https://sta-corporate.in/transportation/coimbatore/areas/thudiyalur
-- https://sta-corporate.in/transportation/coimbatore/areas/kalapatti
-- https://sta-corporate.in/transportation/coimbatore/areas/vilankurichi
-- https://sta-corporate.in/transportation/coimbatore/areas/neelambur
-- https://sta-corporate.in/transportation/coimbatore/areas/irugur
-- https://sta-corporate.in/transportation/coimbatore/areas/ukkadam
-- https://sta-corporate.in/transportation/coimbatore/areas/town-hall-oppanakara-street
-- https://sta-corporate.in/transportation/coimbatore/areas/rs-puram
-- https://sta-corporate.in/transportation/coimbatore/areas/vadavalli
-- https://sta-corporate.in/transportation/coimbatore/areas/kovaipudur
-- https://sta-corporate.in/transportation/coimbatore/areas/kuniyamuthur
-- https://sta-corporate.in/transportation/coimbatore/areas/eachanari
-- https://sta-corporate.in/transportation/coimbatore/areas/malumichampatti
+- https://sta-corporate.in/transportation/coimbatore/areas (what to share for each Coimbatore area)
 
 
 ## Transport buyer questions and source references

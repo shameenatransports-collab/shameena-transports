@@ -2,6 +2,7 @@ import { Link, Navigate } from "react-router-dom";
 import { PillarPageShell } from "@/components/seo/PillarPageShell";
 import { INTENTS, INTENT_BY_SLUG, BUYER_LABEL, Buyer, Intent, INTENT_PATHS } from "@/lib/seo/intents";
 import { VEHICLES } from "@/lib/seo/lanes";
+import { composeDescription } from "@/lib/seo/meta";
 import { TransportEnquirySection } from "@/components/lead/TransportEnquirySection";
 import { LocalSearchReferences } from "@/components/seo/LocalSearchReferences";
 
@@ -17,7 +18,7 @@ export function IntentPage({ slug }: { slug: string }) {
   const vehicles = VEHICLES.filter((v) => i.vehicles.includes(v.slug as Intent["vehicles"][number]));
   const faqs = [...i.faqs, { q: "Does STA provide cargo insurance?", a: "No. STA does not provide cargo insurance or accident cover." }];
   return (
-    <PillarPageShell title={i.h1} metaTitle={`${i.h1} | STA`} metaDescription={`${i.h1}: lorry, truck and trailer from Podanur, Coimbatore since 1982. WhatsApp or call +91 94430 33055.`} path={INTENT_PATHS(i.slug)} eyebrow={`Coimbatore · ${BUYER_LABEL[i.buyer]}`} intro={i.answer} answer={`${i.answer} ${NOTE}`} breadcrumbs={[...crumbs, { name: i.h1, url: INTENT_PATHS(i.slug) }]} serviceName={i.h1} serviceArea="Coimbatore, Tamil Nadu" keywords={[i.primary, ...i.variants]} faqs={faqs}>
+    <PillarPageShell title={i.h1} metaTitle={`${i.h1} | STA`} metaDescription={composeDescription(`${i.h1}: STA Corporate Solutions, Podanur, since 1982.`, `${i.guideTitle}, and what to share.`, "Call or WhatsApp +91 94430 33055.")} path={INTENT_PATHS(i.slug)} eyebrow={`Coimbatore · ${BUYER_LABEL[i.buyer]}`} intro={i.answer} answer={`${i.answer} ${NOTE}`} breadcrumbs={[...crumbs, { name: i.h1, url: INTENT_PATHS(i.slug) }]} serviceName={i.h1} serviceArea="Coimbatore, Tamil Nadu" keywords={[i.primary, ...i.variants]} faqs={faqs}>
       <TransportEnquirySection path={INTENT_PATHS(i.slug)} route="Coimbatore to " service={i.h1} />
       <section className="py-16 bg-background"><div className="container mx-auto px-4 max-w-5xl grid md:grid-cols-2 gap-10">
         <div><h2 className="text-2xl font-semibold text-foreground mb-4">{i.guideTitle}</h2><ul className="list-disc pl-5 space-y-2.5 text-muted-foreground">{i.guide.map((g) => <li key={g}>{g}</li>)}</ul></div>
@@ -27,7 +28,7 @@ export function IntentPage({ slug }: { slug: string }) {
       <section className="py-12 bg-muted/40"><div className="container mx-auto px-4 max-w-5xl">
         <p className="text-eyebrow text-primary mb-3">Also searched</p>
         <div className="flex flex-wrap gap-2 mb-6">{i.related.map((r) => INTENT_BY_SLUG[r]).filter(Boolean).map((r) => <Link key={r.slug} to={INTENT_PATHS(r.slug)} className={pill}>{r.h1}</Link>)}</div>
-        <p className="text-sm text-muted-foreground">{NOTE} <Link className={link} to={INTENT_HUB}>All Coimbatore lorry, truck and trailer pages</Link>. Routes: <Link className={link} to="/transportation/from-coimbatore">Coimbatore to Kerala and Karnataka</Link>.</p>
+        <p className="text-sm text-muted-foreground">{NOTE} <Link className={link} to={INTENT_HUB}>Coimbatore areas and customer types</Link>. Routes: <Link className={link} to="/transportation/from-coimbatore">Coimbatore to Kerala and Karnataka</Link>.</p>
       </div></section>
       <LocalSearchReferences path={INTENT_PATHS(i.slug)} />
     </PillarPageShell>

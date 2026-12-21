@@ -20,13 +20,12 @@ const Index = () => {
         <title>Transport &amp; Road Logistics Coimbatore | STA Since 1982</title>
         <meta name="description" content="Coimbatore transporters for full-load lorry, truck and trailer dispatches. Podanur office since 1982. Kerala/Karnataka routes. Call or WhatsApp 94430 33055." />
         <meta name="keywords" content="transporters in coimbatore, logistics company in coimbatore, lorry transport in coimbatore, truck transport in coimbatore, trailer transport in coimbatore, goods transport coimbatore, freight transport coimbatore, road logistics coimbatore, transport and logistics coimbatore, coimbatore transport office, trucks on hire coimbatore, open body lorry coimbatore, lorry booking coimbatore, equipment shifting coimbatore, factory shifting coimbatore" />
-        <link rel="canonical" href="https://sta-corporate.in" />
-        <link rel="alternate" hrefLang="en-IN" href="https://sta-corporate.in" />
-        <link rel="alternate" hrefLang="x-default" href="https://sta-corporate.in" />
-        <meta property="og:url" content="https://sta-corporate.in" />
+        <link rel="canonical" href="https://sta-corporate.in/" />
+        <link rel="alternate" hrefLang="en-IN" href="https://sta-corporate.in/" />
+        <link rel="alternate" hrefLang="x-default" href="https://sta-corporate.in/" />
+        <meta property="og:url" content="https://sta-corporate.in/" />
         <meta property="og:title" content="STA Corporate Solutions | Lorry Transport Since 1982 · Coimbatore" />
         <meta property="og:description" content="Goods transport, trucks on hire and loaders & packers from Coimbatore since 1982; Kerala and Karnataka routes confirmed per booking." />
-        <meta property="og:image" content="https://sta-corporate.in/og-image.jpg" />
         <meta property="og:type" content="website" />
         <meta property="og:locale" content="en_IN" />
         <meta name="geo.region" content="IN-TN" />

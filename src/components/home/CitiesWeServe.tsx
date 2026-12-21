@@ -27,7 +27,7 @@ export function CitiesWeServe() {
             return (
               <Link
                 key={slug}
-                to={`/${slug}`}
+                to={`/transportation/${slug}`}
                 className="group block focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-lg"
                 aria-label={`STA Corporate Solutions in ${city.name}`}
               >

@@ -54,7 +54,7 @@ const C = (from: string, to: string, distanceKm: number): Corridor => {
 };
 
 export const CORRIDORS: Corridor[] = [
-  C("coimbatore", "pollachi", 40),
+  C("coimbatore", "pollachi", 44),
   C("coimbatore", "mettupalayam", 35),
   C("coimbatore", "sulur", 20),
   C("coimbatore", "annur", 35),

@@ -13,7 +13,6 @@ import Index from "./pages/Index";
 
 const About = lazy(() => import("./pages/About"));
 const Transportation = lazy(() => import("./pages/Transportation"));
-const Services = lazy(() => import("./pages/Services"));
 const OpenBodyLorry = lazy(() => import("./pages/OpenBodyLorry"));
 const ServiceAreas = lazy(() => import("./pages/ServiceAreas"));
 const Contact = lazy(() => import("./pages/Contact"));
@@ -22,7 +21,6 @@ const Privacy = lazy(() => import("./pages/Privacy"));
 const DataRequest = lazy(() => import("./pages/DataRequest"));
 const Terms = lazy(() => import("./pages/Terms"));
 const AreasHub = lazy(() => import("./pages/seo/CoimbatoreCoverage").then((m) => ({ default: m.AreasHub })));
-const AreaPage = lazy(() => import("./pages/seo/CoimbatoreCoverage").then((m) => ({ default: m.AreaPage })));
 const IntentPage = lazy(() => import("./pages/seo/IntentPages").then((m) => ({ default: m.IntentPage })));
 import { INTENTS } from "./lib/seo/intents";
 const LegacyRoute = lazy(() => import("./pages/LegacyRoute"));
@@ -30,9 +28,6 @@ const LegacyRoute = lazy(() => import("./pages/LegacyRoute"));
 // Programmatic SEO templates
 const PillarCityPage = lazy(() => import("./pages/seo/PillarCityPage"));
 const PillarSubPage = lazy(() => import("./pages/seo/PillarSubPage"));
-const PillarCitySubPage = lazy(() => import("./pages/seo/PillarCitySubPage"));
-const RouteCorridorPage = lazy(() => import("./pages/seo/RouteCorridorPage"));
-const ReturnLoadPage = lazy(() => import("./pages/seo/ReturnLoadPage"));
 
 const LanePages = lazy(() => import("./pages/seo/LanePages"));
 
@@ -68,27 +63,15 @@ const App = () => (
                     <Route path="/transportation" element={<Transportation />} />
                     
 
-                    <Route path="/services/transport-categories" element={<Services />} />
-
                     {/* Pillar × sub-service (no city) */}
                     <Route path="/transportation/services/:sub" element={<PillarSubPage />} />
                     
 
                     <Route path="/transportation/from-coimbatore" element={<LanePages />} />
                     <Route path="/transportation/from-coimbatore/:destination" element={<LanePages />} />
-                    <Route path="/transportation/from-coimbatore/:destination/:vehicle" element={<LanePages />} />
                     <Route path="/transportation/industries/:industry" element={<LanePages />} />
                     <Route path="/transportation/coimbatore/areas" element={<AreasHub />} />
-                    <Route path="/transportation/coimbatore/areas/:area" element={<AreaPage />} />
                     {INTENTS.map((i) => <Route key={i.slug} path={`/${i.slug}`} element={<IntentPage slug={i.slug} />} />)}
-                    {/* Special sub-types */}
-                    <Route path="/transportation/routes/:slug" element={<RouteCorridorPage />} />
-                    <Route path="/transportation/return-load/:origin" element={<ReturnLoadPage />} />
-
-                    {/* Pillar × city × sub */}
-                    <Route path="/transportation/:city/:sub" element={<PillarCitySubPage />} />
-                    
-
                     {/* Pillar × city */}
                     <Route path="/transportation/:city" element={<PillarCityPage />} />
                     
