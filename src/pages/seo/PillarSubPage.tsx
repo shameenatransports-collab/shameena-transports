@@ -1,10 +1,14 @@
-import { RETURN_ORIGINS, returnOriginUrl } from "@/lib/seo/return-origins";
-import { localPageContent, practiceHeritage } from "@/lib/seo/local-content";
+import { RETURN_ORIGINS } from "@/lib/seo/return-origins";
+import { DESTINATIONS, laneUrl } from "@/lib/seo/lanes";
+import { SERVICE_HOME } from "@/lib/seo/merged-pages";
+import { composeDescription } from "@/lib/seo/meta";
+import NotFound from "../NotFound";
+import { practiceHeritage } from "@/lib/seo/local-content";
 import { useParams, useLocation, Link, Navigate } from "react-router-dom";
 import { getPillar, getSub } from "@/lib/seo/pillars";
-import { HUB_CITIES } from "@/lib/seo/cities";
-import { PillarPageShell, KeywordList } from "@/components/seo/PillarPageShell";
-import { pillarUrl, pillarSubUrl, pillarCitySubUrl } from "@/lib/seo/slugs";
+import { CITIES } from "@/lib/seo/cities";
+import { PillarPageShell } from "@/components/seo/PillarPageShell";
+import { pillarUrl, pillarSubUrl, pillarCityUrl } from "@/lib/seo/slugs";
 import { CoimbatoreOfficeContent } from "@/components/seo/CoimbatoreOfficeContent";
 import { LocalCitationsLink } from "@/components/seo/LocalCitationsLink";
 import { COIMBATORE_OFFICE_CONTENT as office } from "@/lib/seo/local-content";
@@ -24,13 +28,14 @@ export default function PillarSubPage() {
   const pillar = getPillar(pillarId);
   if (!pillar) return <Navigate to="/" replace />;
   const sub = subSlug ? getSub(pillar, subSlug) : undefined;
-  if (!sub) return <Navigate to={pillarUrl(pillar)} replace />;
+  if (subSlug && SERVICE_HOME[subSlug]) return <Navigate to={SERVICE_HOME[subSlug]} replace />;
+  if (!sub) return <NotFound />;
 
   const path = pillarSubUrl(pillar, sub.slug);
   const isLocalCore = pillar.id === "transportation" && CITATION_SERVICE_SLUGS.includes(sub.slug);
-  const metaTitle = isLocalCore ? `${sub.shortName} in Coimbatore | Podanur Office | STA` : `${sub.name} | ${pillar.name} | STA`;
-  const metaDescription = `${sub.description} ${pillar.tagline} — Coimbatore. Call +91 94430 33055.`;
-  const keywords = [...sub.keywords, ...sub.keywords.map((k) => `${k} coimbatore`)];
+  const metaTitle = isLocalCore ? `${sub.shortName} in Coimbatore | Podanur Office | STA` : sub.slug === "return-load" ? "Return Load to Coimbatore from Kerala & Karnataka | STA" : `${sub.shortName} in Coimbatore | STA`;
+  const metaDescription = sub.metaDescription ?? composeDescription(sub.description, "Call or WhatsApp +91 94430 33055.");
+  const keywords = sub.keywords;
 
   const faqs = [
     ...(sub.faqs ?? []),
@@ -140,10 +145,20 @@ export default function PillarSubPage() {
             <h2 className="text-xl font-semibold text-foreground mb-4">Kerala and Karnataka origins towards Coimbatore</h2>
             <div className="flex flex-wrap gap-2">
               {RETURN_ORIGINS.map((o) => (
-                <Link key={o.slug} to={returnOriginUrl(o.slug)} className="px-4 py-2 rounded-full border border-border/60 text-sm text-foreground/80 hover:border-primary hover:text-primary">
-                  {o.name} → Coimbatore
-                </Link>
+                <span key={o.slug} className="px-4 py-2 rounded-full border border-border/60 text-sm text-foreground/80">
+                  {o.name} to Coimbatore
+                </span>
               ))}
+            </div>
+            <h3 className="text-lg font-semibold text-foreground mt-10 mb-3">How a return load works</h3>
+            <ol className="list-decimal pl-5 space-y-2 text-muted-foreground">
+              <li>Share the pickup town in Kerala or Karnataka, delivery address in Coimbatore, cargo, weight and date.</li>
+              <li>We check whether a vehicle is returning to Coimbatore on that route.</li>
+              <li>If one is, we confirm vehicle suitability and freight for that booking. If not, we tell you plainly so you can plan another vehicle.</li>
+            </ol>
+            <h3 className="text-lg font-semibold text-foreground mt-10 mb-3">Sending goods the other way?</h3>
+            <div className="flex flex-wrap gap-x-6 gap-y-3">
+              {DESTINATIONS.map((d) => <Link key={d.slug} to={laneUrl(d.slug)} className="text-primary underline underline-offset-4">Coimbatore to {d.name}</Link>)}
             </div>
           </div>
         </section>
@@ -157,14 +172,14 @@ export default function PillarSubPage() {
             <h2 className="text-display-lg text-foreground mt-3">{sub.shortName} in Coimbatore district</h2>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {HUB_CITIES.map((c) => (
+            {CITIES.map((c) => (
               <Link
                 key={c.slug}
-                to={pillarCitySubUrl(pillar, c.slug, sub.slug)}
+                to={pillarCityUrl(pillar, c.slug)}
                 className="group rounded-2xl border border-border/60 bg-card p-5 hover:border-primary/40 transition-colors flex items-center justify-between"
               >
                 <span>
-                  <span className="block font-semibold text-foreground">{sub.shortName} in {c.name}</span>
+                  <span className="block font-semibold text-foreground">Goods transport in {c.name}</span>
                   <span className="block text-xs text-muted-foreground">{c.region}</span>
                 </span>
                 <ArrowUpRight className="h-4 w-4 text-muted-foreground group-hover:text-primary transition-colors" />
@@ -174,11 +189,6 @@ export default function PillarSubPage() {
         </div>
       </section>}
 
-      <section className="py-16 bg-background">
-        <div className="container mx-auto px-4 max-w-4xl">
-          <KeywordList label="Related searches" items={keywords.slice(0, 8)} />
-        </div>
-      </section>
     </PillarPageShell>
   );
 }

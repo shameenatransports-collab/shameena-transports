@@ -5,8 +5,8 @@ import { Button } from "@/components/ui/button";
 import { Parallax } from "@/components/ui/parallax";
 
 const verticals = [
-  { icon: Truck, title: "Full Load Transport", href: "/transportation/services/full-load", desc: "Dedicated lorry, door to door" },
-  { icon: Truck, title: "Trucks on Hire", href: "/transportation/services/trucks-on-hire", desc: "12/14-wheeler & 40 ft open trucks" },
+  { icon: Truck, title: "Full Load Transport", href: "/full-truck-load-coimbatore", desc: "Dedicated lorry, door to door" },
+  { icon: Truck, title: "Trucks on Hire", href: "/truck-on-hire-coimbatore", desc: "12/14-wheeler & 40 ft open trucks" },
   { icon: Factory, title: "Loaders & Packers", href: "/transportation/services/loaders-packers", desc: "House & office shifting, loading" },
 ];
 
@@ -135,9 +135,9 @@ export function HeroSection() {
                   </div>
                   <ArrowUpRight className="h-3.5 w-3.5 text-primary-foreground/40 group-hover:text-primary-foreground transition-colors duration-500 ease-apple" />
                 </div>
-                <h3 className="text-[13.5px] font-semibold text-primary-foreground tracking-tight mb-1">
+                <p className="text-[13.5px] font-semibold text-primary-foreground tracking-tight mb-1">
                   {v.title}
-                </h3>
+                </p>
                 <p className="text-[11.5px] text-primary-foreground/75 leading-snug">{v.desc}</p>
               </Link>
             ))}

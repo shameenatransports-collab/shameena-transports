@@ -13,7 +13,7 @@
 - **Hours:** Monday–Saturday, 09:00–19:00 IST
 - **Phone / WhatsApp:** +91 94430 33055 (primary), +91 90477 21209 (sales)
 - **Customers:** Businesses and commercial customers; house and office shifting enquiries also handled.
-- **What we do NOT offer:** cargo insurance or accident cover, warehousing, container loads on our trailers, shipping or customs clearance, published price lists.
+- **What we do NOT offer:** machinery dismantling, assembly or re-installation, cargo insurance or accident cover, warehousing, container loads on our trailers, shipping or customs clearance, published price lists.
 
 ## What we do (answer-first)
 
@@ -46,20 +46,21 @@ A: Yes, into Coimbatore only, from Kerala and Karnataka (for example Palakkad, K
 - [Coimbatore transport logistics](https://sta-corporate.in/transportation/services/logistics)
 - [Home](https://sta-corporate.in/): Lorry transport for Coimbatore.
 - [About](https://sta-corporate.in/about): Transport heritage since 1982.
-- [Transport categories](https://sta-corporate.in/services/transport-categories): Cargo and vehicle categories.
 - [Transportation](https://sta-corporate.in/transportation): Full Load lorry transport in Coimbatore district.
 - [Open-body lorry guide, Coimbatore](https://sta-corporate.in/open-body-lorry-coimbatore): What it carries, what it does not, how to book, what decides freight.
 - [Lorry transport in Coimbatore](https://sta-corporate.in/transportation/services/lorry-transport)
 - [Truck transport in Coimbatore](https://sta-corporate.in/transportation/services/truck-transport)
 - [Trailer transport in Coimbatore](https://sta-corporate.in/transportation/services/trailer-transport)
 - [Return load to Coimbatore from Kerala and Karnataka](https://sta-corporate.in/transportation/services/return-load)
-- [Open-body lorry service](https://sta-corporate.in/transportation/services/open-body-lorry)
+- [Pumps, motors and engineering goods](https://sta-corporate.in/transportation/industries/engineering-pumps)
+- [Foundry castings and metal parts](https://sta-corporate.in/transportation/industries/foundry-castings)
+- [Textiles and yarn](https://sta-corporate.in/transportation/industries/textiles-yarn)
+- [Lorry on hire and rent](https://sta-corporate.in/lorry-on-hire-coimbatore)
+- [Truck on hire and rent](https://sta-corporate.in/truck-on-hire-coimbatore)
 - [Cement transport](https://sta-corporate.in/transportation/services/cement-transport)
 - [Steel and TMT transport](https://sta-corporate.in/transportation/services/steel-transport)
 - [Pipe transport](https://sta-corporate.in/transportation/services/pipe-transport)
 - [Bagged goods transport](https://sta-corporate.in/transportation/services/bagged-goods-transport)
-- [Pump and motor transport](https://sta-corporate.in/transportation/services/pump-motor-transport)
-- [Foundry casting transport](https://sta-corporate.in/transportation/services/foundry-casting-transport)
 - [Service Areas](https://sta-corporate.in/service-areas): Coimbatore district.
 - [Contact](https://sta-corporate.in/contact): Phone, WhatsApp, address and enquiry form.
 
@@ -84,23 +85,14 @@ A longer answer-first reference is at https://sta-corporate.in/llms-full.txt
 Outbound origin: Coimbatore, Tamil Nadu. Destinations are not branches. Vehicle, load, date and freight confirmed per booking. Return loads towards Coimbatore are strictly subject to route availability; never guaranteed.
 - https://sta-corporate.in/transportation/from-coimbatore
 - https://sta-corporate.in/transportation/from-coimbatore/bangalore
-- https://sta-corporate.in/transportation/return-load/bangalore
 - https://sta-corporate.in/transportation/from-coimbatore/mysuru
-- https://sta-corporate.in/transportation/return-load/mysuru
 - https://sta-corporate.in/transportation/from-coimbatore/mangaluru
-- https://sta-corporate.in/transportation/return-load/mangaluru
 - https://sta-corporate.in/transportation/from-coimbatore/kochi
-- https://sta-corporate.in/transportation/return-load/kochi
 - https://sta-corporate.in/transportation/from-coimbatore/thrissur
-- https://sta-corporate.in/transportation/return-load/thrissur
 - https://sta-corporate.in/transportation/from-coimbatore/palakkad
-- https://sta-corporate.in/transportation/return-load/palakkad
 - https://sta-corporate.in/transportation/from-coimbatore/kozhikode
-- https://sta-corporate.in/transportation/return-load/kozhikode
 - https://sta-corporate.in/transportation/from-coimbatore/kottayam
-- https://sta-corporate.in/transportation/return-load/kottayam
 - https://sta-corporate.in/transportation/from-coimbatore/thiruvananthapuram
-- https://sta-corporate.in/transportation/return-load/thiruvananthapuram
 
 
 ## Transport buyer questions and source references

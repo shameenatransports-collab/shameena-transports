@@ -4,11 +4,11 @@ import { ScrollReveal, ScrollRevealItem } from "@/components/ui/scroll-reveal";
 import serviceTransportation from "@/assets/service-transportation.webp";
 
 const services = [
-  { icon: Truck, title: "Full Load Transport", desc: "A dedicated truck for your cargo, door to door across Coimbatore district.", href: "/transportation/services/full-load" },
-  { icon: Truck, title: "Trucks on Hire", desc: "12/14-wheeler and 40 ft open trucks on a daily, monthly or contract basis.", href: "/transportation/services/trucks-on-hire" },
+  { icon: Truck, title: "Full Load Transport", desc: "A dedicated truck for your cargo, door to door across Coimbatore district.", href: "/full-truck-load-coimbatore" },
+  { icon: Truck, title: "Trucks on Hire", desc: "12/14-wheeler and 40 ft open trucks on a daily, monthly or contract basis.", href: "/truck-on-hire-coimbatore" },
   { icon: Wrench, title: "Loaders & Packers", desc: "Skilled loaders for house shifting, office relocation, loading and unloading.", href: "/transportation/services/loaders-packers" },
-  { icon: Shirt, title: "Textile & Yarn Cargo", desc: "Careful bale, carton and yarn movement within the Coimbatore industrial belt.", href: "/transportation/services/textile-cargo" },
-  { icon: Factory, title: "Factory & Warehouse Shifting", desc: "Planned relocation of plants and warehouses with multi-vehicle coordination.", href: "/transportation/services/factory-shifting" },
+  { icon: Shirt, title: "Textile & Yarn Cargo", desc: "Careful bale, carton and yarn movement within the Coimbatore industrial belt.", href: "/transportation/industries/textiles-yarn" },
+  { icon: Factory, title: "Factory & Warehouse Shifting", desc: "Transport for plant and warehouse shifts, with several vehicles planned together. No dismantling or re-installation.", href: "/transportation/services/factory-shifting" },
 ];
 
 export function ServicesPreview() {

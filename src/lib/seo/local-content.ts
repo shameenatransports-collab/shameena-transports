@@ -1,6 +1,7 @@
 import type { City } from "./cities";
 import { CORRIDORS } from "./cities";
 import type { Pillar } from "./pillars";
+import { composeDescription } from "./meta";
 
 export const COIMBATORE_OFFICE_CONTENT = {
   name: "STA Corporate Solutions",
@@ -60,7 +61,9 @@ export function practiceHeritage(_pillarId: string) {
 
 export function districtTransportFaqs(city: City) {
   const local = LOCAL_CONTEXT[city.slug];
+  const route = CORRIDORS.find((corridor) => corridor.to === city.slug);
   return [
+    ...(route ? [{ q: `How far is ${city.name} from Coimbatore by road?`, a: `About ${route.distanceKm} km. The actual journey depends on your pickup and delivery points and the road suitable for the vehicle, so distance alone does not set the freight or delivery time.` }] : []),
     { q: `How do I book lorry or truck transport in ${city.name}?`, a: `Call or WhatsApp ${COIMBATORE_OFFICE_CONTENT.phone} with the ${city.name} pickup pin, delivery address, cargo description, weight, dimensions and loading date. Our Podanur office checks vehicle suitability and availability. Sending an enquiry does not reserve a vehicle.` },
     { q: `What should I prepare for a ${city.name} goods pickup?`, a: local?.planning ?? "Share exact addresses, cargo details, site access and loading arrangements." },
     { q: `Which goods can I enquire about in ${city.name}?`, a: `Enquiry categories include ${local?.typical ?? "packed commercial goods"}. Acceptance depends on the actual cargo, packing, permitted load, vehicle and access at both ends; this is not a guarantee of handling every load.` },
@@ -85,8 +88,8 @@ export function localPageContent(pillar: Pillar, city: City) {
   const heading = headings[pillar.id] ?? `${pillar.name} in ${city.name}`;
   return {
     heading,
-    metaTitle: city.slug === "coimbatore" ? "Coimbatore Transport & Road Logistics | Podanur | STA" : `${heading} | STA`,
-    metaDescription: city.slug === "coimbatore" ? "Coimbatore lorry, truck & trailer transport from Podanur since 1982. Factory cargo, Kerala & Karnataka routes. Call or WhatsApp 94430 33055." : `${city.name} lorry, truck and trailer enquiries for ${local?.typical ?? "packed goods"}. Coordinated from Podanur. Call or WhatsApp.`,
+    metaTitle: city.slug === "coimbatore" ? "Coimbatore Transport & Road Logistics | Podanur | STA" : `Lorry & Truck Transport in ${city.name}, Coimbatore | STA`,
+    metaDescription: city.slug === "coimbatore" ? "Coimbatore lorry, truck & trailer transport from Podanur since 1982. Factory cargo, Kerala & Karnataka routes. Call or WhatsApp 94430 33055." : composeDescription(`Lorry, truck and trailer transport in ${city.name} for ${local?.typical ?? "packed goods"}.`, "Call or WhatsApp +91 94430 33055."),
     intro: city.slug === "coimbatore" ? COIMBATORE_OFFICE_CONTENT.intro : `Lorry, truck and trailer enquiries in ${city.name}, Coimbatore district, coordinated from our Podanur office since 1982. Enquire about ${local?.typical ?? "packed goods"}; vehicle suitability and the loading date are confirmed individually.`,
     localNote: local?.planning ?? `For ${city.name} enquiries in ${city.region}, share the exact pickup and delivery addresses, cargo details and preferred date so vehicle suitability and route availability can be checked.`,
     connections: local?.connections,
@@ -94,6 +97,5 @@ export function localPageContent(pillar: Pillar, city: City) {
     preparation: preparation[pillar.id] ?? [],
     boundary: boundaries[pillar.id] ?? "Confirm service availability before engagement.",
     heritage,
-    corridors: CORRIDORS.filter((route) => route.from === city.slug || route.to === city.slug),
   };
 }

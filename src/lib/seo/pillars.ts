@@ -10,6 +10,8 @@ export interface SubService {
   description: string;
   keywords: string[]; // seed keywords (mapped from corpus)
   benefits: string[];
+  /** Search description, when the visible description is too long for a result snippet. */
+  metaDescription?: string;
   /** Answer-first summary shown at the top of the page (also used for AI answers). */
   answer?: string;
   /** What the customer should tell us to get a quote. */
@@ -65,6 +67,7 @@ export const PILLARS: Pillar[] = [
         slug: "return-load", name: "Return Load to Coimbatore — Availability Only", shortName: "Return Load",
         description: "Goods transport into Coimbatore from Kerala and Karnataka on vehicles returning to Coimbatore, strictly subject to route availability.",
         answer: "A return load is cargo carried on a vehicle returning towards Coimbatore. STA arranges return loads into Coimbatore from Kerala and Karnataka strictly subject to route availability: share pickup town, cargo, weight and date on +91 94430 33055 and we confirm if a vehicle is coming your way.",
+        metaDescription: "Goods transport into Coimbatore from Kerala and Karnataka on returning vehicles, only when one is available on your route. Call +91 94430 33055.",
         keywords: ["return load to coimbatore", "return load coimbatore", "back load coimbatore", "return lorry to coimbatore", "kerala to coimbatore goods transport", "karnataka to coimbatore goods transport", "return truck load coimbatore"],
         benefits: ["Kerala and Karnataka origins towards Coimbatore", "Lorry, truck or trailer, as the returning vehicle allows", "Confirmed per enquiry", "Told plainly when no vehicle is available"],
         tell: ["Pickup town and state", "Delivery address in Coimbatore", "Cargo type, weight and dimensions", "Preferred date and flexibility"],
@@ -83,6 +86,7 @@ export const PILLARS: Pillar[] = [
         slug: "lorry-transport", name: "Lorry Transport in Coimbatore", shortName: "Lorry Transport",
         description: "Goods lorry transport in Coimbatore district for factories, shops, warehouses, builders and individuals, with experienced drivers and loaders.",
         answer: "STA Corporate Solutions provides lorry transport in Coimbatore district, from single full-load trips to daily or monthly hire. Share pickup, destination, cargo and date on +91 94430 33055 and we confirm the vehicle and freight.",
+        metaDescription: "Goods lorry transport in Coimbatore district for factories, shops, warehouses and builders, from single trips to monthly hire. Call +91 94430 33055.",
         keywords: ["lorry transport in coimbatore", "lorry transport coimbatore", "goods lorry coimbatore", "lorry booking coimbatore", "lorry service coimbatore", "lorry for hire coimbatore", "transport service coimbatore"],
         benefits: ["Full load trips", "Factory, warehouse and shop deliveries", "Experienced drivers and loaders", "Coordinated from our Podanur office"],
         tell: ["Pickup and delivery addresses", "Cargo type and weight", "Loading and unloading help needed", "Preferred date and time"],
@@ -92,6 +96,7 @@ export const PILLARS: Pillar[] = [
         slug: "truck-transport", name: "Truck Transport in Coimbatore", shortName: "Truck Transport",
         description: "Truck transport and truck hire in Coimbatore district: 12-wheeler, 14-wheeler and open trucks with a 40 ft platform, on a daily, monthly or contract basis.",
         answer: "STA Corporate Solutions offers truck transport in Coimbatore district, including 12-wheeler and 14-wheeler trucks and open trucks with a 40 ft platform, on daily, monthly or contract hire. Own lorries and trailers are supported by partnered vehicles.",
+        metaDescription: "Truck transport in Coimbatore: 12-wheeler, 14-wheeler and 40 ft open trucks for full loads, by trip, day, month or contract. WhatsApp +91 94430 33055.",
         keywords: ["truck transport in coimbatore", "truck transport coimbatore", "truck on hire coimbatore", "truck booking coimbatore", "12 wheeler truck coimbatore", "14 wheeler truck coimbatore", "40 feet open truck coimbatore", "truck hire coimbatore"],
         benefits: ["12-wheeler and 14-wheeler trucks", "Open trucks with 40 ft platform", "Daily, monthly or contract hire", "Own and partnered vehicles"],
         tell: ["Cargo type, weight and length", "Pickup and delivery addresses", "Hire period: single trip, daily, monthly or contract", "Loading equipment at either end"],
@@ -119,6 +124,7 @@ export const PILLARS: Pillar[] = [
         slug: "freight-transport", name: "Freight Transport in Coimbatore", shortName: "Freight Transport",
         description: "Full-load freight transport from Coimbatore by lorry, truck and trailer, within Coimbatore district and to Kerala and Karnataka, coordinated from our Podanur office.",
         answer: "STA Corporate Solutions moves full-load freight from Coimbatore by lorry, truck and trailer, within the district and on Kerala and Karnataka corridors such as Kochi and Bangalore. Freight is quoted per trip after you share pickup, destination, cargo, weight and date on +91 94430 33055.",
+        metaDescription: "Full-load freight from Coimbatore by lorry, truck and trailer, within the district and to Kerala and Karnataka. Per-trip quote on +91 94430 33055.",
         keywords: ["freight transport coimbatore", "freight services in coimbatore", "goods freight coimbatore", "coimbatore to kerala freight", "coimbatore to bangalore freight", "full load freight coimbatore", "road freight logistics coimbatore"],
         benefits: ["Full-load, one dedicated vehicle per trip", "Lorry, truck or trailer to suit the cargo", "Coimbatore district plus Kerala and Karnataka corridors", "Per-trip quote, no fixed rate card"],
         tell: ["Pickup and delivery addresses", "Cargo type, weight and dimensions", "Loading and unloading help needed", "Preferred date"],
@@ -134,6 +140,7 @@ export const PILLARS: Pillar[] = [
         slug: "logistics", name: "Logistics & Transport Coordination in Coimbatore", shortName: "Logistics",
         description: "Road logistics for Coimbatore manufacturers and traders: vehicle planning, loading coordination and dispatch of full-load lorries, trucks and trailers.",
         answer: "STA Corporate Solutions handles road logistics for Coimbatore businesses: choosing the right lorry, truck or trailer, coordinating loading times and dispatching full-load trips within the district and to Kerala and Karnataka. Contract and monthly arrangements are available for regular dispatches.",
+        metaDescription: "Road logistics for Coimbatore manufacturers and traders: vehicle planning, loading coordination and full-load dispatch. Call +91 94430 33055.",
         keywords: ["logistics company in coimbatore", "logistics coimbatore", "transport and logistics coimbatore", "road logistics coimbatore", "logistics services coimbatore", "industrial logistics coimbatore"],
         benefits: ["Vehicle planned to the cargo", "Loading and dispatch coordinated by phone", "Daily, monthly or contract arrangements", "Own fleet of 6 lorries and 2 trailers plus partnered vehicles"],
         tell: ["What you dispatch and how often", "Typical weights and dimensions", "Pickup and delivery points", "Preferred hire basis: per trip, monthly or contract"],
@@ -175,7 +182,7 @@ export const PILLARS: Pillar[] = [
         faqs: [{ q: "Do you supply the crane for unloading pipes?", a: "Loaders and packers can help with handling. Heavy pipes need lifting equipment, which we discuss at booking." }],
       },
       {
-        slug: "bagged-goods-transport", name: "Bagged & Packed Goods Transport", shortName: "Bagged Goods",
+        slug: "bagged-goods-transport", name: "Bagged & Packed Goods Transport", shortName: "Bagged Goods Transport",
         description: "Rice, fertiliser, cattle feed, sacks and packed cartons by open-body lorry for traders and distributors in Coimbatore district.",
         answer: "Bagged and packed goods such as rice, fertiliser, cattle feed and cartons suit an open-body lorry with tarpaulin cover. STA moves them for traders, dealers and distributors in Coimbatore district.",
         keywords: ["bagged goods transport", "rice bag lorry", "fertiliser transport", "packed goods lorry"],
@@ -224,9 +231,18 @@ export const PILLARS: Pillar[] = [
       },
       {
         slug: "factory-shifting", name: "Factory & Warehouse Shifting", shortName: "Factory Shifting",
-        description: "End-to-end factory, plant and warehouse relocation — dismantling coordination, packing, transit and re-installation handover.",
+        description: "Transport for factory, plant and warehouse shifting by lorry, truck or trailer. Dismantling, assembly and re-installation of machinery are not included.",
+        metaDescription: "Factory and warehouse shifting transport in Coimbatore by lorry, truck or trailer. Machinery dismantling and re-installation not included. +91 94430 33055.",
+        answer: "STA Corporate Solutions transports machinery, equipment and stock when a factory or warehouse shifts, by lorry, truck or trailer. STA does not dismantle, assemble or re-install machinery: your own team or technician does that before loading and after delivery. Call or WhatsApp +91 94430 33055 with the item list, sizes and weights.",
         keywords: ["factory shifting", "warehouse shifting", "industrial relocation", "plant shifting"],
-        benefits: ["Dismantling & re-installation coordination", "Multi-vehicle planning", "Inventory tracking", "End-to-end project ownership"],
+        benefits: ["Lorry, truck or trailer matched to each item", "Several vehicles or trips planned together", "Loaders available on request", "Transport only: no dismantling or re-installation"],
+        tell: ["Item list with sizes and weight per piece", "Pickup and delivery addresses, with gate access", "Crane or forklift available at both ends", "Date the machinery will be disconnected and ready to load"],
+        caution: "Machinery must be disconnected, dismantled where needed and ready to load before the vehicle arrives. STA does not dismantle, assemble or re-install machinery.",
+        faqs: [
+          { q: "Do you dismantle or re-install machinery when shifting a factory?", a: "No. STA provides the transport only. Arrange your own technician to disconnect and dismantle machinery before loading, and to assemble and install it after delivery." },
+          { q: "Which vehicle is used for factory shifting?", a: "A lorry, truck or trailer, depending on the size and weight of each item. Larger shifts may need several vehicles or trips, confirmed per booking." },
+          { q: "Do you provide a crane or forklift?", a: "Lifting equipment is not automatically included. Tell us what is available at both ends so loading and unloading can be planned before booking." },
+        ],
       },
       {
         slug: "trucks-on-hire", name: "Trucks on Hire", shortName: "Trucks on Hire",
@@ -238,20 +254,9 @@ export const PILLARS: Pillar[] = [
       {
         slug: "loaders-packers", name: "Loaders & Packers Services", shortName: "Loaders & Packers",
         description: "Professional loaders and helpers for safe and efficient handling — house shifting, office relocation, and loading and unloading services.",
+        metaDescription: "Loaders and packers in Coimbatore for house shifting, office relocation, loading and unloading. Share addresses and items on +91 94430 33055.",
         keywords: ["loaders and packers", "packers and movers coimbatore", "loading unloading service", "office relocation", "house shifting"],
         benefits: ["House shifting", "Office relocation", "Loading & unloading", "Skilled, careful loaders"],
-      },
-      {
-        slug: "door-to-door", name: "Door-to-Door Transport", shortName: "Door-to-Door",
-        description: "Pickup from your loading bay, delivery direct to consignee. No transhipment, no godown layovers.",
-        keywords: ["door to door transport", "direct delivery", "pickup and delivery"],
-        benefits: ["Pickup at your facility", "Direct delivery, no transhipment", "Reduced handling damage", "Single contact through transit"],
-      },
-      {
-        slug: "intercity-freight", name: "Intercity Freight", shortName: "Intercity Freight",
-        description: "Point-to-point freight between Coimbatore and nearby district towns, planned route by route.",
-        keywords: ["transport between coimbatore towns", "district freight", "lorry freight coimbatore"],
-        benefits: ["Route-planned trips", "Transparent per-trip quotes", "Volume rate contracts", "Coimbatore focus"],
       },
     ],
   },

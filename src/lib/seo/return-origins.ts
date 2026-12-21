@@ -13,5 +13,4 @@ export const RETURN_ORIGINS: ReturnOrigin[] = [
 ];
 
 export const RETURN_ORIGIN_BY_SLUG: Record<string, ReturnOrigin> = Object.fromEntries(RETURN_ORIGINS.map((o) => [o.slug, o]));
-export const returnOriginUrl = (slug: string) => `/transportation/return-load/${slug}`;
 export const RETURN_HUB_PATH = "/transportation/services/return-load";

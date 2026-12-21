@@ -98,8 +98,6 @@ export const websiteSchema = {
   }
 };
 
-export const fullLoadServiceSchema = transportServiceSchema;
-
 export const openBodyLorrySchema = {
   "@context": "https://schema.org",
   "@type": "Service",

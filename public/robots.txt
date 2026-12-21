@@ -8,7 +8,7 @@ Crawl-delay: 2
 
 Disallow: /api/
 Disallow: /private/
-Disallow: /data-request
+# /data-request is left crawlable so its noindex tag can be read
 
 # ===== Major search engines — no crawl-delay =====
 User-agent: Googlebot

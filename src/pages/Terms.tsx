@@ -18,6 +18,9 @@ const Terms = () => {
         <title>Terms of Service | STA — Lorry Transport</title>
         <meta name="description" content="Terms of Service for STA Corporate Solutions Coimbatore. Terms, conditions and liability for Coimbatore goods transport and Kerala/Karnataka road routes." />
         <link rel="canonical" href="https://sta-corporate.in/terms" />
+        <meta property="og:title" content="Terms of Service | STA Corporate Solutions" />
+        <meta property="og:description" content="Terms for Coimbatore goods transport and Kerala/Karnataka road routes." />
+        <meta property="og:url" content="https://sta-corporate.in/terms" />
         <meta name="robots" content="index, follow" />
         <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
       </Helmet>

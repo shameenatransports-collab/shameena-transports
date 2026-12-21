@@ -181,7 +181,7 @@ const Contact = () => {
                     <div className="w-12 h-12 rounded-full bg-accent mx-auto flex items-center justify-center mb-4">
                       <info.icon className="h-6 w-6 text-accent-foreground" />
                     </div>
-                    <h3 className="font-semibold text-foreground mb-2">{info.title}</h3>
+                    <h2 className="font-semibold text-foreground mb-2">{info.title}</h2>
                     {info.details.map((detail, idx) => (
                       <div key={idx} className="text-sm text-muted-foreground">
                         {info.action ? (

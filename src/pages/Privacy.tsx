@@ -21,9 +21,12 @@ const Privacy = () => {
         <title>Privacy Policy | DPDP Act 2023 Compliant | STA</title>
         <meta
           name="description"
-          content="STA Corporate Solutions Privacy Policy aligned with India's Digital Personal Data Protection Act 2023 — data principal rights, grievance officer, retention, cookies and consent."
+          content="STA Corporate Solutions privacy policy under India's DPDP Act 2023: your data rights, grievance officer, retention, cookies and consent."
         />
         <link rel="canonical" href="https://sta-corporate.in/privacy" />
+        <meta property="og:title" content="Privacy Policy | STA Corporate Solutions" />
+        <meta property="og:description" content="How STA Corporate Solutions handles your data under the DPDP Act 2023." />
+        <meta property="og:url" content="https://sta-corporate.in/privacy" />
         <meta name="robots" content="index, follow" />
         <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
       </Helmet>

@@ -127,10 +127,10 @@ const OpenBodyLorry = () => {
                 Industries · Coimbatore District
               </div>
               <h1 className="text-display-2xl text-primary-foreground mb-6">
-                Logistics for
+                Open-body lorry transport
                 <br />
                 <span className="bg-gradient-to-r from-secondary via-secondary to-primary-foreground bg-clip-text text-transparent">
-                  Coimbatore industries.
+                  for Coimbatore industries.
                 </span>
               </h1>
               <p className="text-headline text-primary-foreground/85 max-w-2xl">
@@ -210,9 +210,9 @@ const OpenBodyLorry = () => {
               <Link to="/transportation/services/lorry-transport" className="underline">Lorry Transport</Link>,{" "}
               <Link to="/transportation/services/truck-transport" className="underline">Truck Transport</Link>,{" "}
               <Link to="/transportation/services/trailer-transport" className="underline">Trailer Transport</Link>,{" "}
-              <Link to="/transportation/services/full-load" className="underline">Full Load</Link>,{" "}
-              <Link to="/transportation/services/trucks-on-hire" className="underline">Trucks on Hire</Link>,{" "}
-              <Link to="/transportation/services/construction-material" className="underline">Construction Material</Link>,{" "}
+              <Link to="/full-truck-load-coimbatore" className="underline">Full Load</Link>,{" "}
+              <Link to="/truck-on-hire-coimbatore" className="underline">Trucks on Hire</Link>,{" "}
+              <Link to="/construction-material-lorry-coimbatore" className="underline">Construction Material</Link>,{" "}
               <Link to="/transportation/services/factory-shifting" className="underline">Factory Shifting</Link>.
             </p>
           </div>
@@ -249,7 +249,7 @@ const OpenBodyLorry = () => {
             <h2 className="text-2xl font-bold text-foreground mb-6">Transport by town in Coimbatore district</h2>
             <div className="flex flex-wrap gap-3">
               {CITIES.map((c) => (
-                <Link key={c.slug} to={`/transportation/${c.slug}/open-body-lorry`} className="px-4 py-2 rounded-full border border-border text-sm text-foreground hover:bg-muted">
+                <Link key={c.slug} to={`/transportation/${c.slug}`} className="px-4 py-2 rounded-full border border-border text-sm text-foreground hover:bg-muted">
                   {c.name}
                 </Link>
               ))}
@@ -260,8 +260,8 @@ const OpenBodyLorry = () => {
               <Link to="/transportation/services/steel-transport" className="underline">Steel</Link>,{" "}
               <Link to="/transportation/services/pipe-transport" className="underline">Pipes</Link>,{" "}
               <Link to="/transportation/services/bagged-goods-transport" className="underline">Bagged goods</Link>,{" "}
-              <Link to="/transportation/services/pump-motor-transport" className="underline">Pumps and motors</Link>,{" "}
-              <Link to="/transportation/services/foundry-casting-transport" className="underline">Foundry castings</Link>.
+              <Link to="/transportation/industries/engineering-pumps" className="underline">Pumps and motors</Link>,{" "}
+              <Link to="/transportation/industries/foundry-castings" className="underline">Foundry castings</Link>.
             </p>
           </div>
         </section>

@@ -12,7 +12,7 @@ import { BuyerAnswers } from "@/components/seo/BuyerAnswers";
 
 export default function LocalCitations() {
   const title = "Coimbatore Transport & Logistics Answers | Podanur | STA";
-  const description = "Contact STA’s Podanur office for Coimbatore lorry, truck, trailer and freight enquiries. Coimbatore district and dedicated Kerala/Karnataka routes. Call or WhatsApp 94430 33055.";
+  const description = "STA’s Podanur office details and transport answers for Coimbatore district, Kerala and Karnataka routes. Call or WhatsApp +91 94430 33055.";
   const services = getPillar("transportation")?.sub.filter(s => CITATION_SERVICE_SLUGS.includes(s.slug)) ?? [];
   const schema = {
     "@context": "https://schema.org", "@type": "WebPage", name: title, url: canonical(LOCAL_CITATIONS_PATH),

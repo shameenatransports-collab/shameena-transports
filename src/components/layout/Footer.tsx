@@ -4,8 +4,8 @@ import logo from "@/assets/sta-logo.webp";
 
 const serviceLinks = [
   { name: "Transportation", href: "/transportation", icon: Truck },
-  { name: "Full Load", href: "/transportation/services/full-load", icon: Truck },
-  { name: "Trucks on Hire", href: "/transportation/services/trucks-on-hire", icon: Truck },
+  { name: "Full Load", href: "/full-truck-load-coimbatore", icon: Truck },
+  { name: "Trucks on Hire", href: "/truck-on-hire-coimbatore", icon: Truck },
   { name: "Loaders & Packers", href: "/transportation/services/loaders-packers", icon: Factory },
 ];
 
@@ -110,7 +110,7 @@ export function Footer() {
               {serviceAreas.map((area) => (
                 <li key={area}>
                   <Link
-                    to="/service-areas"
+                    to={`/transportation/${area.toLowerCase()}`}
                     className="text-sm text-primary-foreground/80 hover:text-secondary transition-colors duration-300 ease-apple"
                   >
                     {area}

@@ -38,13 +38,13 @@ test("citation and business schemas share Coimbatore, Kerala and Karnataka cover
   expect(PORT_DELIVERY_REFERENCES.map(port => port.state)).toEqual(["Kerala"]);
 });
 
-test("AI citation references advertise only allowed return origins", () => {
+test("AI citation references use the return-load hub and only current pages", () => {
   for (const file of ["public/llms.txt", "public/llms-full.txt"]) {
     const reference = readFileSync(file, "utf8");
-    const origins = [...reference.matchAll(/\/transportation\/return-load\/([a-z-]+)/g)].map(match => match[1]);
-    expect(origins.length).toBeGreaterThan(0);
-    for (const origin of origins) expect(RETURN_ORIGINS.map(item => item.slug)).toContain(origin);
+    expect(reference).toContain("/transportation/services/return-load");
     expect(reference).not.toMatch(/Chennai|Tirupur|Erode|Salem|Madurai|Hosur|Vellore/);
     expect(reference).toContain("strictly subject to route availability");
+    const current = enumerateAllUrls().map(entry => entry.path);
+    for (const [, path] of reference.matchAll(/https:\/\/sta-corporate\.in(\/[a-z0-9\/-]*)(?![a-z0-9.-]*\.txt)(?=[\s)\]]|$)/gm)) expect(current).toContain(path);
   }
 });

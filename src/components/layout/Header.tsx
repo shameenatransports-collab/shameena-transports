@@ -13,12 +13,11 @@ import logo from "@/assets/sta-logo.webp";
 
 const serviceLinks = [
   { name: "Transportation", href: "/transportation" },
-  { name: "Full Load", href: "/transportation/services/full-load" },
-  { name: "Trucks on Hire", href: "/transportation/services/trucks-on-hire" },
+  { name: "Full Load", href: "/full-truck-load-coimbatore" },
+  { name: "Trucks on Hire", href: "/truck-on-hire-coimbatore" },
   { name: "Loaders & Packers", href: "/transportation/services/loaders-packers" },
-  { name: "Construction Material", href: "/transportation/services/construction-material" },
+  { name: "Construction Material", href: "/construction-material-lorry-coimbatore" },
   { name: "Factory Shifting", href: "/transportation/services/factory-shifting" },
-  { name: "Transport Categories", href: "/services/transport-categories" },
 ];
 
 const navLinks = [
