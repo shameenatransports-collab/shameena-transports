@@ -70,8 +70,8 @@ const services = [
   {
     icon: Warehouse,
     title: "Factory Shifting",
-    description: "End-to-end relocation services for factories and warehouses with complete project management.",
-    features: ["Full relocation", "Professional packing", "Careful loading"],
+    description: "Transport for factory and warehouse shifting by lorry, truck or trailer. Machinery dismantling and re-installation are not included.",
+    features: ["Machinery & stock", "Multiple vehicles", "Loaders on request"],
     link: "/transportation/services/factory-shifting"
   }
 ];

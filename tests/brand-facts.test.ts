@@ -24,3 +24,9 @@ test("no GST number is shown anywhere on the site", () => {
   expect(contact).not.toContain("33AHTPA8379E1Z3");
   expect(contact).not.toMatch(/GST[:\s]*[0-9A-Z]{15}/);
 });
+
+test("factory shifting is transport only, never dismantling or re-installation", () => {
+  const pages = src("lib/seo/pillars.ts") + src("pages/Transportation.tsx") + src("components/home/ServicesPreview.tsx");
+  expect(pages).toContain("STA does not dismantle, assemble or re-install machinery");
+  expect(pages).not.toMatch(/re-installation (coordination|handover)|dismantling coordination|end-to-end/i);
+});

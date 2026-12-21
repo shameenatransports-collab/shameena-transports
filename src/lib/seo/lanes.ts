@@ -31,7 +31,7 @@ export const INDUSTRY_GUIDES: Record<string, { keywords: string[]; checks: strin
     checks: ["Provide a packing list with dimensions and weight for each pump, motor or machine crate.", "Identify fragile projections, lifting points and whether the cargo can be stacked.", "Confirm forklift or crane capacity and access at both factory gates. Loading equipment is not automatically included."],
     faqs: [
       { q: "Can I book a lorry for pumps and motors from Coimbatore?", a: "Send crate counts, dimensions, weight per piece and both address pins. Our Podanur office checks a suitable lorry, truck or trailer for the actual load; a vehicle is confirmed only after review." },
-      { q: "What is needed for textile machinery or engineering equipment shifting?", a: "Provide individual machine dimensions and weights, packing and lifting points. Confirm disconnection, loading and unloading equipment with your factory team. Transport enquiries do not include dismantling, installation or a guarantee for oversize loads." },
+      { q: "What is needed for textile machinery or engineering equipment shifting?", a: "Provide individual machine dimensions and weights, packing and lifting points. Confirm disconnection, loading and unloading equipment with your factory team. STA does not dismantle, assemble or re-install machinery, and transport enquiries do not include a guarantee for oversize loads." },
       { q: "What size of crate can you carry?", a: "It depends on the vehicle allotted. Share crate dimensions and weight at booking and we confirm whether it fits within the body height." },
     ],
   },

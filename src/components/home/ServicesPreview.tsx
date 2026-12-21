@@ -8,7 +8,7 @@ const services = [
   { icon: Truck, title: "Trucks on Hire", desc: "12/14-wheeler and 40 ft open trucks on a daily, monthly or contract basis.", href: "/truck-on-hire-coimbatore" },
   { icon: Wrench, title: "Loaders & Packers", desc: "Skilled loaders for house shifting, office relocation, loading and unloading.", href: "/transportation/services/loaders-packers" },
   { icon: Shirt, title: "Textile & Yarn Cargo", desc: "Careful bale, carton and yarn movement within the Coimbatore industrial belt.", href: "/transportation/industries/textiles-yarn" },
-  { icon: Factory, title: "Factory & Warehouse Shifting", desc: "Planned relocation of plants and warehouses with multi-vehicle coordination.", href: "/transportation/services/factory-shifting" },
+  { icon: Factory, title: "Factory & Warehouse Shifting", desc: "Transport for plant and warehouse shifts, with several vehicles planned together. No dismantling or re-installation.", href: "/transportation/services/factory-shifting" },
 ];
 
 export function ServicesPreview() {

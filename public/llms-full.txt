@@ -24,6 +24,8 @@ Transport operations since 1982. Own fleet: 6 lorries and 2 trailers, supported 
 
 **What does it not carry?** Containers, loose sand or gravel, liquids, temperature-controlled goods, oversize or over-height machinery.
 
+**Does STA dismantle or re-install machinery during factory shifting?** No. STA provides transport only; the customer arranges dismantling, assembly and installation.
+
 **Is cargo insured?** No. STA offers no cargo insurance or accident cover.
 
 **How do I check transport availability?** Call or WhatsApp with the exact addresses, cargo, weight, dimensions and loading date. Vehicle suitability and next steps are confirmed individually.

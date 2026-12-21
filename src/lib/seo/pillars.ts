@@ -231,10 +231,18 @@ export const PILLARS: Pillar[] = [
       },
       {
         slug: "factory-shifting", name: "Factory & Warehouse Shifting", shortName: "Factory Shifting",
-        description: "End-to-end factory, plant and warehouse relocation — dismantling coordination, packing, transit and re-installation handover.",
-        metaDescription: "Factory, plant and warehouse shifting in Coimbatore by lorry, truck or trailer. Share your equipment list, sizes and weights on +91 94430 33055.",
+        description: "Transport for factory, plant and warehouse shifting by lorry, truck or trailer. Dismantling, assembly and re-installation of machinery are not included.",
+        metaDescription: "Factory and warehouse shifting transport in Coimbatore by lorry, truck or trailer. Machinery dismantling and re-installation not included. +91 94430 33055.",
+        answer: "STA Corporate Solutions transports machinery, equipment and stock when a factory or warehouse shifts, by lorry, truck or trailer. STA does not dismantle, assemble or re-install machinery: your own team or technician does that before loading and after delivery. Call or WhatsApp +91 94430 33055 with the item list, sizes and weights.",
         keywords: ["factory shifting", "warehouse shifting", "industrial relocation", "plant shifting"],
-        benefits: ["Dismantling & re-installation coordination", "Multi-vehicle planning", "Inventory tracking", "End-to-end project ownership"],
+        benefits: ["Lorry, truck or trailer matched to each item", "Several vehicles or trips planned together", "Loaders available on request", "Transport only: no dismantling or re-installation"],
+        tell: ["Item list with sizes and weight per piece", "Pickup and delivery addresses, with gate access", "Crane or forklift available at both ends", "Date the machinery will be disconnected and ready to load"],
+        caution: "Machinery must be disconnected, dismantled where needed and ready to load before the vehicle arrives. STA does not dismantle, assemble or re-install machinery.",
+        faqs: [
+          { q: "Do you dismantle or re-install machinery when shifting a factory?", a: "No. STA provides the transport only. Arrange your own technician to disconnect and dismantle machinery before loading, and to assemble and install it after delivery." },
+          { q: "Which vehicle is used for factory shifting?", a: "A lorry, truck or trailer, depending on the size and weight of each item. Larger shifts may need several vehicles or trips, confirmed per booking." },
+          { q: "Do you provide a crane or forklift?", a: "Lifting equipment is not automatically included. Tell us what is available at both ends so loading and unloading can be planned before booking." },
+        ],
       },
       {
         slug: "trucks-on-hire", name: "Trucks on Hire", shortName: "Trucks on Hire",
