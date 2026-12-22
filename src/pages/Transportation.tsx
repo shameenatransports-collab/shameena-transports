@@ -131,7 +131,7 @@ const Transportation = () => {
             <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-b from-primary/90 via-primary/85 to-primary/95" />
             <div aria-hidden className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top,_hsl(var(--primary-glow)/0.3),_transparent_60%)]" />
 
-            <div className="container mx-auto px-4 pt-32 pb-44 md:pt-40 md:pb-52 relative">
+            <div className="container mx-auto px-4 pt-32 pb-8 md:pt-40 relative">
               <div className="max-w-4xl">
                 <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-background text-[11px] font-bold tracking-[0.18em] uppercase text-primary shadow-xl ring-1 ring-primary-foreground/40 mb-8">
                   <span className="h-1.5 w-1.5 rounded-full bg-secondary" />
@@ -151,22 +151,20 @@ const Transportation = () => {
                 <div className="flex flex-col sm:flex-row gap-3">
                   <GetQuoteModal />
                   <a href="tel:+919443033055">
-                    <Button size="lg" className="rounded-full px-7 h-12 gap-2 bg-secondary hover:bg-secondary/90 text-secondary-foreground text-[14px] font-medium shadow-xl ease-apple">
+                    <Button size="lg" className="w-full sm:w-auto rounded-full px-7 h-12 gap-2 bg-secondary hover:bg-secondary/90 text-secondary-foreground text-[14px] font-medium shadow-xl ease-apple">
                       <Phone className="h-4 w-4" />
                       +91 94430 33055
                     </Button>
                   </a>
                 </div>
               </div>
-            </div>
 
-            {/* Glass stats strip */}
-            <div className="absolute bottom-0 left-0 right-0 z-10 pb-6">
-              <div className="container mx-auto px-4">
+              {/* Glass stats strip */}
+              <div className="mt-12 md:mt-16">
                 <div className="glass rounded-2xl p-5 md:p-7">
-                  <div className="grid grid-cols-2 md:grid-cols-4 divide-x divide-border/40">
+                  <div className="grid grid-cols-2 md:grid-cols-4 gap-x-6 gap-y-6">
                     {stats.map((stat, index) => (
-                      <div key={index} className="px-4 md:px-6 first:pl-0">
+                      <div key={index} className="min-w-0 md:border-l md:border-border/60 md:pl-6 md:first:border-l-0 md:first:pl-0">
                         <div className="flex items-center gap-2 mb-2">
                           <stat.icon className="h-4 w-4 text-secondary" />
                           <span className="text-[10px] font-semibold tracking-[0.16em] uppercase text-muted-foreground">{stat.label}</span>
@@ -182,7 +180,7 @@ const Transportation = () => {
 
           <AnimatedSection className="py-12 md:py-16 bg-background">
             <div className="container mx-auto px-4">
-              <div className="mx-auto max-w-3xl">
+              <div>
                 <LeadEnquiryForm />
               </div>
             </div>
@@ -205,7 +203,7 @@ const Transportation = () => {
               </div>
 
               {/* Primary Service */}
-              <div className="max-w-4xl mx-auto mb-12">
+              <div className="mb-6">
                 {services.filter(s => s.isPrimary).map((service, index) => (
                   <Card key={index} className="group hover:shadow-2xl transition-all duration-500 border-2 border-accent/30 hover:border-accent bg-gradient-to-br from-accent/5 via-transparent to-primary/5 overflow-hidden">
                     <CardContent className="p-8 md:p-10">
@@ -232,9 +230,9 @@ const Transportation = () => {
               </div>
 
               {/* Other Services */}
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-6">
                 {services.filter(s => !s.isPrimary).map((service, index) => (
-                  <Card key={index} className="group hover:shadow-xl transition-all duration-500 border-border hover:border-accent overflow-hidden">
+                  <Card key={index} className="group hover:shadow-xl transition-all duration-500 border-border hover:border-accent overflow-hidden md:max-lg:last:odd:col-span-2 lg:col-span-2 lg:[&:nth-child(n+4)]:col-span-3">
                     <CardContent className="p-6">
                       <div className="w-14 h-14 rounded-xl bg-gradient-to-br from-primary/10 to-accent/10 flex items-center justify-center mb-5 group-hover:from-accent group-hover:to-accent/70 transition-all duration-500">
                         <service.icon className="h-7 w-7 text-accent group-hover:text-accent-foreground transition-colors" />
@@ -293,7 +291,7 @@ const Transportation = () => {
           {/* Why Choose Us */}
           <AnimatedSection className="py-20 md:py-28 bg-background">
             <div className="container mx-auto px-4">
-              <div className="max-w-5xl mx-auto">
+              <div>
                 <div className="text-center mb-16">
                   <Badge variant="outline" className="mb-4">
                     <Star className="h-4 w-4 mr-2" />
@@ -305,7 +303,7 @@ const Transportation = () => {
                 </div>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   {whyChooseUs.map((item, index) => (
-                    <div key={index} className="group flex items-center gap-4 p-6 bg-muted rounded-xl hover:shadow-lg hover:bg-accent/5 transition-all duration-300">
+                    <div key={index} className="group flex items-center gap-4 p-6 bg-muted rounded-xl md:last:odd:col-span-2 hover:shadow-lg hover:bg-accent/5 transition-all duration-300">
                       <div className="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center group-hover:bg-accent transition-colors">
                         <item.icon className="h-6 w-6 text-accent group-hover:text-accent-foreground transition-colors" />
                       </div>
@@ -320,7 +318,7 @@ const Transportation = () => {
 
           <BuyerAnswers />
 
-          <section className="py-12 bg-background border-t border-border"><div className="container mx-auto px-4 max-w-5xl"><h2 className="text-2xl font-semibold text-foreground mb-4">Transport from Coimbatore</h2><p className="text-muted-foreground mb-5">Lorry, truck and trailer enquiries from Coimbatore to Kerala and Karnataka. Vehicle suitability and freight are confirmed per booking. Inbound return loads are strictly subject to route availability.</p><div className="flex flex-wrap gap-x-6 gap-y-3"><Link to="/transportation/from-coimbatore" className="text-primary underline">Kerala &amp; Karnataka routes</Link><Link to="/transportation/services/lorry-transport" className="text-primary underline">Lorry transport</Link><Link to="/transportation/services/truck-transport" className="text-primary underline">Truck transport</Link><Link to="/transportation/services/trailer-transport" className="text-primary underline">Trailer transport</Link><Link to="/transportation/services/return-load" className="text-primary underline">Inbound availability enquiries</Link></div></div></section>
+          <section className="py-12 bg-background border-t border-border"><div className="container mx-auto px-4"><h2 className="text-2xl font-semibold text-foreground mb-4">Transport from Coimbatore</h2><p className="text-muted-foreground mb-5">Lorry, truck and trailer enquiries from Coimbatore to Kerala and Karnataka. Vehicle suitability and freight are confirmed per booking. Inbound return loads are strictly subject to route availability.</p><div className="flex flex-wrap gap-x-6 gap-y-3"><Link to="/transportation/from-coimbatore" className="text-primary underline">Kerala &amp; Karnataka routes</Link><Link to="/transportation/services/lorry-transport" className="text-primary underline">Lorry transport</Link><Link to="/transportation/services/truck-transport" className="text-primary underline">Truck transport</Link><Link to="/transportation/services/trailer-transport" className="text-primary underline">Trailer transport</Link><Link to="/transportation/services/return-load" className="text-primary underline">Inbound availability enquiries</Link></div></div></section>
           <CTASection />
         </main>
       </Layout>

@@ -34,7 +34,7 @@ const Privacy = () => {
       <Layout>
         <section className="relative py-16 md:py-24 bg-primary">
           <div className="container mx-auto px-4">
-            <div className="max-w-3xl">
+            <div className="max-w-4xl mx-auto">
               <p className="text-eyebrow text-primary-foreground/70 mb-3">DPDP Act 2023 · IT Act 2000</p>
               <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-primary-foreground mb-4">
                 Privacy Policy

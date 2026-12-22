@@ -63,7 +63,7 @@ export function ContentWatchdog({ selector = "main", thresholdMs = 2000 }: Props
   return (
     <div
       role="alert"
-      className="fixed bottom-6 left-1/2 -translate-x-1/2 z-[100] max-w-md w-[calc(100%-2rem)] rounded-2xl border border-border bg-background shadow-2xl p-4"
+      className="fixed bottom-20 lg:bottom-6 left-1/2 -translate-x-1/2 z-[100] max-w-md w-[calc(100%-2rem)] rounded-2xl border border-border bg-background shadow-2xl p-4"
     >
       <div className="flex items-start gap-3">
         <div className="w-9 h-9 rounded-full bg-destructive/10 flex items-center justify-center flex-shrink-0">

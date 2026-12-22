@@ -44,7 +44,7 @@ const Index = () => {
           </section>
           <ServicesPreview />
           <section className="bg-muted/40 py-16 md:py-20" aria-label="Industries we serve">
-            <div className="container mx-auto px-4 max-w-5xl">
+            <div className="container mx-auto px-4">
               <div className="max-w-3xl mb-10">
                 <p className="text-eyebrow text-primary mb-3">Industries we serve</p>
                 <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-3">Logistics for Coimbatore's industries</h2>
@@ -76,12 +76,12 @@ const Index = () => {
           <BuyerAnswers compact />
           <section className="bg-background py-12 md:py-16">
             <div className="container mx-auto px-4">
-              <div className="mx-auto max-w-3xl">
+              <div>
                 <LeadEnquiryForm />
               </div>
             </div>
           </section>
-          <section className="py-12 bg-background border-t border-border"><div className="container mx-auto px-4 max-w-5xl"><h2 className="text-2xl font-semibold text-foreground mb-4">Transport from Coimbatore</h2><p className="text-muted-foreground mb-5">Lorry, truck and trailer enquiries from Coimbatore to Kerala and Karnataka. Vehicle suitability and freight are confirmed per booking. Inbound return loads are strictly subject to route availability.</p><div className="flex flex-wrap gap-x-6 gap-y-3"><Link to="/transportation/from-coimbatore" className="text-primary underline">Kerala &amp; Karnataka routes</Link><Link to="/transportation/services/lorry-transport" className="text-primary underline">Lorry transport</Link><Link to="/transportation/services/truck-transport" className="text-primary underline">Truck transport</Link><Link to="/transportation/services/trailer-transport" className="text-primary underline">Trailer transport</Link><Link to="/transportation/services/return-load" className="text-primary underline">Inbound availability enquiries</Link></div></div></section>
+          <section className="py-12 bg-background border-t border-border"><div className="container mx-auto px-4"><h2 className="text-2xl font-semibold text-foreground mb-4">Transport from Coimbatore</h2><p className="text-muted-foreground mb-5">Lorry, truck and trailer enquiries from Coimbatore to Kerala and Karnataka. Vehicle suitability and freight are confirmed per booking. Inbound return loads are strictly subject to route availability.</p><div className="flex flex-wrap gap-x-6 gap-y-3"><Link to="/transportation/from-coimbatore" className="text-primary underline">Kerala &amp; Karnataka routes</Link><Link to="/transportation/services/lorry-transport" className="text-primary underline">Lorry transport</Link><Link to="/transportation/services/truck-transport" className="text-primary underline">Truck transport</Link><Link to="/transportation/services/trailer-transport" className="text-primary underline">Trailer transport</Link><Link to="/transportation/services/return-load" className="text-primary underline">Inbound availability enquiries</Link></div></div></section>
           <CTASection />
         </main>
       </Layout>

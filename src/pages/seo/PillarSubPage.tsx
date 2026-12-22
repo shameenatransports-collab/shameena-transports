@@ -100,7 +100,7 @@ export default function PillarSubPage() {
 
       {(sub.tell || sub.caution) && (
         <section className="py-16 bg-muted/40">
-          <div className="container mx-auto px-4 max-w-4xl grid md:grid-cols-2 gap-8">
+          <div className="container mx-auto px-4 grid md:grid-cols-2 gap-8">
             {sub.tell && (
               <div>
                 <h2 className="text-xl font-semibold text-foreground mb-4">What to tell us for a quote</h2>
@@ -126,7 +126,7 @@ export default function PillarSubPage() {
       {isLocalCore && <CoimbatoreOfficeContent />}
       {isLocalCore && (
         <section className="py-12 bg-muted/40">
-          <div className="container mx-auto px-4 max-w-5xl">
+          <div className="container mx-auto px-4">
             <h2 className="text-2xl font-semibold text-foreground mb-4">Find STA Corporate Solutions in Coimbatore</h2>
             <dl className="grid sm:grid-cols-3 gap-6 text-foreground">
               <div><dt className="text-sm text-muted-foreground">Business name</dt><dd className="font-semibold">{office.name}</dd></div>
@@ -141,7 +141,7 @@ export default function PillarSubPage() {
 
       {sub.slug === "return-load" && (
         <section className="py-16 bg-background">
-          <div className="container mx-auto px-4 max-w-4xl">
+          <div className="container mx-auto px-4">
             <h2 className="text-xl font-semibold text-foreground mb-4">Kerala and Karnataka origins towards Coimbatore</h2>
             <div className="flex flex-wrap gap-2">
               {RETURN_ORIGINS.map((o) => (
@@ -171,7 +171,7 @@ export default function PillarSubPage() {
             <span className="text-eyebrow text-primary">Where we deliver</span>
             <h2 className="text-display-lg text-foreground mt-3">{sub.shortName} in Coimbatore district</h2>
           </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div className="grid grid-fill sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {CITIES.map((c) => (
               <Link
                 key={c.slug}

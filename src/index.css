@@ -182,7 +182,7 @@
   }
 
   h1, h2, h3, h4, p, address, li, summary {
-    overflow-wrap: anywhere;
+    overflow-wrap: break-word;
   }
 
   main .grid > *, footer .grid > * {
@@ -193,15 +193,27 @@
     overflow-wrap: anywhere;
   }
 
-  /* Reserve a reading gutter for the fixed Call and WhatsApp controls. */
-  main .container, footer .container {
-    padding-right: 5rem;
+  /* One page width with equal side margins, so header, every section and footer share the same edges. */
+  :is(header, main, footer) .container {
+    max-width: 76rem;
+    padding-inline: 1rem;
   }
 
   @media (min-width: 640px) {
-    main .container, footer .container {
-      padding-right: 6.5rem;
+    :is(header, main, footer) .container {
+      padding-inline: 1.5rem;
     }
+  }
+
+  @media (min-width: 1024px) {
+    :is(header, main, footer) .container {
+      padding-inline: 2rem;
+    }
+  }
+
+  /* Keep long text comfortable to read inside the shared width. */
+  main .container p:not(.text-center, .text-center *, .max-w-none) {
+    max-width: 52rem;
   }
 
   main :is(h1, h2, h3, h4, summary, input, textarea, button, [id]) {
@@ -229,20 +241,20 @@
 @layer utilities {
   /* Apple-grade type scale */
   .text-display-2xl {
-    font-size: 3rem;
+    font-size: clamp(1.625rem, 8.2vw, 2.25rem);
     line-height: 1.1;
     letter-spacing: var(--tracking-display);
     font-weight: 700;
   }
   .text-display-xl {
-    font-size: 2.5rem;
-    line-height: 1.02;
+    font-size: 2rem;
+    line-height: 1.1;
     letter-spacing: var(--tracking-display);
     font-weight: 700;
   }
   .text-display-lg {
-    font-size: 2rem;
-    line-height: 1.05;
+    font-size: 1.75rem;
+    line-height: 1.1;
     letter-spacing: var(--tracking-display);
     font-weight: 700;
   }
@@ -299,6 +311,15 @@
     }
   }
 
+  /* Card grids: the last row always reaches the right edge, whatever the number of cards. */
+  @media (min-width: 640px) and (max-width: 1023px) {
+    .grid-fill > :last-child:nth-child(odd) { grid-column: 1 / -1; }
+  }
+  @media (min-width: 1024px) {
+    .grid-fill > :last-child:nth-child(3n + 1) { grid-column: 1 / -1; }
+    .grid-fill > :last-child:nth-child(3n + 2) { grid-column: span 2; }
+  }
+
   /* Section spacing rhythm */
   .py-section {
     padding-top: var(--section-y);
@@ -330,8 +351,8 @@
   }
 
   @media (min-width: 1280px) {
-    .text-display-2xl { font-size: 5rem; }
-    .text-display-xl { font-size: 4.5rem; }
+    .text-display-2xl { font-size: 4.5rem; }
+    .text-display-xl { font-size: 4rem; }
     .text-display-lg { font-size: 3.5rem; }
     .text-display-md { font-size: 2.75rem; }
   }
@@ -355,8 +376,8 @@ html[lang^="ta"] :is(p, li, a, summary) {
 html[lang^="ta"] h1 {
   font-size: clamp(1.3rem, 0.85rem + 2vw, 2.75rem);
 }
-html[lang^="ta"] main :is(.text-4xl, .text-5xl):not(h1, h2, h3) {
-  font-size: clamp(1.25rem, 1rem + 1.2vw, 1.875rem);
+html[lang^="ta"] main :is(.text-4xl, .text-5xl, [class*="lg:text-4xl"]):not(h1, h2, h3) {
+  font-size: clamp(1rem, 0.85rem + 0.9vw, 1.625rem);
   line-height: 1.4;
 }
 html[lang^="ta"] main :is(a, button).whitespace-nowrap {
@@ -365,13 +386,21 @@ html[lang^="ta"] main :is(a, button).whitespace-nowrap {
   padding-block: 0.4rem;
   white-space: normal;
 }
-/* Tamil menu words need the room that the name beside the logo takes on laptop screens. */
+/* Tamil menu words need the room that the name beside the logo takes. */
 html[lang^="ta"] header nav {
   gap: 1rem;
 }
-@media (min-width: 1024px) and (max-width: 1535px) {
+@media (min-width: 1024px) {
   html[lang^="ta"] header a > img + div {
     display: none;
+  }
+}
+@media (min-width: 1024px) and (max-width: 1279px) {
+  html[lang^="ta"] header nav {
+    gap: 0.7rem;
+  }
+  html[lang^="ta"] header nav :is(a, button) {
+    font-size: 0.75rem;
   }
 }
 html[lang^="ta"] main h3 {

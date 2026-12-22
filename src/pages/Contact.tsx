@@ -375,7 +375,7 @@ const Contact = () => {
                       <Button
                         variant="outline"
                         size="lg"
-                        className="w-full gap-2 border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10"
+                        className="w-full gap-2 bg-transparent border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10 hover:text-primary-foreground"
                       >
                         <MessageCircle className="h-5 w-5" />
                         WhatsApp

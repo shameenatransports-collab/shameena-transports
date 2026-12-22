@@ -25,7 +25,7 @@ export function ServicesPreview() {
           </div>
         </ScrollReveal>
 
-        <div className="max-w-6xl mx-auto grid lg:grid-cols-12 gap-10 items-start">
+        <div className="grid lg:grid-cols-12 gap-10 items-start">
           <ScrollRevealItem className="lg:col-span-5">
             <div className="relative aspect-[4/5] rounded-3xl overflow-hidden ring-1 ring-border/60 shadow-xl">
               <img
@@ -49,7 +49,7 @@ export function ServicesPreview() {
               <Link
                 key={s.href}
                 to={s.href}
-                className="group rounded-2xl border border-border/60 bg-card p-6 hover:border-primary/40 hover:shadow-lg transition-all duration-500 ease-apple"
+                className="group rounded-2xl border border-border/60 bg-card p-6 sm:last:odd:col-span-2 hover:border-primary/40 hover:shadow-lg transition-all duration-500 ease-apple"
               >
                 <div className="w-11 h-11 rounded-xl bg-secondary/90 flex items-center justify-center mb-4">
                   <s.icon className="h-5 w-5 text-secondary-foreground" strokeWidth={2} />

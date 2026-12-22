@@ -66,7 +66,7 @@ export default function PillarCityPage() {
       {city.slug === "coimbatore" && <CoimbatoreOfficeContent />}
       {city.slug === "coimbatore" && (
         <section className="py-12 md:py-16 bg-muted/40" aria-label="Coimbatore road logistics planning">
-          <div className="container mx-auto px-4 max-w-5xl">
+          <div className="container mx-auto px-4">
             <h2 className="text-2xl font-semibold text-foreground mb-4">{COIMBATORE_OFFICE_CONTENT.roadLogistics.heading}</h2>
             <p className="text-muted-foreground leading-relaxed mb-8">{COIMBATORE_OFFICE_CONTENT.roadLogistics.description}</p>
             <ol className="grid md:grid-cols-3 gap-6 list-decimal list-inside">
@@ -82,7 +82,7 @@ export default function PillarCityPage() {
       {/* Towns link to the service pages; only the Coimbatore hub repeats their summaries. */}
       {!city.hub && (
         <section className="py-12 md:py-16 bg-background">
-          <div className="container mx-auto px-4 max-w-5xl">
+          <div className="container mx-auto px-4">
             <h2 className="text-2xl font-semibold text-foreground mb-3">Transport services for {city.name} pickups</h2>
             <p className="text-muted-foreground mb-5">Each page explains what the vehicle carries, its limits and what to tell us for a quote.</p>
             <div className="flex flex-wrap gap-x-6 gap-y-3">{pillar.sub.map((s) => <Link key={s.slug} to={pillarSubUrl(pillar, s.slug)} className="text-primary underline underline-offset-4">{s.shortName}</Link>)}</div>
@@ -97,7 +97,7 @@ export default function PillarCityPage() {
               {pillar.subLabel} options for {city.name} clients
             </h2>
           </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          <div className="grid grid-fill sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {pillar.sub.map((s) => (
               <Link
                 key={s.slug}
@@ -140,7 +140,7 @@ export default function PillarCityPage() {
       )}
       {!city.hub && (
         <section className="py-12 bg-background">
-          <div className="container mx-auto px-4 max-w-5xl">
+          <div className="container mx-auto px-4">
             <h2 className="text-2xl font-semibold text-foreground mb-3">Beyond {city.name}</h2>
             <p className="text-muted-foreground mb-4">Local connections: {content.connections}. Kerala and Karnataka journeys are confirmed per booking.</p>
             <Link to={LANES_HUB_PATH} className="text-primary underline underline-offset-4">Kerala &amp; Karnataka routes from Coimbatore</Link>

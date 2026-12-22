@@ -160,7 +160,7 @@ const OpenBodyLorry = () => {
         </section>
 
         <section className="py-16 md:py-24 bg-background">
-          <div className="container mx-auto px-4 max-w-5xl">
+          <div className="container mx-auto px-4">
             <div className="max-w-3xl mb-12">
               <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">Industries and cargo we move</h2>
               <p className="text-muted-foreground text-lg">
@@ -219,7 +219,7 @@ const OpenBodyLorry = () => {
         </section>
 
         <section className="py-16 bg-muted/40">
-          <div className="container mx-auto px-4 max-w-5xl grid md:grid-cols-2 gap-10">
+          <div className="container mx-auto px-4 grid md:grid-cols-2 gap-10">
             <div>
               <h2 className="text-2xl font-bold text-foreground mb-4">How to book</h2>
               <ol className="space-y-3 list-decimal pl-5 text-foreground">
@@ -245,7 +245,7 @@ const OpenBodyLorry = () => {
         </section>
 
         <section className="py-16 bg-background">
-          <div className="container mx-auto px-4 max-w-5xl">
+          <div className="container mx-auto px-4">
             <h2 className="text-2xl font-bold text-foreground mb-6">Transport by town in Coimbatore district</h2>
             <div className="flex flex-wrap gap-3">
               {CITIES.map((c) => (

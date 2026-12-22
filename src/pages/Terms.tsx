@@ -29,7 +29,7 @@ const Terms = () => {
         {/* Hero Section */}
         <section className="relative py-16 md:py-24 bg-primary">
           <div className="container mx-auto px-4">
-            <div className="max-w-3xl">
+            <div className="max-w-4xl mx-auto">
               <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-primary-foreground mb-4">
                 Terms of Service
               </h1>

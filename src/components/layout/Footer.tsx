@@ -33,7 +33,7 @@ export function Footer() {
         className="pointer-events-none absolute -top-32 left-1/4 h-96 w-96 rounded-full opacity-[0.08] blur-3xl"
         style={{ background: "hsl(var(--primary-glow))" }}
       />
-      <div className="container mx-auto px-4 py-16 md:py-20 relative">
+      <div className="container mx-auto px-4 pt-16 pb-28 md:pt-20 lg:pb-20 relative">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 lg:gap-12">
           {/* Company */}
           <div className="lg:col-span-2 space-y-5">

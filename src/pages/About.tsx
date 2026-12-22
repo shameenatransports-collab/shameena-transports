@@ -105,9 +105,9 @@ const About = () => {
                   src={fleetBg}
                   alt="STA Corporate Solutions Operations in Coimbatore"
                   className="rounded-lg shadow-xl aspect-[4/3]"
-                  imgClassName="rounded-lg"
+                  imgClassName="absolute inset-0 h-full w-full object-cover"
                 />
-                <div className="absolute -bottom-6 -left-6 bg-accent text-accent-foreground p-6 rounded-lg shadow-lg">
+                <div className="absolute -bottom-6 left-4 lg:-left-6 bg-accent text-accent-foreground p-6 rounded-lg shadow-lg">
                   <div className="text-4xl font-bold">44+</div>
                   <div className="text-sm">Years in Transport</div>
                 </div>
@@ -168,21 +168,21 @@ const About = () => {
         {/* Stats */}
         <section className="py-16 bg-primary text-primary-foreground">
           <div className="container mx-auto px-4">
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-8 text-center">
               <div>
-                <div className="text-4xl md:text-5xl font-bold text-secondary">44+</div>
+                <div className="text-xl sm:text-3xl lg:text-4xl font-bold text-secondary">44+</div>
                 <div className="text-primary-foreground/80 mt-2">Years in Transport</div>
               </div>
               <div>
-                <div className="text-4xl md:text-5xl font-bold text-secondary">1982</div>
+                <div className="text-xl sm:text-3xl lg:text-4xl font-bold text-secondary">1982</div>
 <div className="text-primary-foreground/80 mt-2">Operating Since</div>
               </div>
               <div>
-                <div className="text-4xl md:text-5xl font-bold text-secondary">Coimbatore</div>
+                <div className="text-xl sm:text-3xl lg:text-4xl font-bold text-secondary">Coimbatore</div>
                 <div className="text-primary-foreground/80 mt-2">Outbound Origin</div>
               </div>
               <div>
-                <div className="text-4xl md:text-5xl font-bold text-secondary">On enquiry</div>
+                <div className="text-xl sm:text-3xl lg:text-4xl font-bold text-secondary">On enquiry</div>
                 <div className="text-primary-foreground/80 mt-2">Route confirmation</div>
               </div>
             </div>

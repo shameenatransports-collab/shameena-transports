@@ -7,7 +7,7 @@ import { INDUSTRIES, industryUrl } from "@/lib/seo/lanes";
 export function LocalSearchReferences({ path }: { path: string }) {
   const link = "text-primary underline underline-offset-4";
   return <section className="py-12 md:py-16 bg-muted/40" aria-label="Podanur office and local transport links">
-    <div className="container mx-auto px-4 max-w-5xl space-y-8">
+    <div className="container mx-auto px-4 space-y-8">
       <div>
         <h2 className="text-2xl font-semibold text-foreground mb-4">Coordinated from our Podanur office</h2>
         <p className="font-semibold text-foreground mb-2">{office.name}</p>

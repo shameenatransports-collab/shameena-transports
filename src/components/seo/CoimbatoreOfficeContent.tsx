@@ -4,7 +4,7 @@ import { COIMBATORE_OFFICE_CONTENT as office } from "@/lib/seo/local-content";
 export function CoimbatoreOfficeContent() {
   return <>
     <section className="py-12 md:py-16 bg-background">
-      <div className="container mx-auto px-4 max-w-5xl">
+      <div className="container mx-auto px-4">
         <p className="text-eyebrow text-primary mb-3">Podanur · Coimbatore</p>
         <h2 className="text-2xl font-semibold text-foreground mb-5">Your local goods-transport office, since 1982</h2>
         <p className="text-muted-foreground leading-relaxed mb-4">From a mill dispatch in Sulur to engineering cargo in the city, we start with the actual loading point—not just “Coimbatore” on a booking. Our Podanur office coordinates your enquiry, checks vehicle suitability and confirms the freight before you book.</p>
@@ -14,7 +14,7 @@ export function CoimbatoreOfficeContent() {
       </div>
     </section>
     <section className="py-12 md:py-16 bg-muted/40">
-      <div className="container mx-auto px-4 max-w-5xl">
+      <div className="container mx-auto px-4">
         <h2 className="text-2xl font-semibold text-foreground mb-6">Cargo enquiries from Coimbatore’s industries</h2>
         <div className="grid md:grid-cols-2 gap-8">{office.industries.map(item => <article key={item.name}>
           <h3 className="text-lg font-semibold text-foreground mb-3">{item.name}</h3>
@@ -24,7 +24,7 @@ export function CoimbatoreOfficeContent() {
       </div>
     </section>
     <section className="py-12 md:py-16 bg-background">
-      <div className="container mx-auto px-4 max-w-5xl">
+      <div className="container mx-auto px-4">
         <h2 className="text-2xl font-semibold text-foreground mb-4">Local road distances for planning</h2>
         <p className="text-muted-foreground leading-relaxed mb-6">Approximate published road references from Coimbatore—not measurements from our Podanur office. Exact pickup and delivery pins, diversions and vehicle-access restrictions change the journey. Distance alone does not determine freight or delivery time.</p>
         <div className="divide-y divide-border">{office.distances.map(item => <article key={item.destination} className="py-5 grid sm:grid-cols-[1fr_auto] gap-3">

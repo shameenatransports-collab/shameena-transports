@@ -23,3 +23,4 @@
 - Write page text in English in the components and add its Tamil text to src/i18n/ta.json under the exact English sentence; the JSX runtime in src/i18n swaps it on /ta pages, and text without an entry stays in English.
 - Keep Tamil addresses out of enumerateAllUrls and routes; /ta is the router basename and the sitemap script and canonical links add the second language, so both languages always cover the same pages.
 - Keep WhatsApp message labels and the registered business identity in English in both languages; the office reads one format and search engines see one business.
+- Every section uses "container mx-auto px-4" with no max-width of its own; src/index.css gives header, main and footer one shared width with equal side margins. Do not add one-sided padding for fixed buttons. Card grids whose count can vary use grid-fill.
