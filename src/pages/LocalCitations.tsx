@@ -34,7 +34,7 @@ export default function LocalCitations() {
       <meta property="og:type" content="website" /><meta property="og:url" content={canonical(LOCAL_CITATIONS_PATH)} />
       <script type="application/ld+json">{JSON.stringify(schema)}</script>
     </Helmet>
-    <Layout>
+    <Layout lightTop>
       <main className="pt-32 md:pt-40 pb-20">
         <header className="container mx-auto px-4 pb-12">
           <nav aria-label="Breadcrumb" className="text-sm text-muted-foreground mb-8"><Link to="/" className="text-primary">Home</Link> / <Link to="/transportation" className="text-primary">Transportation</Link> / Local citations</nav>
