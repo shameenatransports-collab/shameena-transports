@@ -39,10 +39,7 @@ export function CitiesWeServe() {
                         Tamil Nadu
                       </span>
                     </div>
-                    <h3 className="text-xl font-bold text-foreground mb-1">{city.name}</h3>
-                    <p className="text-sm text-muted-foreground/80 mb-3" lang="ta">
-                      {city.nameTamil}
-                    </p>
+                    <h3 className="text-xl font-bold text-foreground mb-3">{city.name}</h3>
                     <p className="text-sm text-muted-foreground leading-relaxed flex-1 mb-4">
                       Full Load lorry transport for businesses.
                     </p>

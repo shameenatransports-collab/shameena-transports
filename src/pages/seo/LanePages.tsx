@@ -43,7 +43,7 @@ export default function LanePages() {
     keywords={guide?.keywords ?? (destination ? laneKeywords(destination) : ["lorry transport from coimbatore", "truck transport in coimbatore", "trailer transport in coimbatore"])} faqs={faqs}>
     <TransportEnquirySection path={path} route={`Coimbatore to ${destination?.name ?? ""}`} service={industry?.name ?? "Lorry, truck or trailer transport"} />
     {isLocalHub && <CoimbatoreOfficeContent />}
-    <section className="py-16 bg-background"><div className="container mx-auto px-4 max-w-5xl grid md:grid-cols-2 gap-10">
+    <section className="py-16 bg-background"><div className="container mx-auto px-4 grid md:grid-cols-2 gap-10">
       <div><h2 className="text-2xl font-semibold text-foreground mb-4">{industry ? "Cargo and loading requirements" : "Plan your cargo movement"}</h2>
         <p className="text-muted-foreground mb-4">{industry?.cargo ?? destination?.context ?? "Pumps, motors, foundry castings, textile bales, bundled steel, bagged material and packed commercial goods are considered against the vehicle allotted."}</p>
         <p className="text-muted-foreground">{industry?.preparation ?? destination?.preparation ?? "Share the exact pickup and delivery locations, weight, dimensions, packing and loading equipment at both ends."}</p>
@@ -55,8 +55,8 @@ export default function LanePages() {
           ? <p key={v.slug} className="mb-3"><Link className={linkClass} to={`/transportation/services/${v.slug}-transport`}>{v.name} transport from Coimbatore</Link></p>
           : <article key={v.slug} className="border-b border-border pb-4 mb-4"><h3 className="font-semibold text-foreground mb-2">{v.name}</h3><p className="text-muted-foreground text-sm">{v.cargo.charAt(0).toUpperCase() + v.cargo.slice(1)}. {v.limit}</p></article>)}
       </div></div></section>
-    <section className="py-12 bg-muted/40"><div className="container mx-auto px-4 max-w-5xl"><h2 className="text-2xl font-semibold text-foreground mb-4">Inbound enquiries towards Coimbatore</h2><p className="text-muted-foreground mb-4">{RETURN_AVAILABILITY} Outbound bookings do not guarantee a returning vehicle for the reverse journey.</p><Link className={linkClass} to={RETURN_HUB_PATH}>{destination ? `${destination.name} to Coimbatore — check availability` : "Return-load enquiry guide"}</Link></div></section>
-    <section className="py-12 bg-background"><div className="container mx-auto px-4 max-w-5xl"><h2 className="text-2xl font-semibold text-foreground mb-5">Routes from Coimbatore</h2>
+    <section className="py-12 bg-muted/40"><div className="container mx-auto px-4"><h2 className="text-2xl font-semibold text-foreground mb-4">Inbound enquiries towards Coimbatore</h2><p className="text-muted-foreground mb-4">{RETURN_AVAILABILITY} Outbound bookings do not guarantee a returning vehicle for the reverse journey.</p><Link className={linkClass} to={RETURN_HUB_PATH}>{destination ? `${destination.name} to Coimbatore — check availability` : "Return-load enquiry guide"}</Link></div></section>
+    <section className="py-12 bg-background"><div className="container mx-auto px-4"><h2 className="text-2xl font-semibold text-foreground mb-5">Routes from Coimbatore</h2>
       {(["Karnataka", "Kerala"] as const).map(state => <div key={state} className="mb-6"><h3 className="text-lg font-semibold text-foreground mb-3">{state}</h3><div className="flex flex-wrap gap-x-6 gap-y-3">{DESTINATIONS.filter(d => d.state === state).map(d => <Link key={d.slug} className={linkClass} to={laneUrl(d.slug)}>Coimbatore to {d.name}</Link>)}</div></div>)}
       <h2 className="text-2xl font-semibold text-foreground mt-10 mb-5">Industry cargo</h2><div className="grid sm:grid-cols-2 gap-4">{INDUSTRIES.map(i => <Link key={i.slug} className={linkClass} to={industryUrl(i.slug)}>{i.name}</Link>)}</div>
     </div></section>

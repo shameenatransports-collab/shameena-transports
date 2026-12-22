@@ -1,6 +1,5 @@
 import { Helmet } from "react-helmet-async";
 import { Layout } from "@/components/layout/Layout";
-import { TranslationNote } from "@/components/layout/TranslationNote";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
@@ -34,7 +33,7 @@ const Privacy = () => {
       <Layout>
         <section className="relative py-16 md:py-24 bg-primary">
           <div className="container mx-auto px-4">
-            <div className="max-w-3xl">
+            <div className="max-w-4xl mx-auto">
               <p className="text-eyebrow text-primary-foreground/70 mb-3">DPDP Act 2023 · IT Act 2000</p>
               <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-primary-foreground mb-4">
                 Privacy Policy
@@ -46,7 +45,6 @@ const Privacy = () => {
 
         <section className="py-12 md:py-16 bg-background">
           <div className="container mx-auto px-4">
-            <TranslationNote />
             <div className="max-w-4xl mx-auto space-y-8">
 
               {/* 1. Data Fiduciary */}

@@ -62,7 +62,7 @@ export function ServiceFAQ({
         </ScrollReveal>
 
         <ScrollReveal>
-          <div className="max-w-3xl mx-auto">
+          <div>
             {/* Native disclosure: closed answers stay in the HTML for search and AI crawlers. */}
             <div className="space-y-3">
               {faqs.map((faq) => (

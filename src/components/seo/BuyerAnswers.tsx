@@ -6,7 +6,7 @@ export function BuyerAnswers({ compact = false }: { compact?: boolean }) {
   const groups = compact ? BUYER_ANSWER_GROUPS.slice(0, 1) : BUYER_ANSWER_GROUPS;
   return <section className="py-16 md:py-20 bg-muted/40" aria-labelledby="buyer-answers-heading">
     <Helmet><script type="application/ld+json">{JSON.stringify(buyerFaqSchema(groups))}</script></Helmet>
-    <div className="container mx-auto px-4 max-w-5xl">
+    <div className="container mx-auto px-4">
       <p className="text-eyebrow text-primary mb-3">Coimbatore transport answers</p>
       <h2 id="buyer-answers-heading" className="text-3xl md:text-4xl font-semibold text-foreground mb-5">Plan your goods transport</h2>
       <p className="text-muted-foreground leading-relaxed max-w-3xl mb-8">Practical answers for factories, traders, distributors, construction teams and house or office moves. Enquiries are handled by our Podanur office for Coimbatore district and dedicated Kerala/Karnataka routes.</p>

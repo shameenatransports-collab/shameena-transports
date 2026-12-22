@@ -2,7 +2,6 @@ import { Helmet } from "react-helmet-async";
 import { useMemo, useRef, useState } from "react";
 import { z } from "zod";
 import { Layout } from "@/components/layout/Layout";
-import { TranslationNote } from "@/components/layout/TranslationNote";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -118,7 +117,7 @@ const DataRequest = () => {
       <Layout>
         <section className="relative py-16 md:py-24 bg-primary">
           <div className="container mx-auto px-4">
-            <div className="max-w-3xl">
+            <div className="max-w-4xl mx-auto">
               <div className="flex items-center gap-3 mb-4">
                 <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-primary-foreground/10 text-primary-foreground">
                   <Shield className="h-6 w-6" />
@@ -138,8 +137,7 @@ const DataRequest = () => {
 
         <section className="py-12 md:py-16 bg-background">
           <div className="container mx-auto px-4">
-            <TranslationNote />
-            <div className="max-w-3xl mx-auto space-y-6">
+            <div className="max-w-4xl mx-auto space-y-6">
               <Card>
                 <CardContent className="p-6 md:p-8 space-y-5">
                   <form className="space-y-5" onSubmit={(e) => e.preventDefault()} noValidate>

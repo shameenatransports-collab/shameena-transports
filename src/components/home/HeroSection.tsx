@@ -121,7 +121,7 @@ export function HeroSection() {
             initial={{ opacity: 0, y: reduced ? 0 : 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1, ease: easeApple, delay: 0.8 }}
-            className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-3 gap-3 max-w-6xl mx-auto"
+            className="grid grid-cols-1 sm:grid-cols-3 gap-3"
           >
             {verticals.map((v) => (
               <Link

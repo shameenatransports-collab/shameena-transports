@@ -115,7 +115,7 @@ Please share the best rate and availability. Thank you!`;
     <Dialog open={open} onOpenChange={resetAndClose}>
       <DialogTrigger asChild>
         {trigger || (
-          <Button size="lg" className="gap-2 text-lg px-8 py-6 bg-accent hover:bg-accent/90 text-accent-foreground">
+          <Button size="lg" className="gap-2 rounded-full text-[14px] font-medium px-7 h-12 bg-accent hover:bg-accent/90 text-accent-foreground">
             <Truck className="h-5 w-5" />
             Get a Quote
           </Button>

@@ -164,10 +164,10 @@ export function PillarPageShell({
               </div>
 
               {stats && stats.length > 0 && (
-                <div className="bg-primary-foreground/10 backdrop-blur-md border border-primary-foreground/15 rounded-2xl p-1 inline-flex flex-wrap divide-x divide-primary-foreground/15">
+                <div className="bg-primary-foreground/10 backdrop-blur-md border border-primary-foreground/15 rounded-2xl p-1 grid grid-cols-2 gap-y-1 lg:inline-flex lg:divide-x divide-primary-foreground/15">
                   {stats.map((s) => (
-                    <div key={s.label} className="px-6 py-4 text-center">
-                      <div className="text-2xl md:text-3xl font-bold text-primary-foreground">{s.value}</div>
+                    <div key={s.label} className="min-w-0 px-3 sm:px-6 py-4 text-center max-lg:last:odd:col-span-2">
+                      <div className="text-xl md:text-3xl font-bold text-primary-foreground">{s.value}</div>
                       <div className="text-[11px] uppercase tracking-[0.16em] text-primary-foreground/70">{s.label}</div>
                     </div>
                   ))}
@@ -179,10 +179,10 @@ export function PillarPageShell({
 
         {answer && (
           <section className="bg-background pt-12" aria-label="Quick answer">
-            <div className="container mx-auto px-4 max-w-4xl">
+            <div className="container mx-auto px-4">
               <div className="rounded-2xl border border-primary/20 bg-primary/5 p-6 md:p-8">
                 <p className="text-eyebrow text-primary mb-2">Quick answer</p>
-                <p className="text-lg text-foreground leading-relaxed" data-speakable="true">{answer}</p>
+                <p className="max-w-none text-lg text-foreground leading-relaxed" data-speakable="true">{answer}</p>
               </div>
             </div>
           </section>
@@ -193,7 +193,7 @@ export function PillarPageShell({
         {/* FAQ block (if any) */}
         {faqs && faqs.length > 0 && (
           <section className="py-20 md:py-24 bg-background">
-            <div className="container mx-auto px-4 max-w-4xl">
+            <div className="container mx-auto px-4">
               <div className="mb-12">
                 <span className="text-eyebrow text-primary">Questions</span>
                 <h2 className="text-display-lg text-foreground mt-3">Frequently asked</h2>
