@@ -13,7 +13,7 @@ const NotFound = () => {
   }, [location.pathname]);
 
   return (
-    <Layout>
+    <Layout lightTop>
       <Helmet>
         <title>Page Not Found | STA</title>
         <meta name="robots" content="noindex, follow" />

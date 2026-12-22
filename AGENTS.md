@@ -21,3 +21,4 @@
 - Write search descriptions as whole sentences through composeDescription; cut-off or shared descriptions waste the search snippet.
 - Leave canonical and og:url out of the static head; a fixed homepage value mislabels every other page for crawlers that skip JavaScript.
 - Every section uses "container mx-auto px-4" with no max-width of its own; src/index.css gives header, main and footer one shared width with equal side margins. Do not add one-sided padding for fixed buttons. Card grids whose count can vary use grid-fill.
+- Pages without a dark banner at the top pass lightTop to Layout; otherwise the white menu is unreadable until the visitor scrolls.

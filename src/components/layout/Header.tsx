@@ -28,7 +28,8 @@ const navLinks = [
   { name: "Contact", href: "/contact" },
 ];
 
-export function Header() {
+/** Set lightTop on pages that open on a light background, so the menu is dark from the start. */
+export function Header({ lightTop = false }: { lightTop?: boolean }) {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const location = useLocation();
@@ -43,7 +44,7 @@ export function Header() {
   // Close mobile menu on route change
   useEffect(() => setIsOpen(false), [location.pathname]);
 
-  const solid = scrolled || isOpen;
+  const solid = lightTop || scrolled || isOpen;
 
   const linkBase = cn(
     "text-[13px] font-medium tracking-tight transition-colors duration-300 ease-apple",
