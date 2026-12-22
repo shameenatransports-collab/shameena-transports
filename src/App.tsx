@@ -22,6 +22,7 @@ const DataRequest = lazy(() => import("./pages/DataRequest"));
 const Terms = lazy(() => import("./pages/Terms"));
 const AreasHub = lazy(() => import("./pages/seo/CoimbatoreCoverage").then((m) => ({ default: m.AreasHub })));
 const IntentPage = lazy(() => import("./pages/seo/IntentPages").then((m) => ({ default: m.IntentPage })));
+import { basename } from "./i18n/lang";
 import { INTENTS } from "./lib/seo/intents";
 const LegacyRoute = lazy(() => import("./pages/LegacyRoute"));
 
@@ -51,7 +52,7 @@ const App = () => (
         <TooltipProvider>
           <Toaster />
           <Sonner />
-          <BrowserRouter>
+          <BrowserRouter basename={basename}>
             <AnalyticsProvider>
               <ContentWatchdog />
               <ErrorBoundary scope="Routes">

@@ -1,5 +1,6 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
+import { currentPath } from "@/i18n/lang";
 import {
   trackPageView,
   initEngagementTracking,
@@ -25,7 +26,7 @@ export function usePageTracking() {
       pageTitles[location.pathname] ||
       `STA Corporate Solutions - ${location.pathname}`;
 
-    trackPageView(location.pathname, pageTitle);
+    trackPageView(currentPath(location.pathname), pageTitle);
   }, [location.pathname]);
 }
 

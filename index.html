@@ -59,7 +59,7 @@
     <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&display=swap" /></noscript>
     <!-- Homepage hero image: start the download before the JS bundle runs -->
     <script>
-      if (location.pathname === "/") {
+      if (/^\/(ta\/?)?$/.test(location.pathname)) {
         var l = document.createElement("link");
         l.rel = "preload"; l.as = "image"; l.href = "/hero-bg.webp";
         l.setAttribute("imagesrcset", "/hero-bg-800.webp 800w, /hero-bg.webp 1600w");

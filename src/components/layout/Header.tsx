@@ -9,6 +9,7 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { cn } from "@/lib/utils";
+import { LanguageSwitch } from "./LanguageSwitch";
 import logo from "@/assets/sta-logo.webp";
 
 const serviceLinks = [
@@ -121,6 +122,7 @@ export function Header() {
           </nav>
 
           <div className="flex items-center gap-2">
+            <LanguageSwitch className={solid ? "text-foreground hover:bg-foreground/5" : "text-primary-foreground hover:bg-primary-foreground/10"} />
             <a href="https://wa.me/919443033055" target="_blank" rel="noopener noreferrer" className="hidden xl:flex">
               <Button size="sm" variant="outline" className="gap-2 rounded-full px-4 h-9 text-[13px] font-medium bg-background/80">
                 <MessageCircle className="h-3.5 w-3.5" />

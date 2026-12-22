@@ -90,7 +90,7 @@ export function CookieConsent() {
 
   return (
     <Dialog open={open} onOpenChange={setOpen}>
-      <DialogContent className="sm:max-w-lg">
+      <DialogContent className="sm:max-w-lg [&>*]:min-w-0">
         <DialogHeader>
           <DialogTitle className="text-xl font-bold">
             Your privacy choices
@@ -163,7 +163,7 @@ export function CookieConsent() {
           </p>
         )}
 
-        <DialogFooter className="flex-col sm:flex-row gap-2">
+        <DialogFooter className="flex-col sm:flex-row sm:flex-wrap gap-2">
           {showDetails ? (
             <>
               <Button variant="outline" onClick={() => setShowDetails(false)}>Back</Button>
