@@ -20,7 +20,4 @@
 - Publish one page per distinct search: combine vehicle, area, town-service and synonym variants on the page that covers them, and map the old address in merged-pages.ts; near-identical pages compete with each other.
 - Write search descriptions as whole sentences through composeDescription; cut-off or shared descriptions waste the search snippet.
 - Leave canonical and og:url out of the static head; a fixed homepage value mislabels every other page for crawlers that skip JavaScript.
-- Write page text in English in the components and add its Tamil text to src/i18n/ta.json under the exact English sentence; the JSX runtime in src/i18n swaps it on /ta pages, and text without an entry stays in English.
-- Keep Tamil addresses out of enumerateAllUrls and routes; /ta is the router basename and the sitemap script and canonical links add the second language, so both languages always cover the same pages.
-- Keep WhatsApp message labels and the registered business identity in English in both languages; the office reads one format and search engines see one business.
 - Every section uses "container mx-auto px-4" with no max-width of its own; src/index.css gives header, main and footer one shared width with equal side margins. Do not add one-sided padding for fixed buttons. Card grids whose count can vary use grid-fill.

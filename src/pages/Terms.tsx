@@ -1,6 +1,5 @@
 import { Helmet } from "react-helmet-async";
 import { Layout } from "@/components/layout/Layout";
-import { TranslationNote } from "@/components/layout/TranslationNote";
 import { Card, CardContent } from "@/components/ui/card";
 
 const Terms = () => {
@@ -43,7 +42,6 @@ const Terms = () => {
         {/* Content */}
         <section className="py-12 md:py-16 bg-background">
           <div className="container mx-auto px-4">
-            <TranslationNote />
             <div className="max-w-4xl mx-auto space-y-8">
               
               {/* Introduction */}

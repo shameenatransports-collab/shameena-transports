@@ -6,7 +6,6 @@ export type CitySlug = "coimbatore";
 export interface CityData {
   slug: CitySlug;
   name: string;
-  nameTamil: string;
   region: string;
   postalCode: string;
   geo: { lat: string; lng: string };
@@ -29,7 +28,6 @@ export const CITY_DATA: Record<CitySlug, CityData> = {
   coimbatore: {
     slug: "coimbatore",
     name: "Coimbatore",
-    nameTamil: "கோயம்புத்தூர்",
     region: "Tamil Nadu",
     postalCode: "641023",
     geo: { lat: "11.0168", lng: "76.9558" },
