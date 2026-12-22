@@ -2,6 +2,7 @@ import { Helmet } from "react-helmet-async";
 import { useMemo, useRef, useState } from "react";
 import { z } from "zod";
 import { Layout } from "@/components/layout/Layout";
+import { TranslationNote } from "@/components/layout/TranslationNote";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -137,6 +138,7 @@ const DataRequest = () => {
 
         <section className="py-12 md:py-16 bg-background">
           <div className="container mx-auto px-4">
+            <TranslationNote />
             <div className="max-w-3xl mx-auto space-y-6">
               <Card>
                 <CardContent className="p-6 md:p-8 space-y-5">

@@ -9,6 +9,8 @@ import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { Card, CardContent } from "@/components/ui/card";
 import { useToast } from "@/hooks/use-toast";
+import { t } from "@/i18n/translate";
+import { currentPath } from "@/i18n/lang";
 import { trackContactFormSubmit, trackPhoneClick, trackWhatsAppClick } from "@/lib/analytics";
 
 type EnquiryForm = z.infer<typeof enquirySchema>;
@@ -22,7 +24,7 @@ const LAST_SUBMIT_KEY = "sta_lead_last_submit";
 export function LeadEnquiryForm({ city, route = "", service = "" }: { city?: string; route?: string; service?: string }) {
   const { toast } = useToast();
   const location = useLocation();
-  const [form, setForm] = useState<EnquiryForm>({ ...initialForm, route, service });
+  const [form, setForm] = useState<EnquiryForm>({ ...initialForm, route: t(route), service: t(service) });
   const [errors, setErrors] = useState<Partial<Record<keyof EnquiryForm, string>>>({});
   // Honeypot — invisible to humans, bots auto-fill anything labelled "company"
   const [honeypot, setHoneypot] = useState("");
@@ -79,7 +81,7 @@ export function LeadEnquiryForm({ city, route = "", service = "" }: { city?: str
     });
 
     trackWhatsAppClick(`lead_form_${context}`);
-    window.open(transportEnquiryUrl(data, location.pathname), "_blank", "noopener,noreferrer");
+    window.open(transportEnquiryUrl(data, currentPath(location.pathname)), "_blank", "noopener,noreferrer");
   };
 
   return (

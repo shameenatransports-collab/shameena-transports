@@ -1,3 +1,4 @@
+import { currentPath } from "@/i18n/lang";
 import { Component, ErrorInfo, ReactNode } from "react";
 import { AlertTriangle, RotateCcw, Home } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -40,7 +41,7 @@ export class ErrorBoundary extends Component<Props, State> {
   };
 
   private handleHome = () => {
-    if (typeof window !== "undefined") window.location.href = "/";
+    if (typeof window !== "undefined") window.location.href = currentPath("/");
   };
 
   render() {
