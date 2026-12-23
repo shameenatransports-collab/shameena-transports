@@ -11,11 +11,11 @@ const states = ["Coimbatore"];
 export default function ServiceAreas() {
   return <>
     <Helmet>
-      <title>Coimbatore, Kerala & Karnataka Transport | STA</title>
-      <meta name="description" content="Coimbatore district lorry, truck and trailer enquiries, plus dedicated Kerala and Karnataka routes from Podanur. Confirm availability by Call or WhatsApp." />
+      <title>Coimbatore, Tamil Nadu, Kerala & Karnataka Transport | STA</title>
+      <meta name="description" content="Coimbatore district lorry, truck and trailer enquiries, plus Tamil Nadu, Kerala and Karnataka routes from Podanur. Confirm availability by Call or WhatsApp." />
       <link rel="canonical" href={canonical("/service-areas")} />
-      <meta property="og:title" content="Coimbatore, Kerala & Karnataka Transport | STA" />
-      <meta property="og:description" content="Coimbatore district transport and dedicated Kerala/Karnataka route enquiries, coordinated from our Podanur office." />
+      <meta property="og:title" content="Coimbatore, Tamil Nadu, Kerala & Karnataka Transport | STA" />
+      <meta property="og:description" content="Coimbatore district transport and Tamil Nadu, Kerala and Karnataka route enquiries, coordinated from our Podanur office." />
       <meta property="og:url" content={canonical("/service-areas")} />
       <meta property="og:type" content="website" />
     </Helmet>
@@ -39,7 +39,7 @@ export default function ServiceAreas() {
         </div>
       </section>)}
       <section className="py-12 bg-muted/40"><div className="container mx-auto px-4"><h2 className="text-2xl font-semibold text-foreground mb-4">Confirm your requirements before engagement</h2><p className="text-muted-foreground mb-4">Transport routes, vehicle suitability and loading dates are confirmed per booking.</p><Link to="/transportation" className="text-primary underline">Explore all services</Link></div></section>
-      <section className="py-12 bg-background border-t border-border"><div className="container mx-auto px-4"><h2 className="text-2xl font-semibold text-foreground mb-4">Transport from Coimbatore</h2><p className="text-muted-foreground mb-5">Lorry, truck and trailer enquiries from Coimbatore to Kerala and Karnataka. Vehicle suitability and freight are confirmed per booking. Inbound return loads are strictly subject to route availability.</p><div className="flex flex-wrap gap-x-6 gap-y-3"><Link to="/transportation/from-coimbatore" className="text-primary underline">Kerala &amp; Karnataka routes</Link><Link to="/transportation/services/lorry-transport" className="text-primary underline">Lorry transport</Link><Link to="/transportation/services/truck-transport" className="text-primary underline">Truck transport</Link><Link to="/transportation/services/trailer-transport" className="text-primary underline">Trailer transport</Link><Link to="/transportation/services/return-load" className="text-primary underline">Inbound availability enquiries</Link></div></div></section>
+      <section className="py-12 bg-background border-t border-border"><div className="container mx-auto px-4"><h2 className="text-2xl font-semibold text-foreground mb-4">Transport from Coimbatore</h2><p className="text-muted-foreground mb-5">Lorry, truck and trailer enquiries from Coimbatore to Tamil Nadu, Kerala and Karnataka. Vehicle suitability and freight are confirmed per booking. Inbound return loads are strictly subject to route availability.</p><div className="flex flex-wrap gap-x-6 gap-y-3"><Link to="/transportation/from-coimbatore" className="text-primary underline">Routes from Coimbatore</Link><Link to="/transportation/services/lorry-transport" className="text-primary underline">Lorry transport</Link><Link to="/transportation/services/truck-transport" className="text-primary underline">Truck transport</Link><Link to="/transportation/services/trailer-transport" className="text-primary underline">Trailer transport</Link><Link to="/transportation/services/return-load" className="text-primary underline">Inbound availability enquiries</Link></div></div></section>
       <CTASection />
     </Layout>
   </>;

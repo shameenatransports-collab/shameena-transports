@@ -1,4 +1,6 @@
-/** Coimbatore is always the outbound origin; destinations are not branches. */
+/** Coimbatore is always the outbound origin; destinations are not branches.
+ * Outbound: the Tamil Nadu cities the owner confirmed (Dec 2026), Kerala and Karnataka.
+ * Return loads towards Coimbatore: Kerala and Karnataka only (see return-origins.ts). */
 export const LANES_HUB_PATH = "/transportation/from-coimbatore";
 export const RETURN_AVAILABILITY = "Return loads are strictly subject to route availability and vehicle suitability; never guaranteed.";
 export const VEHICLES = [
@@ -8,6 +10,11 @@ export const VEHICLES = [
 ] as const;
 export type VehicleSlug = typeof VEHICLES[number]["slug"];
 export const DESTINATIONS = [
+  { slug: "chennai", name: "Chennai", alias: "Madras", state: "Tamil Nadu", context: "Manufacturers, distributors and project suppliers can enquire about crated engineering goods, pumps, motors, textile cartons and packed commercial goods from Coimbatore.", preparation: "Share the exact Chennai delivery address, industrial-estate gate timings and unloading arrangements; a delivery near the port does not imply container transport." },
+  { slug: "madurai", name: "Madurai", alias: "Madurai", state: "Tamil Nadu", context: "Distributors, traders and building-material dealers can enquire about packed goods, bagged material, steel and pipes from Coimbatore.", preparation: "Confirm whether the delivery is a godown, shop or construction site, and who will unload." },
+  { slug: "hosur", name: "Hosur", alias: "Hosur", state: "Tamil Nadu", context: "Engineering and automotive-component suppliers can enquire about crated machine parts, castings and packed industrial goods from Coimbatore.", preparation: "Share the industrial-unit gate pin, entry timings and forklift or crane arrangements for unloading." },
+  { slug: "salem", name: "Salem", alias: "Salem", state: "Tamil Nadu", context: "Distributors and industrial buyers can enquire about textile cartons, engineering goods, steel and packed commercial stock from Coimbatore.", preparation: "Give cargo dimensions, stacking limits and delivery-site access details." },
+  { slug: "tiruppur", name: "Tiruppur", alias: "Tirupur", state: "Tamil Nadu", context: "Knitwear and garment units, yarn suppliers and traders can enquire about textile bales, yarn cartons and packed garment loads from Coimbatore.", preparation: "Share the mill or unit gate pin, carton or bale count, total weight and receiving hours." },
   { slug: "bangalore", name: "Bangalore", alias: "Bengaluru", state: "Karnataka", context: "Engineering suppliers and industrial buyers can enquire about crated pumps, motors, machine parts and packed goods from Coimbatore.", preparation: "Share industrial-unit gate timings, unloading equipment and the exact Bengaluru delivery address." },
   { slug: "mysuru", name: "Mysuru", alias: "Mysore", state: "Karnataka", context: "Engineering parts, textile cartons and packed commercial goods are relevant enquiry categories for suppliers serving Mysuru.", preparation: "Confirm unloading access and whether your crates or cartons need rain protection." },
   { slug: "mangaluru", name: "Mangaluru", alias: "Mangalore", state: "Karnataka", context: "Building-material dealers and commercial buyers can enquire about bundled steel, pipes and packed goods delivered from Coimbatore.", preparation: "Give site-access restrictions and loading dimensions; a port destination does not imply container transport." },

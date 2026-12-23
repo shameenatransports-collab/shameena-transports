@@ -9,7 +9,7 @@ export const COIMBATORE_OFFICE_CONTENT = {
   whatsappUrl: "https://wa.me/919443033055",
   website: "https://sta-corporate.in/",
   address: "No 10/135-G, Gurusamy Pillai St Extn, Podanur, Coimbatore, Tamil Nadu 641023",
-  intro: "Looking for transporters in Coimbatore for a factory dispatch, mill load or commercial delivery? STA Corporate Solutions coordinates lorry, truck and trailer road transport from our Podanur office. Serving goods-transport customers since 1982, we check Coimbatore district pickups and outbound Kerala and Karnataka journeys against your cargo, loading access and delivery address.",
+  intro: "Looking for transporters in Coimbatore for a factory dispatch, mill load or commercial delivery? STA Corporate Solutions coordinates lorry, truck and trailer road transport from our Podanur office. Serving goods-transport customers since 1982, we check Coimbatore district pickups and outbound Tamil Nadu, Kerala and Karnataka journeys against your cargo, loading access and delivery address.",
   roadLogistics: {
     heading: "Road logistics for Coimbatore dispatches",
     description: "Our road-logistics service focuses on moving goods by lorry, truck or trailer. We review the pickup and delivery locations, cargo suitability, vehicle access and requested loading date before confirming a booking. It is not a warehousing or international freight-forwarding service.",
@@ -38,7 +38,7 @@ export const COIMBATORE_OFFICE_CONTENT = {
     { q: "Can I enquire for Pollachi, Sulur, Annur or Mettupalayam deliveries?", a: "Yes. Our Podanur office coordinates Coimbatore district enquiries. Share both address pins and unloading arrangements so we can check the actual route, vehicle access and suitability for your load." },
     { q: "Are these distances measured from your Podanur office?", a: "No. They are approximate published Coimbatore-to-town road references. Your factory or godown address, the delivery gate and the route suitable for the allotted vehicle determine the actual journey distance. They are not freight quotes or delivery-time promises." },
     { q: "What details are needed for pump, casting or textile cargo?", a: "Send the cargo description, number of packages, total weight, largest-piece dimensions, packing and loading photos if available. For machinery or heavy castings, also confirm lifting equipment at pickup and delivery; for textile bales, include stacking and rain-protection requirements." },
-    { q: "Do you arrange transport from Coimbatore to Kerala or Karnataka?", a: "Outbound enquiries originate in Coimbatore and can be checked for Kerala and Karnataka destinations. Share the exact delivery address and date. Vehicle suitability and freight are confirmed per booking; destination cities are not STA branches." },
+    { q: "Do you arrange transport from Coimbatore to other cities?", a: "Outbound enquiries originate in Coimbatore and can be checked for Chennai, Madurai, Hosur, Salem and Tiruppur in Tamil Nadu, and for Kerala and Karnataka destinations. Share the exact delivery address and date. Vehicle suitability and freight are confirmed per booking; destination cities are not STA branches." },
     { q: "Can I ask about a vehicle returning to Coimbatore?", a: "Only on enquiry, and strictly subject to route availability. A vehicle returning from Kerala or Karnataka is not guaranteed, and an outbound booking does not guarantee a reverse journey." },
     { q: "Does STA provide cargo insurance or accident cover?", a: "No. STA does not provide cargo insurance or accident cover. Customers should arrange their own cover for goods in transit." },
   ],
@@ -89,7 +89,7 @@ export function localPageContent(pillar: Pillar, city: City) {
   return {
     heading,
     metaTitle: city.slug === "coimbatore" ? "Coimbatore Transport & Road Logistics | Podanur | STA" : `Lorry & Truck Transport in ${city.name}, Coimbatore | STA`,
-    metaDescription: city.slug === "coimbatore" ? "Coimbatore lorry, truck & trailer transport from Podanur since 1982. Factory cargo, Kerala & Karnataka routes. Call or WhatsApp 94430 33055." : composeDescription(`Lorry, truck and trailer transport in ${city.name} for ${local?.typical ?? "packed goods"}.`, "Call or WhatsApp +91 94430 33055."),
+    metaDescription: city.slug === "coimbatore" ? "Coimbatore lorry, truck & trailer transport from Podanur since 1982. Factory cargo, TN, Kerala & Karnataka routes. Call or WhatsApp 94430 33055." : composeDescription(`Lorry, truck and trailer transport in ${city.name} for ${local?.typical ?? "packed goods"}.`, "Call or WhatsApp +91 94430 33055."),
     intro: city.slug === "coimbatore" ? COIMBATORE_OFFICE_CONTENT.intro : `Lorry, truck and trailer enquiries in ${city.name}, Coimbatore district, coordinated from our Podanur office since 1982. Enquire about ${local?.typical ?? "packed goods"}; vehicle suitability and the loading date are confirmed individually.`,
     localNote: local?.planning ?? `For ${city.name} enquiries in ${city.region}, share the exact pickup and delivery addresses, cargo details and preferred date so vehicle suitability and route availability can be checked.`,
     connections: local?.connections,

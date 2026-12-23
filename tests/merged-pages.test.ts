@@ -39,7 +39,7 @@ test("merged addresses keep the visitor's place, vehicle and direction", () => {
 });
 
 test("out-of-area transport pages are not redirected, so they show the noindex 404", () => {
-  for (const path of ["/transportation/sivakasi/containerized", "/transportation/chennai/full-load", "/transportation/from-coimbatore/chennai/lorry", "/transportation/return-load/chennai", "/transportation/pollachi/no-such-service"]) {
+  for (const path of ["/transportation/sivakasi/containerized", "/transportation/chennai/full-load", "/transportation/from-coimbatore/trichy/lorry", "/transportation/return-load/chennai", "/transportation/pollachi/no-such-service"]) {
     expect(legacyDestination(path)).toBeUndefined();
   }
 });

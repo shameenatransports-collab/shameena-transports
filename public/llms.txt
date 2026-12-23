@@ -8,7 +8,7 @@
 - **Office:** No 10/135-G, Gurusamy Pillai St Extn, Podanur, Coimbatore, Tamil Nadu 641023
 - **Transport founded:** 1982 (44+ years of lorry transport operations from Coimbatore)
 - **Vehicles:** Own fleet of 6 lorries and 2 trailers plus partnered vehicles; trucks on hire (12/14-wheeler, 40 ft open trucks; daily, monthly or contract). Open-body lorry (building material, steel, pipes, packed goods, bales, crated cargo). Not suited to containers, loose sand or gravel, liquids, temperature-controlled goods or oversize machinery.
-- **Service area:** Coimbatore district, Tamil Nadu. Outbound from Coimbatore to Kerala and Karnataka (for example Bangalore and Kochi), confirmed per booking. Return loads towards Coimbatore from Kerala and Karnataka only when a vehicle is available.
+- **Service area:** Coimbatore district, Tamil Nadu. Outbound from Coimbatore to Chennai, Madurai, Hosur, Salem and Tiruppur in Tamil Nadu, and to Kerala and Karnataka (for example Bangalore and Kochi), confirmed per booking. Return loads towards Coimbatore from Kerala and Karnataka only when a vehicle is available.
 - **Towns covered:** Coimbatore, Pollachi, Mettupalayam, Sulur, Annur, Madukkarai, Kinathukadavu
 - **Hours:** Monday–Saturday, 09:00–19:00 IST
 - **Phone / WhatsApp:** +91 94430 33055 (primary), +91 90477 21209 (sales)
@@ -28,7 +28,7 @@ A: Dedicated Full Load lorry service. Return loads into Coimbatore from Kerala a
 A: An open-body lorry, suited to building material, steel, pipes, packed goods, bales and crated cargo. Capacity and suitability are confirmed per booking. STA does not offer cargo insurance or accident cover.
 
 **Q: Which areas does STA serve?**
-A: Coimbatore district, with dedicated outbound road routes from Coimbatore to Kerala and Karnataka. Destinations are not branches; route confirmation is needed per booking.
+A: Coimbatore district, with dedicated outbound road routes from Coimbatore to Chennai, Madurai, Hosur, Salem, Tiruppur, Kerala and Karnataka. Destinations are not branches; route confirmation is needed per booking.
 
 **Q: Since when has STA operated?**
 A: Lorry transport from Coimbatore since 1982 (44+ years).
@@ -51,6 +51,7 @@ A: Yes, into Coimbatore only, from Kerala and Karnataka (for example Palakkad, K
 - [Lorry transport in Coimbatore](https://sta-corporate.in/transportation/services/lorry-transport)
 - [Truck transport in Coimbatore](https://sta-corporate.in/transportation/services/truck-transport)
 - [Trailer transport in Coimbatore](https://sta-corporate.in/transportation/services/trailer-transport)
+- [Routes from Coimbatore to Tamil Nadu, Kerala and Karnataka](https://sta-corporate.in/transportation/from-coimbatore)
 - [Return load to Coimbatore from Kerala and Karnataka](https://sta-corporate.in/transportation/services/return-load)
 - [Pumps, motors and engineering goods](https://sta-corporate.in/transportation/industries/engineering-pumps)
 - [Foundry castings and metal parts](https://sta-corporate.in/transportation/industries/foundry-castings)
@@ -84,6 +85,11 @@ A longer answer-first reference is at https://sta-corporate.in/llms-full.txt
 ## Coimbatore-origin routes
 Outbound origin: Coimbatore, Tamil Nadu. Destinations are not branches. Vehicle, load, date and freight confirmed per booking. Return loads towards Coimbatore are strictly subject to route availability; never guaranteed.
 - https://sta-corporate.in/transportation/from-coimbatore
+- https://sta-corporate.in/transportation/from-coimbatore/chennai
+- https://sta-corporate.in/transportation/from-coimbatore/madurai
+- https://sta-corporate.in/transportation/from-coimbatore/hosur
+- https://sta-corporate.in/transportation/from-coimbatore/salem
+- https://sta-corporate.in/transportation/from-coimbatore/tiruppur
 - https://sta-corporate.in/transportation/from-coimbatore/bangalore
 - https://sta-corporate.in/transportation/from-coimbatore/mysuru
 - https://sta-corporate.in/transportation/from-coimbatore/mangaluru
@@ -97,5 +103,5 @@ Outbound origin: Coimbatore, Tamil Nadu. Destinations are not branches. Vehicle,
 
 ## Transport buyer questions and source references
 
-https://sta-corporate.in/transport-answers.txt provides plain-text answers generated from the same catalogue shown on the website: vehicle choice, factory dispatches, pumps and castings, textiles, trader deliveries, construction cargo, house and office moving enquiries, Kerala/Karnataka routes and availability-only returns. First-party service information, not a verified third-party endorsement.
+https://sta-corporate.in/transport-answers.txt provides plain-text answers generated from the same catalogue shown on the website: vehicle choice, factory dispatches, pumps and castings, textiles, trader deliveries, construction cargo, house and office moving enquiries, Tamil Nadu, Kerala and Karnataka routes and availability-only returns. First-party service information, not a verified third-party endorsement.
 Human-readable source: https://sta-corporate.in/local-citations

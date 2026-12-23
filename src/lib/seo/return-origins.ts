@@ -9,7 +9,7 @@ export interface ReturnOrigin {
 }
 
 export const RETURN_ORIGINS: ReturnOrigin[] = [
-  ...DESTINATIONS.map(d => ({ slug: d.slug, name: d.name, region: `${d.name}, ${d.state}`, state: d.state, note: d.context })),
+  ...DESTINATIONS.filter(d => d.state !== "Tamil Nadu").map(d => ({ slug: d.slug, name: d.name, region: `${d.name}, ${d.state}`, state: d.state, note: d.context })),
 ];
 
 export const RETURN_ORIGIN_BY_SLUG: Record<string, ReturnOrigin> = Object.fromEntries(RETURN_ORIGINS.map((o) => [o.slug, o]));

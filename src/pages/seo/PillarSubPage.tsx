@@ -133,7 +133,7 @@ export default function PillarSubPage() {
               <div><dt className="text-sm text-muted-foreground">Office</dt><dd>{office.address}</dd></div>
               <div><dt className="text-sm text-muted-foreground">Phone / WhatsApp</dt><dd><a href={office.whatsappUrl} className="text-primary underline">{office.phone}</a></dd></div>
             </dl>
-            <p className="mt-6 text-sm"><a href={OFFICE_MAPS_URL} target="_blank" rel="noopener noreferrer" className="text-primary underline">Open our Podanur office on Google Maps</a> · Serving Coimbatore city, Podanur, Kurichi, Sulur, Pollachi, Mettupalayam and onward Kerala and Karnataka routes.</p>
+            <p className="mt-6 text-sm"><a href={OFFICE_MAPS_URL} target="_blank" rel="noopener noreferrer" className="text-primary underline">Open our Podanur office on Google Maps</a> · Serving Coimbatore city, Podanur, Kurichi, Sulur, Pollachi, Mettupalayam and onward Tamil Nadu, Kerala and Karnataka routes.</p>
             <p className="mt-4"><LocalCitationsLink /></p>
           </div>
         </section>

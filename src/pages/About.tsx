@@ -96,7 +96,7 @@ const About = () => {
                     <strong className="text-foreground">STA Corporate Solutions</strong> began in <strong className="text-foreground">1982</strong> in Coimbatore as a reliable goods transport operator. Over <strong className="text-foreground">44+ years of service excellence</strong>, we have grown into a trusted full-load lorry transport partner for textile mills and foundries in Coimbatore, and manufacturers across Coimbatore district.
                   </p>
                   <p>
-                    Today, <strong className="text-foreground">STA Corporate Solutions</strong> serves local businesses and arranges outbound goods transport from Coimbatore to Kerala and Karnataka from our Coimbatore headquarters, with the same standards of integrity, responsibility and customer care we started with.
+                    Today, <strong className="text-foreground">STA Corporate Solutions</strong> serves local businesses and arranges outbound goods transport from Coimbatore to Tamil Nadu, Kerala and Karnataka from our Coimbatore headquarters, with the same standards of integrity, responsibility and customer care we started with.
                   </p>
                 </div>
               </div>
