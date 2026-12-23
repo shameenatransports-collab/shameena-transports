@@ -23,6 +23,8 @@ import {
   Route
 } from "lucide-react";
 import fleetBg from "@/assets/fleet-bg.webp";
+import fleetBg800 from "@/assets/fleet-bg-800.webp";
+import fleetBg480 from "@/assets/fleet-bg-480.webp";
 import { GetQuoteModal } from "@/components/transportation/GetQuoteModal";
 import { LeadEnquiryForm } from "@/components/lead/LeadEnquiryForm";
 import { transportServiceSchema } from "@/lib/structured-data";
@@ -124,9 +126,16 @@ const Transportation = () => {
         <main>
           {/* Hero Section */}
           <section className="relative isolate min-h-[88svh] flex items-center overflow-hidden">
-            <div
-              className="absolute inset-0 -z-10 bg-cover bg-center"
-              style={{ backgroundImage: `url(${fleetBg})` }}
+            <img
+              src={fleetBg}
+              srcSet={`${fleetBg480} 480w, ${fleetBg800} 800w, ${fleetBg} 1600w`}
+              sizes="100vw"
+              alt=""
+              width={1600}
+              height={900}
+              decoding="async"
+              className="absolute inset-0 -z-10 h-full w-full object-cover"
+              {...({ fetchpriority: "high" } as React.ImgHTMLAttributes<HTMLImageElement>)}
             />
             <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-b from-primary/90 via-primary/85 to-primary/95" />
             <div aria-hidden className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top,_hsl(var(--primary-glow)/0.3),_transparent_60%)]" />

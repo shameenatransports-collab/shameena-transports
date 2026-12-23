@@ -1,5 +1,4 @@
-import { ReactNode, useRef } from "react";
-import { motion, useScroll, useTransform, useReducedMotion, type MotionValue } from "framer-motion";
+import { ReactNode, useEffect, useRef } from "react";
 import { cn } from "@/lib/utils";
 
 interface ParallaxProps {
@@ -11,37 +10,48 @@ interface ParallaxProps {
   scaleTo?: number;
 }
 
-/** Subtle parallax for hero backgrounds and feature imagery. */
+/**
+ * Subtle parallax for hero backgrounds, on laptops and larger only.
+ * Phones get a still image: moving a large picture while scrolling makes mid-range Android stutter.
+ */
 export function Parallax({ children, className, distance = 60, scaleTo = 1.08 }: ParallaxProps) {
-  const reduced = useReducedMotion();
-  const ref = useRef<HTMLDivElement>(null);
+  const outer = useRef<HTMLDivElement>(null);
+  const inner = useRef<HTMLDivElement>(null);
 
-  const { scrollYProgress } = useScroll({
-    target: ref,
-    offset: ["start end", "end start"],
-  });
-
-  const y = useTransform(scrollYProgress, [0, 1], [0, reduced ? 0 : distance]);
-  const scale = useTransform(scrollYProgress, [0, 1], [1, reduced ? 1 : scaleTo]);
+  useEffect(() => {
+    const wide = window.matchMedia("(min-width: 1024px) and (prefers-reduced-motion: no-preference)");
+    let frame = 0;
+    const update = () => {
+      frame = 0;
+      const o = outer.current, i = inner.current;
+      if (!o || !i) return;
+      if (!wide.matches) {
+        i.style.transform = "";
+        return;
+      }
+      const r = o.getBoundingClientRect();
+      const range = window.innerHeight + r.height;
+      const p = Math.min(1, Math.max(0, (window.innerHeight - r.top) / range));
+      i.style.transform = `translate3d(0, ${(p * distance).toFixed(1)}px, 0) scale(${(1 + p * (scaleTo - 1)).toFixed(4)})`;
+    };
+    const onScroll = () => {
+      if (!frame) frame = requestAnimationFrame(update);
+    };
+    update();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll, { passive: true });
+    return () => {
+      cancelAnimationFrame(frame);
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+    };
+  }, [distance, scaleTo]);
 
   return (
-    <div ref={ref} className={cn("relative overflow-hidden", className)}>
-      <motion.div style={{ y, scale }} className="absolute inset-0 will-change-transform">
+    <div ref={outer} className={cn("relative overflow-hidden", className)}>
+      <div ref={inner} className="absolute inset-0">
         {children}
-      </motion.div>
+      </div>
     </div>
   );
-}
-
-/** Useful when you want raw progress to drive multiple transforms. */
-export function useElementScrollProgress(): {
-  ref: React.RefObject<HTMLDivElement>;
-  progress: MotionValue<number>;
-} {
-  const ref = useRef<HTMLDivElement>(null);
-  const { scrollYProgress } = useScroll({
-    target: ref,
-    offset: ["start end", "end start"],
-  });
-  return { ref, progress: scrollYProgress };
 }

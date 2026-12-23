@@ -10,7 +10,7 @@ interface AnimatedSectionProps {
 
 /**
  * Backwards-compatible AnimatedSection.
- * Now uses Framer Motion under the hood — fade + subtle 24px translateY.
+ * Fade + subtle 24px rise when scrolled into view (see ScrollReveal).
  * Respects prefers-reduced-motion automatically.
  */
 export const AnimatedSection = forwardRef<HTMLElement, AnimatedSectionProps>(

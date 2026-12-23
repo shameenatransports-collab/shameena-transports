@@ -15,7 +15,9 @@ interface Props {
  * Monitors the main content area. If it stays effectively empty for more than
  * `thresholdMs`, surfaces a non-blocking recovery prompt and logs the event.
  */
-export function ContentWatchdog({ selector = "main", thresholdMs = 2000 }: Props) {
+// 8 s, not 2 s: on slow rural 4G a page's file can take a few seconds, and a false "stuck" warning
+// scares visitors away. While the page placeholder is still showing, the page is loading, not stuck.
+export function ContentWatchdog({ selector = "main", thresholdMs = 8000 }: Props) {
   const location = useLocation();
   const [stuck, setStuck] = useState(false);
   const [dismissed, setDismissed] = useState(false);
@@ -37,9 +39,16 @@ export function ContentWatchdog({ selector = "main", thresholdMs = 2000 }: Props
       return rect.height > 80 && text.length > 30;
     };
 
+    const stillLoading = () => document.querySelector("[data-page-loading]") !== null;
+    let waits = 0;
+
     const check = () => {
       if (isContentful()) return;
       timeoutId = window.setTimeout(() => {
+        if (!isContentful() && stillLoading() && waits++ < 2) {
+          check();
+          return;
+        }
         if (!isContentful()) {
           const elapsed = Math.round(performance.now() - start);
           clientLogger.log("error", `Watchdog: <${selector}> empty after ${elapsed}ms`, {

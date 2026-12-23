@@ -1,15 +1,12 @@
 import { Suspense, lazy } from "react";
 import { Toaster } from "@/components/ui/toaster";
-import { Toaster as Sonner } from "@/components/ui/sonner";
-import { TooltipProvider } from "@/components/ui/tooltip";
-import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { HelmetProvider } from "react-helmet-async";
 import { AnalyticsProvider } from "@/components/analytics/AnalyticsProvider";
 import { ErrorBoundary } from "@/components/system/ErrorBoundary";
 import { ContentWatchdog } from "@/components/system/ContentWatchdog";
 
-import Index from "./pages/Index";
+const Index = lazy(() => import("./pages/Index"));
 
 const About = lazy(() => import("./pages/About"));
 const Transportation = lazy(() => import("./pages/Transportation"));
@@ -22,7 +19,7 @@ const DataRequest = lazy(() => import("./pages/DataRequest"));
 const Terms = lazy(() => import("./pages/Terms"));
 const AreasHub = lazy(() => import("./pages/seo/CoimbatoreCoverage").then((m) => ({ default: m.AreasHub })));
 const IntentPage = lazy(() => import("./pages/seo/IntentPages").then((m) => ({ default: m.IntentPage })));
-import { INTENTS } from "./lib/seo/intents";
+import { INTENT_SLUGS } from "./lib/seo/intent-slugs";
 const LegacyRoute = lazy(() => import("./pages/LegacyRoute"));
 
 // Programmatic SEO templates
@@ -31,14 +28,18 @@ const PillarSubPage = lazy(() => import("./pages/seo/PillarSubPage"));
 
 const LanePages = lazy(() => import("./pages/seo/LanePages"));
 
-const queryClient = new QueryClient();
-
+// Shown while a page's own file loads: the shape of a page (dark banner, then content) instead of a
+// white screen with a spinner. data-page-loading tells ContentWatchdog the page is still on its way.
 function PageLoader() {
   return (
-    <div className="min-h-screen flex items-center justify-center bg-background">
-      <div className="flex flex-col items-center gap-4">
-        <div className="w-8 h-8 border-4 border-primary border-t-transparent rounded-full animate-spin" />
-        <span className="text-muted-foreground text-sm">Loading...</span>
+    <div data-page-loading aria-busy="true" className="min-h-screen bg-background">
+      <span className="sr-only">Loading…</span>
+      <div className="bg-primary pt-32 pb-20 md:pt-40 md:pb-28">
+        <div className="container mx-auto px-4 space-y-5">
+          <div className="h-7 w-48 rounded-full bg-primary-foreground/10" />
+          <div className="h-10 md:h-14 w-full max-w-2xl rounded-xl bg-primary-foreground/10" />
+          <div className="h-5 w-full max-w-xl rounded-lg bg-primary-foreground/10" />
+        </div>
       </div>
     </div>
   );
@@ -47,10 +48,7 @@ function PageLoader() {
 const App = () => (
   <ErrorBoundary scope="App">
     <HelmetProvider>
-      <QueryClientProvider client={queryClient}>
-        <TooltipProvider>
           <Toaster />
-          <Sonner />
           <BrowserRouter>
             <AnalyticsProvider>
               <ContentWatchdog />
@@ -71,7 +69,7 @@ const App = () => (
                     <Route path="/transportation/from-coimbatore/:destination" element={<LanePages />} />
                     <Route path="/transportation/industries/:industry" element={<LanePages />} />
                     <Route path="/transportation/coimbatore/areas" element={<AreasHub />} />
-                    {INTENTS.map((i) => <Route key={i.slug} path={`/${i.slug}`} element={<IntentPage slug={i.slug} />} />)}
+                    {INTENT_SLUGS.map((slug) => <Route key={slug} path={`/${slug}`} element={<IntentPage slug={slug} />} />)}
                     {/* Pillar × city */}
                     <Route path="/transportation/:city" element={<PillarCityPage />} />
                     
@@ -91,8 +89,6 @@ const App = () => (
               </ErrorBoundary>
             </AnalyticsProvider>
           </BrowserRouter>
-        </TooltipProvider>
-      </QueryClientProvider>
     </HelmetProvider>
   </ErrorBoundary>
 );

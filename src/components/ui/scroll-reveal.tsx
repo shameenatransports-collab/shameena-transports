@@ -1,94 +1,86 @@
-import { ReactNode, createContext, useContext, useEffect } from "react";
-import { motion, useReducedMotion, type Variants } from "framer-motion";
+import { CSSProperties, ReactNode, createContext, createElement, useContext, useEffect, useRef, useState } from "react";
 import { cn } from "@/lib/utils";
-import { clientLogger } from "@/lib/client-logger";
 
-const ScrollRevealContext = createContext(false);
+// Fade-and-rise when a block scrolls into view, using one IntersectionObserver and CSS transitions
+// (see .reveal in index.css). Replaces framer-motion, which was the largest library sent to every visitor.
+
+interface RevealState {
+  shown: boolean;
+  stagger: boolean;
+  delay: number;
+  next: () => number;
+}
+
+const RevealContext = createContext<RevealState | null>(null);
+
+const prefersReducedMotion = () =>
+  typeof window !== "undefined" && window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+
+function useInView<T extends Element>() {
+  const ref = useRef<T>(null);
+  const [shown, setShown] = useState(false);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || typeof IntersectionObserver === "undefined" || prefersReducedMotion()) {
+      setShown(true);
+      return;
+    }
+    const io = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+          setShown(true);
+          io.disconnect();
+        }
+      },
+      { rootMargin: "0px 0px 15% 0px", threshold: 0.01 },
+    );
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
+  return { ref, shown };
+}
 
 interface ScrollRevealProps {
   children: ReactNode;
   className?: string;
+  /** Seconds before the block starts to appear. */
   delay?: number;
   /** Distance in px the content travels in. Default 24. Set 0 for opacity-only. */
   y?: number;
-  /** Stagger child motion (only direct children with motion). */
+  /** Reveal ScrollRevealItem children one after another. */
   stagger?: boolean;
   as?: "div" | "section" | "article" | "header" | "footer";
 }
 
-const easeApple = [0.22, 1, 0.36, 1] as const;
-
-export function ScrollReveal({
-  children,
-  className,
-  delay = 0,
-  y = 24,
-  stagger = false,
-  as = "div",
-}: ScrollRevealProps) {
-  const reduced = useReducedMotion();
-  const insideAnotherReveal = useContext(ScrollRevealContext);
-
-  useEffect(() => {
-    if (insideAnotherReveal && import.meta.env.DEV) {
-      clientLogger.log(
-        "warn",
-        "Nested <ScrollReveal>/<AnimatedSection> detected. The outer wrapper can hide content until its bounds enter the viewport. Remove one of the wrappers.",
-        { component: "ScrollReveal" }
-      );
-    }
-  }, [insideAnotherReveal]);
-
-  const variants: Variants = {
-    hidden: { opacity: 0, y: reduced ? 0 : y },
-    show: {
-      opacity: 1,
-      y: 0,
-      transition: {
-        duration: reduced ? 0.01 : 0.7,
-        ease: easeApple,
-        delay,
-        staggerChildren: stagger ? 0.08 : 0,
-        delayChildren: stagger ? delay + 0.05 : 0,
-      },
-    },
-  };
-
-  const MotionTag = motion[as];
-
+export function ScrollReveal({ children, className, delay = 0, y = 24, stagger = false, as = "div" }: ScrollRevealProps) {
+  const { ref, shown } = useInView<HTMLElement>();
+  const count = useRef(0);
+  const state: RevealState = { shown, stagger, delay, next: () => count.current++ };
+  // With stagger the items animate themselves; the wrapper stays visible.
+  const style = { "--reveal-y": `${y}px`, transitionDelay: `${delay}s` } as CSSProperties;
   return (
-    <ScrollRevealContext.Provider value={true}>
-      <MotionTag
-        className={cn(className)}
-        initial="hidden"
-        whileInView="show"
-        viewport={{ once: true, amount: 0.01, margin: "0px 0px 15% 0px" }}
-        variants={variants}
-      >
-        {children}
-      </MotionTag>
-    </ScrollRevealContext.Provider>
+    <RevealContext.Provider value={state}>
+      {createElement(
+        as,
+        { ref, className: cn(!stagger && "reveal", !stagger && shown && "is-shown", className), style: stagger ? undefined : style },
+        children,
+      )}
+    </RevealContext.Provider>
   );
 }
 
 /** A child item for use inside a stagger ScrollReveal. */
-export function ScrollRevealItem({
-  children,
-  className,
-  y = 16,
-}: {
-  children: ReactNode;
-  className?: string;
-  y?: number;
-}) {
-  const reduced = useReducedMotion();
-  const variants: Variants = {
-    hidden: { opacity: 0, y: reduced ? 0 : y },
-    show: { opacity: 1, y: 0, transition: { duration: reduced ? 0.01 : 0.6, ease: easeApple } },
-  };
+export function ScrollRevealItem({ children, className, y = 16 }: { children: ReactNode; className?: string; y?: number }) {
+  const parent = useContext(RevealContext);
+  const [index] = useState(() => (parent ? parent.next() : 0));
+  const shown = parent ? parent.shown : true;
+  const delay = parent?.stagger ? parent.delay + 0.05 + index * 0.08 : 0;
   return (
-    <motion.div className={className} variants={variants}>
+    <div
+      className={cn("reveal reveal-item", shown && "is-shown", className)}
+      style={{ "--reveal-y": `${y}px`, transitionDelay: `${delay}s` } as CSSProperties}
+    >
       {children}
-    </motion.div>
+    </div>
   );
 }

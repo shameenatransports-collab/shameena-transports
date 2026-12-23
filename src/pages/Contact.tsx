@@ -7,7 +7,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Card, CardContent } from "@/components/ui/card";
 import { useToast } from "@/hooks/use-toast";
-import { z } from "zod";
+import { INDIAN_MOBILE, schema, text } from "@/lib/validate";
 import {
   trackContactFormStart,
   trackContactFormSubmit,
@@ -42,13 +42,15 @@ const contactInfo = [
   },
 ];
 
-const contactSchema = z.object({
-  name: z.string().trim().min(2, "Enter your name").max(100, "Name is too long"),
-  phone: z.string().trim().regex(/^(?:\+91[\s-]?)?[6-9]\d{9}$/, "Enter a valid Indian mobile number"),
-  pickup: z.string().trim().min(2, "Enter pickup location").max(120, "Pickup is too long"),
-  destination: z.string().trim().min(2, "Enter destination").max(120, "Destination is too long"),
-  goods: z.string().trim().min(2, "Enter goods or service type").max(120, "Goods detail is too long"),
-  message: z.string().trim().max(500, "Details must be under 500 characters").optional(),
+type ContactForm = { name: string; phone: string; pickup: string; destination: string; goods: string; message?: string };
+
+const contactSchema = schema<ContactForm>({
+  name: text({ min: [2, "Enter your name"], max: [100, "Name is too long"] }),
+  phone: text({ pattern: [INDIAN_MOBILE, "Enter a valid Indian mobile number"] }),
+  pickup: text({ min: [2, "Enter pickup location"], max: [120, "Pickup is too long"] }),
+  destination: text({ min: [2, "Enter destination"], max: [120, "Destination is too long"] }),
+  goods: text({ min: [2, "Enter goods or service type"], max: [120, "Goods detail is too long"] }),
+  message: text({ max: [500, "Details must be under 500 characters"], optional: true }),
 });
 
 const Contact = () => {
