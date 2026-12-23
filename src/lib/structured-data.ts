@@ -1,7 +1,7 @@
 import { SEARCH_SERVICE_AREAS, citationBusinessSchema } from "./seo/local-citations";
 
 // Centralized JSON-LD Schema definitions for SEO
-// Optimized for local search dominance in Coimbatore district and Tamil Nadu, Kerala and Karnataka routes
+// Optimized for local search dominance in Coimbatore district and Chennai, Madurai, Hosur, Salem, Tiruppur, Kerala and Karnataka routes
 
 export const organizationSchema = {
   "@context": "https://schema.org",
@@ -57,7 +57,7 @@ export const transportServiceSchema = {
     "@id": "https://sta-corporate.in/#localbusiness"
   },
   "areaServed": SEARCH_SERVICE_AREAS,
-  "description": "Lorry, truck and trailer transport from Coimbatore since 1982; outbound Tamil Nadu, Kerala and Karnataka routes confirmed per booking, inbound Kerala and Karnataka return loads strictly subject to route availability."
+  "description": "Lorry, truck and trailer transport from Coimbatore since 1982; outbound Chennai, Madurai, Hosur, Salem, Tiruppur, Kerala and Karnataka routes confirmed per booking, inbound Kerala and Karnataka return loads strictly subject to route availability."
 };
 
 export const createCityTransportSchema = (city: { name: string; slug: string; metaDescription: string; geo: { lat: string; lng: string } }) => ({

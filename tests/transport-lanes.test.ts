@@ -17,8 +17,8 @@ test("Kochi return bookings end in Coimbatore and require route availability", (
 test("outbound destinations are the confirmed Tamil Nadu cities, Kerala and Karnataka", () => {
   expect([...new Set(DESTINATIONS.map(d => d.state))].sort()).toEqual(["Karnataka", "Kerala", "Tamil Nadu"]);
 });
-test("return origins are limited to Karnataka and Kerala", () => {
-  expect([...new Set(RETURN_ORIGINS.map(o => o.state))].sort()).toEqual(["Karnataka", "Kerala"]);
+test("return origins are the same places as outbound destinations", () => {
+  expect([...new Set(RETURN_ORIGINS.map(o => o.state))].sort()).toEqual(["Karnataka", "Kerala", "Tamil Nadu"]);
 });
 test("the vehicle catalogue contains only lorry, truck and trailer", () => {
   expect(VEHICLES.map(v => v.slug)).toEqual(["lorry", "truck", "trailer"]);

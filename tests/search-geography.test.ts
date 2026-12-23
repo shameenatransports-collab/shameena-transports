@@ -12,12 +12,12 @@ test("local search pages stay within Coimbatore district", () => {
   expect([...new Set(CITIES.map(city => city.district))]).toEqual(["Coimbatore"]);
 });
 
-test("outbound pages cover confirmed Tamil Nadu cities, Kerala and Karnataka; return loads only Kerala and Karnataka", () => {
+test("outbound pages cover confirmed Tamil Nadu cities, Kerala and Karnataka; return loads from the same places", () => {
   expect([...new Set(DESTINATIONS.map(destination => destination.state))].sort()).toEqual(["Karnataka", "Kerala", "Tamil Nadu"]);
   expect(DESTINATIONS.filter(d => d.state === "Tamil Nadu").map(d => d.slug)).toEqual(["chennai", "madurai", "hosur", "salem", "tiruppur"]);
-  expect(RETURN_ORIGINS.map(origin => origin.slug)).toEqual(DESTINATIONS.filter(d => d.state !== "Tamil Nadu").map(destination => destination.slug));
-  expect(RETURN_ORIGIN_BY_SLUG.chennai).toBeUndefined();
-  expect(RETURN_ORIGIN_BY_SLUG.tiruppur).toBeUndefined();
+  expect(RETURN_ORIGINS.map(origin => origin.slug)).toEqual(DESTINATIONS.map(destination => destination.slug));
+  expect(RETURN_ORIGIN_BY_SLUG.erode).toBeUndefined();
+  expect(RETURN_ORIGIN_BY_SLUG.trichy).toBeUndefined();
 });
 
 test("out-of-district Tamil Nadu return pages are absent from the sitemap", () => {

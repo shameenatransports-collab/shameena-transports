@@ -22,7 +22,7 @@ export function AreasHub() {
         {groupedIntents().map(([buyer, list]) => (
           <div key={buyer}><h2 className="text-2xl font-semibold text-foreground mb-4">{BUYER_LABEL[buyer]}</h2><div className="flex flex-wrap gap-2">{list.map((i) => <Link key={i.slug} to={INTENT_PATHS(i.slug)} className={pill}>{i.h1}</Link>)}</div></div>
         ))}
-        <p className="text-sm text-muted-foreground">{NOTE} Outbound routes: <Link className={link} to="/transportation/from-coimbatore">Coimbatore to Tamil Nadu, Kerala and Karnataka</Link>.</p>
+        <p className="text-sm text-muted-foreground">{NOTE} Outbound routes: <Link className={link} to="/transportation/from-coimbatore">Coimbatore to Chennai, Madurai, Hosur, Salem, Tiruppur, Kerala and Karnataka</Link>.</p>
       </div></section>
       <LocalSearchReferences path={AREAS_HUB_PATH} />
     </PillarPageShell>

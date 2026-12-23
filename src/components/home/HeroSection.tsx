@@ -74,7 +74,7 @@ export function HeroSection() {
             transition={{ duration: 0.9, ease: easeApple, delay: 0.35 }}
             className="text-headline text-primary-foreground/85 max-w-2xl mx-auto mb-3"
           >
-            Transport service excellence since 1982 — local Coimbatore district trips and outbound routes across Tamil Nadu, Kerala and Karnataka.
+            Transport service excellence since 1982 — local Coimbatore district trips and routes between Coimbatore and Chennai, Madurai, Hosur, Salem, Tiruppur, Kerala and Karnataka.
           </motion.p>
           <motion.p
             initial={{ opacity: 0 }}

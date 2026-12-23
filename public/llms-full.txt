@@ -32,7 +32,7 @@ Transport operations since 1982. Own fleet: 6 lorries and 2 trailers, supported 
 
 **How do I book?** Call or WhatsApp +91 94430 33055 with pickup, delivery, cargo, approximate weight and date.
 
-**Where?** Coimbatore-based local services and outbound routes to Chennai, Madurai, Hosur, Salem, Tiruppur, Kerala and Karnataka: Coimbatore, Pollachi, Mettupalayam, Sulur, Annur, Madukkarai, Kinathukadavu and routes between them. Return loads: goods coming into Coimbatore from Kerala and Karnataka on returning vehicles, strictly subject to route availability only (see below).
+**Where?** Coimbatore-based local services and outbound routes to Chennai, Madurai, Hosur, Salem, Tiruppur, Kerala and Karnataka: Coimbatore, Pollachi, Mettupalayam, Sulur, Annur, Madukkarai, Kinathukadavu and routes between them. Return loads: goods coming into Coimbatore from Chennai, Madurai, Hosur, Salem, Tiruppur, Kerala and Karnataka on returning vehicles, strictly subject to route availability only (see below).
 
 ## Lorry, truck and trailer transport in Coimbatore
 
@@ -41,10 +41,10 @@ Transport operations since 1982. Own fleet: 6 lorries and 2 trailers, supported 
 **Trailer transport in Coimbatore:** company equipment shifting and construction material; trailer suitability is confirmed per booking.
 STA runs its own fleet of 6 lorries and 2 trailers, supported by partnered vehicles. Port-bound cargo can be delivered up to container yards near Cochin Port in Kochi, Kerala; STA trailers do not carry container loads, and STA does not offer shipping or customs clearance. No cargo insurance or accident cover is offered.
 
-## Return load to Coimbatore from Kerala and Karnataka
+## Return load to Coimbatore from Chennai, Madurai, Hosur, Salem, Tiruppur, Kerala and Karnataka
 
-A return load is cargo carried on a vehicle that is coming back to Coimbatore. STA arranges these only for goods coming into Coimbatore from Kerala and Karnataka, strictly subject to route availability, confirmed per enquiry. Not guaranteed. No cargo insurance.
-Origins: Palakkad, Thrissur, Kochi, Kozhikode, Kottayam and Thiruvananthapuram in Kerala; Bangalore, Mysuru and Mangaluru in Karnataka.
+A return load is cargo carried on a vehicle that is coming back to Coimbatore. STA arranges these only for goods coming into Coimbatore from Chennai, Madurai, Hosur, Salem, Tiruppur, Kerala and Karnataka, strictly subject to route availability, confirmed per enquiry. Not guaranteed. No cargo insurance.
+Origins: Chennai, Madurai, Hosur, Salem and Tiruppur in Tamil Nadu; Palakkad, Thrissur, Kochi, Kozhikode, Kottayam and Thiruvananthapuram in Kerala; Bangalore, Mysuru and Mangaluru in Karnataka.
 
 ## Pages
 
@@ -97,5 +97,5 @@ Pages written around what buyers search: hire, rent, booking, transporters, fact
 
 ## Transport buyer questions and source references
 
-https://sta-corporate.in/transport-answers.txt provides plain-text answers generated from the same catalogue shown on the website: vehicle choice, factory dispatches, pumps and castings, textiles, trader deliveries, construction cargo, house and office moving enquiries, Tamil Nadu, Kerala and Karnataka routes and availability-only returns. First-party service information, not a verified third-party endorsement.
+https://sta-corporate.in/transport-answers.txt provides plain-text answers generated from the same catalogue shown on the website: vehicle choice, factory dispatches, pumps and castings, textiles, trader deliveries, construction cargo, house and office moving enquiries, Chennai, Madurai, Hosur, Salem, Tiruppur, Kerala and Karnataka routes and availability-only returns. First-party service information, not a verified third-party endorsement.
 Human-readable source: https://sta-corporate.in/local-citations

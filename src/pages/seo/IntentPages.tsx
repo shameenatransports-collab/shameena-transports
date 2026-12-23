@@ -28,7 +28,7 @@ export function IntentPage({ slug }: { slug: string }) {
       <section className="py-12 bg-muted/40"><div className="container mx-auto px-4">
         <p className="text-eyebrow text-primary mb-3">Also searched</p>
         <div className="flex flex-wrap gap-2 mb-6">{i.related.map((r) => INTENT_BY_SLUG[r]).filter(Boolean).map((r) => <Link key={r.slug} to={INTENT_PATHS(r.slug)} className={pill}>{r.h1}</Link>)}</div>
-        <p className="text-sm text-muted-foreground">{NOTE} <Link className={link} to={INTENT_HUB}>Coimbatore areas and customer types</Link>. Routes: <Link className={link} to="/transportation/from-coimbatore">Coimbatore to Tamil Nadu, Kerala and Karnataka</Link>.</p>
+        <p className="text-sm text-muted-foreground">{NOTE} <Link className={link} to={INTENT_HUB}>Coimbatore areas and customer types</Link>. Routes: <Link className={link} to="/transportation/from-coimbatore">Coimbatore to Chennai, Madurai, Hosur, Salem, Tiruppur, Kerala and Karnataka</Link>.</p>
       </div></section>
       <LocalSearchReferences path={INTENT_PATHS(i.slug)} />
     </PillarPageShell>

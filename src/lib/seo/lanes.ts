@@ -1,6 +1,6 @@
 /** Coimbatore is always the outbound origin; destinations are not branches.
- * Outbound: the Tamil Nadu cities the owner confirmed (Dec 2026), Kerala and Karnataka.
- * Return loads towards Coimbatore: Kerala and Karnataka only (see return-origins.ts). */
+ * Every route starts or ends in Coimbatore. Outbound to the Tamil Nadu cities the owner confirmed
+ * (Dec 2026), Kerala and Karnataka; return loads from the same places towards Coimbatore only. */
 export const LANES_HUB_PATH = "/transportation/from-coimbatore";
 export const RETURN_AVAILABILITY = "Return loads are strictly subject to route availability and vehicle suitability; never guaranteed.";
 export const VEHICLES = [

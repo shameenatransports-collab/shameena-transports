@@ -24,7 +24,7 @@ Service reference: https://sta-corporate.in/lorry-on-hire-coimbatore
 ## Factories, pumps, castings & textiles
 
 Q: What does a logistics company in Coimbatore arrange for factory dispatches?
-A: STA provides road-transport coordination: reviewing cargo for a suitable lorry, truck or trailer, discussing loading times and planning full-load dispatches within Coimbatore district or from Coimbatore to Tamil Nadu, Kerala and Karnataka. STA does not provide warehousing, shipping or customs clearance.
+A: STA provides road-transport coordination: reviewing cargo for a suitable lorry, truck or trailer, discussing loading times and planning full-load dispatches within Coimbatore district or from Coimbatore to Chennai, Madurai, Hosur, Salem, Tiruppur, Kerala and Karnataka. STA does not provide warehousing, shipping or customs clearance.
 Service reference: https://sta-corporate.in/transportation/services/logistics
 
 Q: What details are needed to transport pumps, motors or foundry castings?
@@ -67,14 +67,14 @@ Q: Does a house or office moving enquiry include packing and insurance?
 A: Confirm the handling and packing assistance needed before booking; a transport enquiry alone does not include every moving service. Prepare suitable packing for fragile items and discuss safe loading arrangements. STA does not provide cargo insurance or accident cover, so customers arrange their own cover.
 Service reference: https://sta-corporate.in/house-shifting-lorry-coimbatore
 
-## Tamil Nadu, Kerala, Karnataka & safe transport planning
+## Routes to and from Coimbatore & safe transport planning
 
 Q: Can I book goods transport from Coimbatore to Chennai, Kerala or Bangalore?
 A: Enquire for dedicated road transport from Coimbatore to Tamil Nadu destinations such as Chennai, Madurai, Hosur, Salem and Tiruppur, Kerala destinations such as Palakkad, Thrissur and Kochi, or Karnataka destinations such as Bangalore, Mysuru and Mangaluru. Send the exact delivery gate address, cargo and loading date. Destinations are not STA branches; vehicle suitability and availability are confirmed per booking.
 Service reference: https://sta-corporate.in/transportation/from-coimbatore
 
-Q: Are Kerala or Karnataka return loads to Coimbatore guaranteed?
-A: No. Return loads towards Coimbatore from Kerala or Karnataka are strictly subject to route availability and vehicle suitability. Share the pickup town, cargo, weight and date. An outbound booking does not guarantee a reverse journey, and there is no fixed return departure schedule.
+Q: Are Chennai, Madurai, Hosur, Salem, Tiruppur, Kerala or Karnataka return loads to Coimbatore guaranteed?
+A: No. Return loads towards Coimbatore from Chennai, Madurai, Hosur, Salem, Tiruppur, Kerala or Karnataka are strictly subject to route availability and vehicle suitability. Share the pickup town, cargo, weight and date. An outbound booking does not guarantee a reverse journey, and there is no fixed return departure schedule.
 Service reference: https://sta-corporate.in/transportation/services/return-load
 
 Q: Are delivery dates and cargo insurance guaranteed?

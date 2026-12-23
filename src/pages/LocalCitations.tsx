@@ -12,7 +12,7 @@ import { BuyerAnswers } from "@/components/seo/BuyerAnswers";
 
 export default function LocalCitations() {
   const title = "Coimbatore Transport & Logistics Answers | Podanur | STA";
-  const description = "STA’s Podanur office details and transport answers for Coimbatore district and Tamil Nadu, Kerala and Karnataka routes. Call or WhatsApp +91 94430 33055.";
+  const description = "STA’s Podanur office details and transport answers for Coimbatore district and routes between Coimbatore and Chennai, Madurai, Hosur, Salem, Tiruppur, Kerala and Karnataka. Call or WhatsApp +91 94430 33055.";
   const services = getPillar("transportation")?.sub.filter(s => CITATION_SERVICE_SLUGS.includes(s.slug)) ?? [];
   const schema = {
     "@context": "https://schema.org", "@type": "WebPage", name: title, url: canonical(LOCAL_CITATIONS_PATH),
@@ -40,7 +40,7 @@ export default function LocalCitations() {
           <nav aria-label="Breadcrumb" className="text-sm text-muted-foreground mb-8"><Link to="/" className="text-primary">Home</Link> / <Link to="/transportation" className="text-primary">Transportation</Link> / Local citations</nav>
           <p className="text-eyebrow text-primary mb-4">Podanur · Coimbatore</p>
           <h1 className="text-3xl md:text-5xl font-semibold text-foreground mb-6">STA Corporate Solutions<br /><span className="text-muted-foreground">Coimbatore goods transport</span></h1>
-          <p className="text-lg text-muted-foreground max-w-3xl leading-relaxed">Lorry, truck, trailer and freight enquiries since 1982, coordinated from our Podanur office. Call or WhatsApp +91 94430 33055 for Coimbatore district pickups and outbound Tamil Nadu, Kerala or Karnataka routes. Local areas and port destinations are enquiry locations—not additional STA branches.</p>
+          <p className="text-lg text-muted-foreground max-w-3xl leading-relaxed">Lorry, truck, trailer and freight enquiries since 1982, coordinated from our Podanur office. Call or WhatsApp +91 94430 33055 for Coimbatore district pickups and outbound Chennai, Madurai, Hosur, Salem, Tiruppur, Kerala or Karnataka routes. Local areas and port destinations are enquiry locations—not additional STA branches.</p>
         </header>
         <section className="bg-muted/40 py-12" aria-labelledby="office-heading">
           <div className="container mx-auto px-4">
@@ -66,7 +66,7 @@ export default function LocalCitations() {
           </article>)}</div>
         </section>
         <section className="container mx-auto px-4 py-12" aria-labelledby="routes-heading">
-          <h2 id="routes-heading" className="text-2xl font-semibold text-foreground mb-4">Coimbatore to Tamil Nadu, Kerala &amp; Karnataka</h2>
+          <h2 id="routes-heading" className="text-2xl font-semibold text-foreground mb-4">Routes to and from Coimbatore</h2>
           <p className="text-muted-foreground leading-relaxed mb-6">Dedicated road-transport enquiries from our Coimbatore base. Delivery destinations are not branches. Vehicle suitability and loading dates are confirmed per booking; return loads towards Coimbatore are strictly subject to route availability.</p>
           <div className="grid md:grid-cols-3 gap-8">{(["Tamil Nadu", "Kerala", "Karnataka"] as const).map(state => <div key={state}>
             <h3 className="text-lg font-semibold text-foreground mb-4">{state}</h3>
@@ -101,7 +101,7 @@ export default function LocalCitations() {
           <p className="text-muted-foreground leading-relaxed mb-6">Looking for a lorry service in Coimbatore, truck transport from Podanur or trailer hire for heavy cargo? These pages cover vehicles and routes from our Coimbatore base.</p>
           <ul className="grid sm:grid-cols-2 gap-5">{[
             ["/transportation/coimbatore", "Goods transport in Coimbatore"],
-            ["/transportation/from-coimbatore", "Routes from Coimbatore to Tamil Nadu, Kerala & Karnataka"],
+            ["/transportation/from-coimbatore", "Routes to and from Coimbatore"],
             ["/open-body-lorry-coimbatore", "Open body lorry in Coimbatore"],
             ["/transportation/coimbatore/areas", "Lorry, truck & trailer by Coimbatore area"],
             ["/service-areas", "All service areas"],

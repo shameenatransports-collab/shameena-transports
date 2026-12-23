@@ -9,7 +9,7 @@ export function BuyerAnswers({ compact = false }: { compact?: boolean }) {
     <div className="container mx-auto px-4">
       <p className="text-eyebrow text-primary mb-3">Coimbatore transport answers</p>
       <h2 id="buyer-answers-heading" className="text-3xl md:text-4xl font-semibold text-foreground mb-5">Plan your goods transport</h2>
-      <p className="text-muted-foreground leading-relaxed max-w-3xl mb-8">Practical answers for factories, traders, distributors, construction teams and house or office moves. Enquiries are handled by our Podanur office for Coimbatore district and dedicated Tamil Nadu, Kerala and Karnataka routes.</p>
+      <p className="text-muted-foreground leading-relaxed max-w-3xl mb-8">Practical answers for factories, traders, distributors, construction teams and house or office moves. Enquiries are handled by our Podanur office for Coimbatore district and dedicated routes between Coimbatore and Chennai, Madurai, Hosur, Salem, Tiruppur, Kerala and Karnataka.</p>
       {compact && <Link to="/local-citations#answers-moving" className="inline-block text-primary underline underline-offset-4 mb-8">House &amp; office moving questions</Link>}
       {!compact && <nav aria-label="Transport question topics" className="flex flex-wrap gap-x-6 gap-y-3 mb-10">{groups.map(group => <a key={group.id} href={`#answers-${group.id}`} className="text-primary underline underline-offset-4">{group.title}</a>)}</nav>}
       <div className="space-y-10">{groups.map(group => <div key={group.id} id={`answers-${group.id}`}>
