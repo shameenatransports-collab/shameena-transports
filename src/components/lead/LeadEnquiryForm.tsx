@@ -1,8 +1,7 @@
 import { Children, cloneElement, isValidElement, useId, useRef, useState, type ReactElement, type ReactNode } from "react";
-import { z } from "zod";
 import { Phone, MessageCircle, Truck } from "lucide-react";
 import { useLocation } from "react-router-dom";
-import { enquirySchema, transportEnquiryUrl } from "@/lib/transport-enquiry";
+import { enquirySchema, transportEnquiryUrl, type EnquiryForm } from "@/lib/transport-enquiry";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -11,7 +10,6 @@ import { Card, CardContent } from "@/components/ui/card";
 import { useToast } from "@/hooks/use-toast";
 import { trackContactFormSubmit, trackPhoneClick, trackWhatsAppClick } from "@/lib/analytics";
 
-type EnquiryForm = z.infer<typeof enquirySchema>;
 
 const initialForm: EnquiryForm = { name: "", phone: "", route: "", service: "", details: "" };
 

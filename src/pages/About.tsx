@@ -3,7 +3,7 @@ import { Layout } from "@/components/layout/Layout";
 import { Shield, Clock, Users, Award, Target, Heart } from "lucide-react";
 import { CTASection } from "@/components/home/CTASection";
 import { Picture } from "@/components/ui/picture";
-import fleetBg from "@/assets/fleet-bg.webp";
+import fleetBg800 from "@/assets/fleet-bg-800.webp";
 
 import { organizationSchema, createBreadcrumbSchema } from "@/lib/structured-data";
 
@@ -102,7 +102,9 @@ const About = () => {
               </div>
               <div className="relative">
                 <Picture
-                  src={fleetBg}
+                  src={fleetBg800}
+                  width={800}
+                  height={450}
                   alt="STA Corporate Solutions Operations in Coimbatore"
                   className="rounded-lg shadow-xl aspect-[4/3]"
                   imgClassName="absolute inset-0 h-full w-full object-cover"

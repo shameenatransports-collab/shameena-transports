@@ -223,10 +223,18 @@ export const initAnalytics = (): void => {
   _gaInitialized = true;
 
   (window as any).GA_MEASUREMENT_ID = measurementId;
-  const script = document.createElement("script");
-  script.async = true;
-  script.src = `https://www.googletagmanager.com/gtag/js?id=${measurementId}`;
-  document.head.appendChild(script);
+  // The setup commands go into the queue now, so page views stay in order; the gtag.js library itself
+  // is fetched once the page has loaded and the browser is idle, then sends everything queued.
+  const load = () => {
+    const script = document.createElement("script");
+    script.async = true;
+    script.src = `https://www.googletagmanager.com/gtag/js?id=${measurementId}`;
+    document.head.appendChild(script);
+  };
+  const whenIdle = () =>
+    typeof window.requestIdleCallback === "function" ? window.requestIdleCallback(load, { timeout: 4000 }) : setTimeout(load, 1500);
+  if (document.readyState === "complete") whenIdle();
+  else window.addEventListener("load", whenIdle, { once: true });
 
   window.gtag("js", new Date());
   window.gtag("config", measurementId, {

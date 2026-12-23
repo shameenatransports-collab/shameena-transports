@@ -50,33 +50,35 @@
     <meta name="audience" content="India" />
     <meta name="theme-color" content="#1e3a5f" />
 
-    <!-- Preconnect for Performance -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    
-    <!-- Work Sans: non-blocking stylesheet (replaces CSS @import chain) -->
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'" />
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&display=swap" /></noscript>
+    <!-- Work Sans is served from this site (src/index.css); start the regular weight early -->
+    <link rel="preload" href="/fonts/work-sans-400.woff2" as="font" type="font/woff2" crossorigin />
     <!-- Homepage hero image: start the download before the JS bundle runs -->
     <script>
       if (location.pathname === "/") {
         var l = document.createElement("link");
         l.rel = "preload"; l.as = "image"; l.href = "/hero-bg.webp";
-        l.setAttribute("imagesrcset", "/hero-bg-800.webp 800w, /hero-bg.webp 1600w");
+        l.setAttribute("imagesrcset", "/hero-bg-480.webp 480w, /hero-bg-800.webp 800w, /hero-bg.webp 1600w");
         l.setAttribute("imagesizes", "100vw");
         l.setAttribute("fetchpriority", "high");
         document.head.appendChild(l);
       }
     </script>
     
-    <!-- DNS Prefetch -->
-    <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
-    <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
     <link rel="apple-touch-icon" href="/favicon.png" />
     <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
     
-    <!-- Ahrefs Web Analytics (cookieless) -->
-    <script src="https://analytics.ahrefs.com/analytics.js" data-key="ImcYSx1OzpZ20zd7jtl05Q" async></script>
+    <!-- Ahrefs Web Analytics (cookieless): added once the page has loaded and the browser is idle, so it never competes with the page -->
+    <script>
+      window.addEventListener("load", function () {
+        (window.requestIdleCallback || function (f) { setTimeout(f, 1500); })(function () {
+          var s = document.createElement("script");
+          s.src = "https://analytics.ahrefs.com/analytics.js";
+          s.async = true;
+          s.setAttribute("data-key", "ImcYSx1OzpZ20zd7jtl05Q");
+          document.head.appendChild(s);
+        }, { timeout: 4000 });
+      });
+    </script>
     <!-- Google Analytics 4 with Consent Mode v2 -->
     <script>
       // Initialize dataLayer and gtag

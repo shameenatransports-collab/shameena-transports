@@ -1,13 +1,6 @@
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
-import {
-  Dialog,
-  DialogContent,
-  DialogDescription,
-  DialogFooter,
-  DialogHeader,
-  DialogTitle,
-} from "@/components/ui/dialog";
+import { X } from "lucide-react";
 import { Switch } from "@/components/ui/switch";
 import { Label } from "@/components/ui/label";
 import { initTagManager, trackPageView } from "@/lib/analytics";
@@ -88,20 +81,36 @@ export function CookieConsent() {
   const handleRejectAll = () => persist({ necessary: true, analytics: false, marketing: false });
   const handleSavePreferences = () => persist(preferences);
 
+  // A light panel at the bottom of the screen rather than a full-screen pop-up: it does not block
+  // the page or lock scrolling, and needs none of the pop-up library's code. Wording is unchanged.
+  if (!open) return null;
+
   return (
-    <Dialog open={open} onOpenChange={setOpen}>
-      <DialogContent className="sm:max-w-lg">
-        <DialogHeader>
-          <DialogTitle className="text-xl font-bold">
+    <section
+      role="region"
+      aria-labelledby="cookie-consent-title"
+      className="fixed inset-x-0 bottom-0 z-50 p-3 sm:p-4 lg:inset-x-auto lg:left-6 lg:bottom-6"
+    >
+      <div className="relative mx-auto max-h-[85svh] w-full max-w-lg overflow-y-auto rounded-2xl border border-border bg-background p-5 sm:p-6 shadow-2xl">
+        <button
+          type="button"
+          onClick={() => setOpen(false)}
+          className="absolute right-3 top-3 rounded-md p-1.5 text-muted-foreground hover:text-foreground focus:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+          aria-label="Close"
+        >
+          <X className="h-4 w-4" />
+        </button>
+        <div className="pr-6">
+          <h2 id="cookie-consent-title" className="text-xl font-bold text-foreground">
             Your privacy choices
-          </DialogTitle>
-          <DialogDescription className="text-base pt-2">
+          </h2>
+          <p className="text-base pt-2 text-muted-foreground">
             STA Corporate Solutions is the Data Fiduciary for this site. Under the
             Digital Personal Data Protection Act 2023, we ask for your free, specific
             and informed consent before using non-essential cookies. You can withdraw
             consent anytime — your right.
-          </DialogDescription>
-        </DialogHeader>
+          </p>
+        </div>
 
         {showDetails ? (
           <div className="space-y-4 py-4">
@@ -163,7 +172,7 @@ export function CookieConsent() {
           </p>
         )}
 
-        <DialogFooter className="flex-col sm:flex-row gap-2">
+        <div className="flex flex-col sm:flex-row sm:flex-wrap sm:justify-end gap-2 pt-2">
           {showDetails ? (
             <>
               <Button variant="outline" onClick={() => setShowDetails(false)}>Back</Button>
@@ -176,9 +185,9 @@ export function CookieConsent() {
               <Button onClick={handleAcceptAll}>Accept all</Button>
             </>
           )}
-        </DialogFooter>
-      </DialogContent>
-    </Dialog>
+        </div>
+      </div>
+    </section>
   );
 }
 
