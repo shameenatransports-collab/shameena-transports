@@ -16,10 +16,10 @@ const Terms = () => {
     <>
       <Helmet>
         <title>Terms of Service | STA — Lorry Transport</title>
-        <meta name="description" content="Terms of Service for STA Corporate Solutions Coimbatore. Terms, conditions and liability for Coimbatore goods transport and Kerala/Karnataka road routes." />
+        <meta name="description" content="Terms of Service for STA Corporate Solutions, Coimbatore: conditions and liability for goods transport within the district and to and from Coimbatore." />
         <link rel="canonical" href="https://sta-corporate.in/terms" />
         <meta property="og:title" content="Terms of Service | STA Corporate Solutions" />
-        <meta property="og:description" content="Terms for Coimbatore goods transport and Kerala/Karnataka road routes." />
+        <meta property="og:description" content="Terms for goods transport within Coimbatore district and to and from Coimbatore." />
         <meta property="og:url" content="https://sta-corporate.in/terms" />
         <meta name="robots" content="index, follow" />
         <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
@@ -61,7 +61,7 @@ const Terms = () => {
                 <CardContent className="p-6 md:p-8">
                   <h2 className="text-2xl font-bold text-foreground mb-4">Our Services</h2>
                   <p className="text-muted-foreground leading-relaxed mb-4">
-                    STA Corporate Solutions provides local Coimbatore district services and outbound lorry, truck and trailer transport from Coimbatore to Kerala and Karnataka. Return loads from Kerala and Karnataka towards Coimbatore are strictly subject to route availability:
+                    STA Corporate Solutions provides local Coimbatore district services and outbound lorry, truck and trailer transport from Coimbatore to Chennai, Madurai, Hosur, Salem, Tiruppur, Kerala and Karnataka. Return loads from Chennai, Madurai, Hosur, Salem, Tiruppur, Kerala and Karnataka towards Coimbatore are strictly subject to route availability:
                   </p>
                   <ul className="list-disc list-inside text-muted-foreground space-y-2 ml-4">
                     <li><strong>Goods Transport:</strong> Full Load open-body lorry transport</li>

@@ -63,7 +63,7 @@ export function HeroSection() {
             style={{ "--rise-y": "16px", "--rise-delay": "0.35s", "--rise-duration": "0.9s" } as React.CSSProperties}
             className="rise-move text-headline text-primary-foreground/85 max-w-2xl mx-auto mb-3"
           >
-            Transport service excellence since 1982 — local Coimbatore district trips and outbound routes to Kerala and Karnataka.
+            Transport service excellence since 1982 — local Coimbatore district trips and routes between Coimbatore and Chennai, Madurai, Hosur, Salem, Tiruppur, Kerala and Karnataka.
           </p>
           <p
             style={{ "--rise-y": "0px", "--rise-delay": "0.5s", "--rise-duration": "1s" } as React.CSSProperties}

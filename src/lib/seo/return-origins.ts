@@ -1,5 +1,5 @@
 import { DESTINATIONS } from "./lanes";
-/** Kerala and Karnataka towns from which return-load vehicles may come towards Coimbatore. Inbound only; availability-based. */
+/** Chennai, Madurai, Hosur, Salem, Tiruppur, Kerala and Karnataka towns from which return-load vehicles may come towards Coimbatore. Inbound only; availability-based. */
 export interface ReturnOrigin {
   slug: string;
   name: string;

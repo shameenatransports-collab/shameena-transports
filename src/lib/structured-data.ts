@@ -1,7 +1,7 @@
 import { SEARCH_SERVICE_AREAS, citationBusinessSchema } from "./seo/local-citations";
 
 // Centralized JSON-LD Schema definitions for SEO
-// Optimized for local search dominance in Coimbatore district and Kerala/Karnataka routes
+// Optimized for local search dominance in Coimbatore district and Chennai, Madurai, Hosur, Salem, Tiruppur, Kerala and Karnataka routes
 
 export const organizationSchema = {
   "@context": "https://schema.org",
@@ -20,14 +20,14 @@ export const organizationSchema = {
       "@type": "ContactPoint",
       "telephone": "+91-94430-33055",
       "contactType": "customer service",
-      "areaServed": ["Coimbatore", "Kerala", "Karnataka"],
+      "areaServed": ["Coimbatore", "Chennai", "Madurai", "Hosur", "Salem", "Tiruppur", "Kerala", "Karnataka"],
       "availableLanguage": ["English", "Tamil"]
     },
     {
       "@type": "ContactPoint",
       "telephone": "+91-90477-21209",
       "contactType": "sales",
-      "areaServed": ["Coimbatore", "Kerala", "Karnataka"],
+      "areaServed": ["Coimbatore", "Chennai", "Madurai", "Hosur", "Salem", "Tiruppur", "Kerala", "Karnataka"],
       "availableLanguage": ["English", "Tamil"]
     }
   ],
@@ -57,7 +57,7 @@ export const transportServiceSchema = {
     "@id": "https://sta-corporate.in/#localbusiness"
   },
   "areaServed": SEARCH_SERVICE_AREAS,
-  "description": "Lorry, truck and trailer transport from Coimbatore since 1982; outbound Kerala and Karnataka routes confirmed per booking, inbound return loads strictly subject to route availability."
+  "description": "Lorry, truck and trailer transport from Coimbatore since 1982; outbound Chennai, Madurai, Hosur, Salem, Tiruppur, Kerala and Karnataka routes confirmed per booking, inbound Kerala and Karnataka return loads strictly subject to route availability."
 };
 
 export const createCityTransportSchema = (city: { name: string; slug: string; metaDescription: string; geo: { lat: string; lng: string } }) => ({

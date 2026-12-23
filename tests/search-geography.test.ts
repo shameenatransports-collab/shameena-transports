@@ -12,11 +12,12 @@ test("local search pages stay within Coimbatore district", () => {
   expect([...new Set(CITIES.map(city => city.district))]).toEqual(["Coimbatore"]);
 });
 
-test("dedicated outbound and inbound search pages use only Kerala and Karnataka", () => {
-  expect([...new Set(DESTINATIONS.map(destination => destination.state))].sort()).toEqual(["Karnataka", "Kerala"]);
+test("outbound pages cover confirmed Tamil Nadu cities, Kerala and Karnataka; return loads from the same places", () => {
+  expect([...new Set(DESTINATIONS.map(destination => destination.state))].sort()).toEqual(["Karnataka", "Kerala", "Tamil Nadu"]);
+  expect(DESTINATIONS.filter(d => d.state === "Tamil Nadu").map(d => d.slug)).toEqual(["chennai", "madurai", "hosur", "salem", "tiruppur"]);
   expect(RETURN_ORIGINS.map(origin => origin.slug)).toEqual(DESTINATIONS.map(destination => destination.slug));
-  expect(RETURN_ORIGIN_BY_SLUG.chennai).toBeUndefined();
-  expect(RETURN_ORIGIN_BY_SLUG.tirupur).toBeUndefined();
+  expect(RETURN_ORIGIN_BY_SLUG.erode).toBeUndefined();
+  expect(RETURN_ORIGIN_BY_SLUG.trichy).toBeUndefined();
 });
 
 test("out-of-district Tamil Nadu return pages are absent from the sitemap", () => {
@@ -27,10 +28,11 @@ test("out-of-district Tamil Nadu return pages are absent from the sitemap", () =
   expect(paths).toContain("/transportation/coimbatore");
   expect(paths).toContain("/transportation/from-coimbatore/kochi");
   expect(paths).toContain("/transportation/from-coimbatore/bangalore");
+  for (const city of ["chennai", "madurai", "hosur", "salem", "tiruppur"]) expect(paths).toContain(`/transportation/from-coimbatore/${city}`);
 });
 
-test("citation and business schemas share Coimbatore, Kerala and Karnataka coverage", () => {
-  expect(SEARCH_SERVICE_AREAS.map(area => area.name)).toEqual(["Coimbatore District", "Kerala", "Karnataka"]);
+test("citation and business schemas share the same coverage", () => {
+  expect(SEARCH_SERVICE_AREAS.map(area => area.name)).toEqual(["Coimbatore District", "Chennai", "Madurai", "Hosur", "Salem", "Tiruppur", "Kerala", "Karnataka"]);
   for (const schema of [citationBusinessSchema(), organizationSchema, localBusinessSchema, transportServiceSchema]) {
     expect(schema.areaServed).toEqual(SEARCH_SERVICE_AREAS);
   }
@@ -42,7 +44,8 @@ test("AI citation references use the return-load hub and only current pages", ()
   for (const file of ["public/llms.txt", "public/llms-full.txt"]) {
     const reference = readFileSync(file, "utf8");
     expect(reference).toContain("/transportation/services/return-load");
-    expect(reference).not.toMatch(/Chennai|Tirupur|Erode|Salem|Madurai|Hosur|Vellore/);
+    expect(reference).not.toMatch(/Erode|Trichy|Vellore|Tirunelveli/);
+    for (const city of ["chennai", "madurai", "hosur", "salem", "tiruppur"]) expect(reference).toContain(`/transportation/from-coimbatore/${city}`);
     expect(reference).toContain("strictly subject to route availability");
     const current = enumerateAllUrls().map(entry => entry.path);
     for (const [, path] of reference.matchAll(/https:\/\/sta-corporate\.in(\/[a-z0-9\/-]*)(?![a-z0-9.-]*\.txt)(?=[\s)\]]|$)/gm)) expect(current).toContain(path);

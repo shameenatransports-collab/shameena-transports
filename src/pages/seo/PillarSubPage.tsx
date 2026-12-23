@@ -33,7 +33,7 @@ export default function PillarSubPage() {
 
   const path = pillarSubUrl(pillar, sub.slug);
   const isLocalCore = pillar.id === "transportation" && CITATION_SERVICE_SLUGS.includes(sub.slug);
-  const metaTitle = isLocalCore ? `${sub.shortName} in Coimbatore | Podanur Office | STA` : sub.slug === "return-load" ? "Return Load to Coimbatore from Kerala & Karnataka | STA" : `${sub.shortName} in Coimbatore | STA`;
+  const metaTitle = isLocalCore ? `${sub.shortName} in Coimbatore | Podanur Office | STA` : sub.slug === "return-load" ? "Return Load to Coimbatore | STA" : `${sub.shortName} in Coimbatore | STA`;
   const metaDescription = sub.metaDescription ?? composeDescription(sub.description, "Call or WhatsApp +91 94430 33055.");
   const keywords = sub.keywords;
 
@@ -42,7 +42,7 @@ export default function PillarSubPage() {
     { q: `What is ${sub.name}?`, a: sub.description },
     {
       q: `Where is ${sub.shortName} available?`,
-      a: sub.slug === "return-load" ? "Kerala and Karnataka towards Coimbatore, strictly subject to route availability." : `In Coimbatore district. Enquiries are coordinated from Coimbatore; availability depends on your location and requirements.`,
+      a: sub.slug === "return-load" ? "From Chennai, Madurai, Hosur, Salem, Tiruppur, Kerala and Karnataka towards Coimbatore only, strictly subject to route availability." : `In Coimbatore district. Enquiries are coordinated from Coimbatore; availability depends on your location and requirements.`,
     },
     {
       q: `How do I get a ${sub.shortName} quote?`,
@@ -71,7 +71,7 @@ export default function PillarSubPage() {
         { name: sub.shortName, url: path },
       ]}
       serviceName={sub.name}
-      serviceArea={sub.slug === "return-load" ? "Kerala and Karnataka towards Coimbatore" : "Coimbatore district, Tamil Nadu"}
+      serviceArea={sub.slug === "return-load" ? "Chennai, Madurai, Hosur, Salem, Tiruppur, Kerala and Karnataka towards Coimbatore" : "Coimbatore district, Tamil Nadu"}
       faqs={faqs}
       keywords={keywords}
       answer={sub.answer}
@@ -133,7 +133,7 @@ export default function PillarSubPage() {
               <div><dt className="text-sm text-muted-foreground">Office</dt><dd>{office.address}</dd></div>
               <div><dt className="text-sm text-muted-foreground">Phone / WhatsApp</dt><dd><a href={office.whatsappUrl} className="text-primary underline">{office.phone}</a></dd></div>
             </dl>
-            <p className="mt-6 text-sm"><a href={OFFICE_MAPS_URL} target="_blank" rel="noopener noreferrer" className="text-primary underline">Open our Podanur office on Google Maps</a> · Serving Coimbatore city, Podanur, Kurichi, Sulur, Pollachi, Mettupalayam and onward Kerala and Karnataka routes.</p>
+            <p className="mt-6 text-sm"><a href={OFFICE_MAPS_URL} target="_blank" rel="noopener noreferrer" className="text-primary underline">Open our Podanur office on Google Maps</a> · Serving Coimbatore city, Podanur, Kurichi, Sulur, Pollachi, Mettupalayam and routes between Coimbatore and Chennai, Madurai, Hosur, Salem, Tiruppur, Kerala and Karnataka.</p>
             <p className="mt-4"><LocalCitationsLink /></p>
           </div>
         </section>
@@ -142,7 +142,7 @@ export default function PillarSubPage() {
       {sub.slug === "return-load" && (
         <section className="py-16 bg-background">
           <div className="container mx-auto px-4">
-            <h2 className="text-xl font-semibold text-foreground mb-4">Kerala and Karnataka origins towards Coimbatore</h2>
+            <h2 className="text-xl font-semibold text-foreground mb-4">Chennai, Madurai, Hosur, Salem, Tiruppur, Kerala and Karnataka origins towards Coimbatore</h2>
             <div className="flex flex-wrap gap-2">
               {RETURN_ORIGINS.map((o) => (
                 <span key={o.slug} className="px-4 py-2 rounded-full border border-border/60 text-sm text-foreground/80">
@@ -152,7 +152,7 @@ export default function PillarSubPage() {
             </div>
             <h3 className="text-lg font-semibold text-foreground mt-10 mb-3">How a return load works</h3>
             <ol className="list-decimal pl-5 space-y-2 text-muted-foreground">
-              <li>Share the pickup town in Kerala or Karnataka, delivery address in Coimbatore, cargo, weight and date.</li>
+              <li>Share the pickup town in Chennai, Madurai, Hosur, Salem, Tiruppur, Kerala or Karnataka, delivery address in Coimbatore, cargo, weight and date.</li>
               <li>We check whether a vehicle is returning to Coimbatore on that route.</li>
               <li>If one is, we confirm vehicle suitability and freight for that booking. If not, we tell you plainly so you can plan another vehicle.</li>
             </ol>
