@@ -1,6 +1,6 @@
 import { Helmet } from "react-helmet-async";
 import { useMemo, useRef, useState } from "react";
-import { z } from "zod";
+import { INDIAN_MOBILE, isTrue, oneOf, schema, text } from "@/lib/validate";
 import { Layout } from "@/components/layout/Layout";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -21,16 +21,25 @@ const REQUEST_TYPES = [
   { value: "grievance", label: "Grievance / complaint" },
 ] as const;
 
-const dprSchema = z.object({
-  name: z.string().trim().min(2, "Enter your full name").max(120),
-  mobile: z.string().trim().regex(/^(?:\+91[\s-]?)?[6-9]\d{9}$/, "Enter a valid Indian mobile"),
-  requestType: z.enum(["access", "correction", "erasure", "withdraw", "nomination", "grievance"]),
-  reference: z.string().trim().max(200).optional(),
-  message: z.string().trim().min(10, "Describe your request (min 10 chars)").max(1500, "Keep under 1500 characters"),
-  consent: z.literal(true, { error: "You must confirm identity to proceed" }),
-});
+const REQUEST_TYPE_VALUES = ["access", "correction", "erasure", "withdraw", "nomination", "grievance"] as const;
 
-type DPRForm = z.infer<typeof dprSchema>;
+type DPRForm = {
+  name: string;
+  mobile: string;
+  requestType: (typeof REQUEST_TYPE_VALUES)[number];
+  reference?: string;
+  message: string;
+  consent: true;
+};
+
+const dprSchema = schema<DPRForm>({
+  name: text({ min: [2, "Enter your full name"], max: [120, "Name is too long"] }),
+  mobile: text({ pattern: [INDIAN_MOBILE, "Enter a valid Indian mobile"] }),
+  requestType: oneOf(REQUEST_TYPE_VALUES, "Choose a request type"),
+  reference: text({ max: [200, "Reference is too long"], optional: true }),
+  message: text({ min: [10, "Describe your request (min 10 chars)"], max: [1500, "Keep under 1500 characters"] }),
+  consent: isTrue("You must confirm identity to proceed"),
+});
 type DPRErrors = Partial<Record<keyof DPRForm, string>>;
 
 const initial: Partial<DPRForm> = {

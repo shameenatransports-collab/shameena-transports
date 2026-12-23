@@ -1,5 +1,4 @@
 import { Link } from "react-router-dom";
-import { motion, useReducedMotion } from "framer-motion";
 import { Phone, MessageCircle, ArrowUpRight, Truck, Factory } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Parallax } from "@/components/ui/parallax";
@@ -10,11 +9,7 @@ const verticals = [
   { icon: Factory, title: "Loaders & Packers", href: "/transportation/services/loaders-packers", desc: "House & office shifting, loading" },
 ];
 
-const easeApple = [0.22, 1, 0.36, 1] as const;
-
 export function HeroSection() {
-  const reduced = useReducedMotion();
-
   return (
     <section
       className="relative isolate min-h-[100svh] flex items-center overflow-hidden"
@@ -23,7 +18,7 @@ export function HeroSection() {
       <Parallax className="absolute inset-0 -z-10" distance={80} scaleTo={1.12}>
         <img
           src="/hero-bg.webp"
-          srcSet="/hero-bg-800.webp 800w, /hero-bg.webp 1600w"
+          srcSet="/hero-bg-480.webp 480w, /hero-bg-800.webp 800w, /hero-bg.webp 1600w"
           sizes="100vw"
           alt=""
           width={1600}
@@ -45,51 +40,41 @@ export function HeroSection() {
 
       <div className="container mx-auto px-4 pt-32 pb-20 md:pt-40 md:pb-28 relative">
         <div className="max-w-5xl mx-auto text-center">
-          <motion.div
-            initial={{ opacity: 0, y: reduced ? 0 : 12 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, ease: easeApple, delay: 0.1 }}
-            className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-background text-[11px] font-bold tracking-[0.18em] uppercase text-primary shadow-xl ring-1 ring-primary-foreground/40 mb-8"
+          <div
+            style={{ "--rise-y": "12px", "--rise-delay": "0.1s", "--rise-duration": "0.7s" } as React.CSSProperties}
+            className="rise inline-flex items-center gap-2 px-5 py-2 rounded-full bg-background text-[11px] font-bold tracking-[0.18em] uppercase text-primary shadow-xl ring-1 ring-primary-foreground/40 mb-8"
           >
             <span className="h-1.5 w-1.5 rounded-full bg-secondary" />
             Lorry Transport Since 1982 · Coimbatore
-          </motion.div>
+          </div>
 
-          <motion.h1
-            initial={{ opacity: 0, y: reduced ? 0 : 24 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.9, ease: easeApple, delay: 0.2 }}
-            className="text-display-2xl text-primary-foreground mb-6"
+          <h1
+            style={{ "--rise-y": "24px", "--rise-delay": "0.2s", "--rise-duration": "0.9s" } as React.CSSProperties}
+            className="rise-move text-display-2xl text-primary-foreground mb-6"
           >
             STA Corporate Solutions
             <br />
             <span className="bg-gradient-to-r from-secondary via-secondary to-primary-foreground bg-clip-text text-transparent">
               Lorry, Truck &amp; Trailer Transport
             </span>
-          </motion.h1>
+          </h1>
 
-          <motion.p
-            initial={{ opacity: 0, y: reduced ? 0 : 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.9, ease: easeApple, delay: 0.35 }}
-            className="text-headline text-primary-foreground/85 max-w-2xl mx-auto mb-3"
+          <p
+            style={{ "--rise-y": "16px", "--rise-delay": "0.35s", "--rise-duration": "0.9s" } as React.CSSProperties}
+            className="rise-move text-headline text-primary-foreground/85 max-w-2xl mx-auto mb-3"
           >
             Transport service excellence since 1982 — local Coimbatore district trips and outbound routes to Kerala and Karnataka.
-          </motion.p>
-          <motion.p
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 1, ease: easeApple, delay: 0.5 }}
-            className="text-sm md:text-base text-primary-foreground/60 mb-12 tracking-tight"
+          </p>
+          <p
+            style={{ "--rise-y": "0px", "--rise-delay": "0.5s", "--rise-duration": "1s" } as React.CSSProperties}
+            className="rise text-sm md:text-base text-primary-foreground/60 mb-12 tracking-tight"
           >
             Origin: Coimbatore · Routes confirmed per booking
-          </motion.p>
+          </p>
 
-          <motion.div
-            initial={{ opacity: 0, y: reduced ? 0 : 12 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, ease: easeApple, delay: 0.6 }}
-            className="flex flex-col sm:flex-row gap-3 justify-center mb-16"
+          <div
+            style={{ "--rise-y": "12px", "--rise-delay": "0.6s", "--rise-duration": "0.8s" } as React.CSSProperties}
+            className="rise flex flex-col sm:flex-row gap-3 justify-center mb-16"
           >
             <a href="tel:+919443033055">
               <Button
@@ -114,14 +99,12 @@ export function HeroSection() {
                 WhatsApp Us
               </Button>
             </a>
-          </motion.div>
+          </div>
 
           {/* Service shortcuts */}
-          <motion.div
-            initial={{ opacity: 0, y: reduced ? 0 : 24 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 1, ease: easeApple, delay: 0.8 }}
-            className="grid grid-cols-1 sm:grid-cols-3 gap-3"
+          <div
+            style={{ "--rise-y": "24px", "--rise-delay": "0.8s", "--rise-duration": "1s" } as React.CSSProperties}
+            className="rise grid grid-cols-1 sm:grid-cols-3 gap-3"
           >
             {verticals.map((v) => (
               <Link
@@ -141,18 +124,16 @@ export function HeroSection() {
                 <p className="text-[11.5px] text-primary-foreground/75 leading-snug">{v.desc}</p>
               </Link>
             ))}
-          </motion.div>
+          </div>
         </div>
       </div>
 
-      <motion.div
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ delay: 1.4, duration: 1 }}
-        className="absolute bottom-6 left-1/2 -translate-x-1/2 text-primary-foreground/40 text-[10px] tracking-[0.3em] uppercase"
+      <div
+        style={{ "--rise-y": "0px", "--rise-delay": "1.4s", "--rise-duration": "1s" } as React.CSSProperties}
+        className="rise absolute bottom-6 left-1/2 -translate-x-1/2 text-primary-foreground/40 text-[10px] tracking-[0.3em] uppercase"
       >
         Scroll
-      </motion.div>
+      </div>
     </section>
   );
 }

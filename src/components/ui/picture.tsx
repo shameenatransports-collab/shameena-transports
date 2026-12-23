@@ -100,84 +100,34 @@ export function Picture({
 
 interface BackgroundPictureProps {
   src: string;
-  webpSrc?: string;
+  /** Smaller versions for phones, e.g. "480.webp 480w, 800.webp 800w, 1600.webp 1600w". */
+  srcSet?: string;
   alt?: string;
   className?: string;
   overlayClassName?: string;
   children?: React.ReactNode;
-  priority?: boolean;
 }
 
 /**
- * Background image component with WebP support
- * Provides a fallback gradient while loading
+ * Full-bleed background photo for a page banner. A real <img> (not a CSS background) so the browser
+ * picks the right size for the screen and starts it as soon as the page's HTML is built.
  */
-export function BackgroundPicture({
-  src,
-  webpSrc,
-  alt = "",
-  className,
-  overlayClassName,
-  children,
-  priority = false,
-}: BackgroundPictureProps) {
-  const [isLoaded, setIsLoaded] = useState(false);
-  const [supportsWebP, setSupportsWebP] = useState(true);
-
-  useEffect(() => {
-    // Check WebP support
-    const checkWebP = async () => {
-      const webpData = "data:image/webp;base64,UklGRh4AAABXRUJQVlA4TBEAAAAvAAAAAAfQ//73v/+BiOh/AAA=";
-      const img = new Image();
-      img.onload = () => setSupportsWebP(true);
-      img.onerror = () => setSupportsWebP(false);
-      img.src = webpData;
-    };
-    checkWebP();
-  }, []);
-
-  useEffect(() => {
-    const webpPath = webpSrc || src.replace(/\.(jpg|jpeg|png)$/i, ".webp");
-    const imagePath = supportsWebP ? webpPath : src;
-    
-    const img = new Image();
-    img.src = imagePath;
-    img.onload = () => setIsLoaded(true);
-    img.onerror = () => {
-      // Fallback to original if WebP fails
-      if (supportsWebP) {
-        const fallbackImg = new Image();
-        fallbackImg.src = src;
-        fallbackImg.onload = () => setIsLoaded(true);
-      }
-    };
-  }, [src, webpSrc, supportsWebP]);
-
-  const webpPath = webpSrc || src.replace(/\.(jpg|jpeg|png)$/i, ".webp");
-  const imagePath = supportsWebP ? webpPath : src;
-
+export function BackgroundPicture({ src, srcSet, alt = "", className, overlayClassName, children }: BackgroundPictureProps) {
   return (
     <div className={cn("relative", className)}>
-      {/* Fallback background */}
       <div className="absolute inset-0 bg-primary" />
-      
-      {/* Background image */}
-      <div
-        className={cn(
-          "absolute inset-0 bg-cover bg-center bg-no-repeat transition-opacity duration-500",
-          isLoaded ? "opacity-100" : "opacity-0"
-        )}
-        style={{ backgroundImage: `url(${imagePath})` }}
-        role="img"
-        aria-label={alt}
+      <img
+        src={src}
+        srcSet={srcSet}
+        sizes="100vw"
+        alt={alt}
+        width={1600}
+        height={900}
+        decoding="async"
+        className="absolute inset-0 h-full w-full object-cover"
+        {...({ fetchpriority: "high" } as React.ImgHTMLAttributes<HTMLImageElement>)}
       />
-
-      {/* Optional overlay */}
-      {overlayClassName && (
-        <div className={cn("absolute inset-0", overlayClassName)} />
-      )}
-
-      {/* Content */}
+      {overlayClassName && <div className={cn("absolute inset-0", overlayClassName)} />}
       {children}
     </div>
   );

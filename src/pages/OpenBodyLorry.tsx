@@ -6,6 +6,8 @@ import { CTASection } from "@/components/home/CTASection";
 import { BackgroundPicture } from "@/components/ui/picture";
 import { ServiceFAQ } from "@/components/seo/ServiceFAQ";
 import fleetBg from "@/assets/fleet-bg.webp";
+import fleetBg800 from "@/assets/fleet-bg-800.webp";
+import fleetBg480 from "@/assets/fleet-bg-480.webp";
 import { createBreadcrumbSchema, openBodyLorrySchema } from "@/lib/structured-data";
 import { CITIES } from "@/lib/seo/cities";
 
@@ -115,6 +117,7 @@ const OpenBodyLorry = () => {
       <Layout>
         <BackgroundPicture
           src={fleetBg}
+          srcSet={`${fleetBg480} 480w, ${fleetBg800} 800w, ${fleetBg} 1600w`}
           alt="Goods lorry, STA Corporate Solutions, Coimbatore"
           className="relative isolate min-h-[70svh] flex items-center overflow-hidden"
           overlayClassName="bg-gradient-to-b from-primary/85 via-primary/80 to-primary/95"
