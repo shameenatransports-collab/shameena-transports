@@ -23,7 +23,7 @@ export function WhyChooseUs() {
       <div className="container mx-auto px-4 relative">
         <ScrollReveal>
           <div className="max-w-3xl mx-auto text-center mb-16 md:mb-20">
-            <p className="text-eyebrow text-secondary mb-5">Why STA</p>
+            <p className="text-eyebrow text-accent-bright mb-5">Why STA</p>
             <h2 className="text-display-xl mb-6">
               44+ years in transport,
               <br />
@@ -41,7 +41,7 @@ export function WhyChooseUs() {
               <ScrollRevealItem key={f.title}>
                 <div className="bg-primary p-8 md:p-10 h-full transition-colors duration-500 ease-apple hover:bg-primary-foreground/[0.04]">
                   <div className="w-11 h-11 rounded-xl bg-secondary/15 flex items-center justify-center mb-5">
-                    <f.icon className="h-5 w-5 text-secondary" strokeWidth={2} />
+                    <f.icon className="h-5 w-5 text-accent-bright" strokeWidth={2} />
                   </div>
                   <h3 className="text-lg font-semibold tracking-tight mb-2">{f.title}</h3>
                   <p className="text-sm text-primary-foreground/65 leading-relaxed">{f.description}</p>

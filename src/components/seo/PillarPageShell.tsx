@@ -138,7 +138,7 @@ export function PillarPageShell({
                 {heroAccent && (
                   <>
                     <br />
-                    <span className="bg-gradient-to-r from-secondary via-secondary to-primary-foreground bg-clip-text text-transparent">
+                    <span className="bg-gradient-to-r from-accent-bright via-accent-bright to-primary-foreground bg-clip-text text-transparent">
                       {heroAccent}
                     </span>
                   </>

@@ -38,7 +38,7 @@ export function Footer() {
           {/* Company */}
           <div className="lg:col-span-2 space-y-5">
             <div className="flex items-center gap-2.5">
-              <img src={logo} alt="STA Corporate Solutions" className="h-10 w-auto bg-card rounded-lg p-1" />
+              <img src={logo} alt="STA Corporate Solutions" width={60} height={40} loading="lazy" decoding="async" className="h-10 w-auto bg-card rounded-lg p-1" />
               <div className="leading-tight tracking-tight">
                 <div className="font-semibold text-base">STA</div>
                 <div className="text-sm text-primary-foreground/70">Corporate Solutions</div>
@@ -57,8 +57,8 @@ export function Footer() {
               <div className="flex items-start gap-3">
                 <Phone className="h-4 w-4 flex-shrink-0 opacity-70" />
                 <div className="flex min-w-0 flex-wrap gap-x-3 gap-y-1 text-sm text-primary-foreground/80">
-                  <a href="tel:+919443033055" className="hover:text-secondary transition-colors">+91 94430 33055</a>
-                  <a href="tel:+919047721209" className="hover:text-secondary transition-colors">+91 90477 21209</a>
+                  <a href="tel:+919443033055" className="hover:text-accent-bright transition-colors">+91 94430 33055</a>
+                  <a href="tel:+919047721209" className="hover:text-accent-bright transition-colors">+91 90477 21209</a>
                 </div>
               </div>
               <div className="flex items-center gap-3">
@@ -76,7 +76,7 @@ export function Footer() {
                 <li key={link.href}>
                   <Link
                     to={link.href}
-                    className="text-sm text-primary-foreground/80 hover:text-secondary transition-colors duration-300 ease-apple flex items-center gap-2"
+                    className="text-sm text-primary-foreground/80 hover:text-accent-bright transition-colors duration-300 ease-apple flex items-center gap-2"
                   >
                     <link.icon className="h-3.5 w-3.5 opacity-70" />
                     {link.name}
@@ -94,7 +94,7 @@ export function Footer() {
                 <li key={link.href}>
                   <Link
                     to={link.href}
-                    className="text-sm text-primary-foreground/80 hover:text-secondary transition-colors duration-300 ease-apple"
+                    className="text-sm text-primary-foreground/80 hover:text-accent-bright transition-colors duration-300 ease-apple"
                   >
                     {link.name}
                   </Link>
@@ -111,7 +111,7 @@ export function Footer() {
                 <li key={area}>
                   <Link
                     to={`/transportation/${area.toLowerCase()}`}
-                    className="text-sm text-primary-foreground/80 hover:text-secondary transition-colors duration-300 ease-apple"
+                    className="text-sm text-primary-foreground/80 hover:text-accent-bright transition-colors duration-300 ease-apple"
                   >
                     {area}
                   </Link>
@@ -123,7 +123,7 @@ export function Footer() {
 
         {/* Bottom */}
         <div className="mt-16 pt-8 border-t border-primary-foreground/10">
-          <p className="text-xs text-primary-foreground/50 text-center mb-5 leading-relaxed max-w-4xl mx-auto">
+          <p className="text-xs text-primary-foreground/75 text-center mb-5 leading-relaxed max-w-4xl mx-auto">
             STA Corporate Solutions — Goods Transport, Trucks on Hire, Loaders & Packers and Factory Shifting in Coimbatore district, Tamil Nadu.
           </p>
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">

@@ -135,7 +135,7 @@ export function LeadEnquiryForm({ city, route = "", service = "" }: { city?: str
               </Button>
             </a>
           </div>
-          <p className="text-[11px] text-muted-foreground/70 text-center">
+          <p className="text-[11px] text-muted-foreground text-center">
             By submitting you consent to STA Corporate Solutions contacting you about this enquiry, under the DPDP Act 2023. Withdraw anytime via{" "}
             <a href="/data-request" className="underline hover:text-foreground">Data Request</a>.
           </p>
