@@ -77,7 +77,7 @@ Outbound origin: Coimbatore, Tamil Nadu. Destinations are not branches. Vehicle,
 
 ## Coimbatore search-intent pages (lorry, truck and trailer)
 
-Pages written around what buyers search: hire, rent, booking, transporters, factories, builders, contractors, traders and house shifting. No prices published; no cargo insurance; return loads on availability only.
+Pages written around what buyers search: hire, rent, booking, transporters, factories, builders, contractors, traders and house shifting. No published price list: every trip is quoted on enquiry, with best prices in the market, guaranteed. No cargo insurance; return loads on availability only.
 
 - https://sta-corporate.in/lorry-on-hire-coimbatore (Lorry on Hire and Rent in Coimbatore)
 - https://sta-corporate.in/truck-on-hire-coimbatore (Truck on Hire and Rent in Coimbatore)
