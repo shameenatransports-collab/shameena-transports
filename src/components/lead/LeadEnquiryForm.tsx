@@ -89,6 +89,7 @@ export function LeadEnquiryForm({ city, route = "", service = "" }: { city?: str
           </div>
           <div>
             <h2 className="text-xl font-semibold text-foreground">Quick Enquiry</h2>
+            <p className="text-sm text-muted-foreground">Quote on enquiry · Best prices in the market, guaranteed.</p>
           </div>
         </div>
 
