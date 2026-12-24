@@ -53,5 +53,7 @@ test("no page asks Google Fonts or loads analytics before the page", () => {
   const html = readFileSync("index.html", "utf8");
   expect(html).not.toContain("fonts.googleapis.com");
   expect(html).not.toMatch(/<script src="https:\/\/analytics\.ahrefs\.com/);
-  for (const w of [400, 500, 600, 700]) expect(existsSync(`public/fonts/work-sans-${w}.woff2`)).toBe(true);
+  for (const w of [400, 500, 600, 700]) expect(existsSync(`src/assets/fonts/work-sans-${w}.woff2`)).toBe(true);
+  expect(html).toContain('href="/src/assets/fonts/work-sans-400.woff2"');
+  expect(html).not.toMatch(/"\/(hero-bg[\w-]*\.webp|fonts\/work-sans)/);
 });

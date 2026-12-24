@@ -132,7 +132,7 @@ const OpenBodyLorry = () => {
               <h1 className="text-display-2xl text-primary-foreground mb-6">
                 Open-body lorry transport
                 <br />
-                <span className="bg-gradient-to-r from-secondary via-secondary to-primary-foreground bg-clip-text text-transparent">
+                <span className="bg-gradient-to-r from-accent-bright via-accent-bright to-primary-foreground bg-clip-text text-transparent">
                   for Coimbatore industries.
                 </span>
               </h1>
@@ -144,7 +144,7 @@ const OpenBodyLorry = () => {
           </div>
         </BackgroundPicture>
 
-        <section className="py-8 sm:py-12 bg-accent">
+        <section className="py-8 sm:py-12 bg-accent-bright">
           <div className="container mx-auto px-4">
             <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-x-8 gap-y-6">
               {features.map((feature) => (
@@ -154,7 +154,7 @@ const OpenBodyLorry = () => {
                   </div>
                   <div className="min-w-0 flex-1">
                     <div className="text-sm sm:text-base font-semibold text-foreground">{feature.title}</div>
-                    <div className="mt-1 text-sm leading-relaxed text-foreground/80">{feature.description}</div>
+                    <div className="mt-1 text-sm leading-relaxed text-foreground">{feature.description}</div>
                   </div>
                 </div>
               ))}

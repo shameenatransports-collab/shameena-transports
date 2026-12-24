@@ -50,14 +50,15 @@
     <meta name="audience" content="India" />
     <meta name="theme-color" content="#1e3a5f" />
 
-    <!-- Work Sans is served from this site (src/index.css); start the regular weight early -->
-    <link rel="preload" href="/fonts/work-sans-400.woff2" as="font" type="font/woff2" crossorigin />
+    <!-- Work Sans is bundled from src/assets/fonts (src/index.css); start the regular weight early.
+         /src/assets/... paths here are rewritten to the hashed, long-cached files at build time. -->
+    <link rel="preload" href="/src/assets/fonts/work-sans-400.woff2" as="font" type="font/woff2" crossorigin />
     <!-- Homepage hero image: start the download before the JS bundle runs -->
     <script>
       if (location.pathname === "/") {
         var l = document.createElement("link");
-        l.rel = "preload"; l.as = "image"; l.href = "/hero-bg.webp";
-        l.setAttribute("imagesrcset", "/hero-bg-480.webp 480w, /hero-bg-800.webp 800w, /hero-bg.webp 1600w");
+        l.rel = "preload"; l.as = "image"; l.href = "/src/assets/hero-bg.webp";
+        l.setAttribute("imagesrcset", "/src/assets/hero-bg-480.webp 480w, /src/assets/hero-bg-800.webp 800w, /src/assets/hero-bg.webp 1600w");
         l.setAttribute("imagesizes", "100vw");
         l.setAttribute("fetchpriority", "high");
         document.head.appendChild(l);

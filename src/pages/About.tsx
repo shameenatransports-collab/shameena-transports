@@ -72,7 +72,7 @@ const About = () => {
               <h1 className="text-display-2xl text-primary-foreground mb-6">
                 Built in Coimbatore.
                 <br />
-                <span className="bg-gradient-to-r from-secondary via-secondary to-primary-foreground bg-clip-text text-transparent">
+                <span className="bg-gradient-to-r from-accent-bright via-accent-bright to-primary-foreground bg-clip-text text-transparent">
                   Lorry transport for Coimbatore.
                 </span>
               </h1>
@@ -172,19 +172,19 @@ const About = () => {
           <div className="container mx-auto px-4">
             <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-8 text-center">
               <div>
-                <div className="text-xl sm:text-3xl lg:text-4xl font-bold text-secondary">44+</div>
+                <div className="text-xl sm:text-3xl lg:text-4xl font-bold text-accent-bright">44+</div>
                 <div className="text-primary-foreground/80 mt-2">Years in Transport</div>
               </div>
               <div>
-                <div className="text-xl sm:text-3xl lg:text-4xl font-bold text-secondary">1982</div>
+                <div className="text-xl sm:text-3xl lg:text-4xl font-bold text-accent-bright">1982</div>
 <div className="text-primary-foreground/80 mt-2">Operating Since</div>
               </div>
               <div>
-                <div className="text-xl sm:text-3xl lg:text-4xl font-bold text-secondary">Coimbatore</div>
+                <div className="text-xl sm:text-3xl lg:text-4xl font-bold text-accent-bright">Coimbatore</div>
                 <div className="text-primary-foreground/80 mt-2">Outbound Origin</div>
               </div>
               <div>
-                <div className="text-xl sm:text-3xl lg:text-4xl font-bold text-secondary">On enquiry</div>
+                <div className="text-xl sm:text-3xl lg:text-4xl font-bold text-accent-bright">On enquiry</div>
                 <div className="text-primary-foreground/80 mt-2">Route confirmation</div>
               </div>
             </div>

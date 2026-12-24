@@ -161,7 +161,7 @@ const Contact = () => {
               <h1 className="text-display-2xl text-primary-foreground mb-6">
                 Let's start
                 <br />
-                <span className="bg-gradient-to-r from-secondary via-secondary to-primary-foreground bg-clip-text text-transparent">
+                <span className="bg-gradient-to-r from-accent-bright via-accent-bright to-primary-foreground bg-clip-text text-transparent">
                   the conversation.
                 </span>
               </h1>

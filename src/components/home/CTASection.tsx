@@ -22,7 +22,7 @@ export function CTASection() {
       <div className="container mx-auto px-4 relative">
         <ScrollReveal>
           <div className="max-w-4xl mx-auto text-center">
-            <p className="text-eyebrow text-secondary mb-6">Ready when you are</p>
+            <p className="text-eyebrow text-accent-bright mb-6">Ready when you are</p>
             <h2 className="text-display-2xl mb-8">
               Let's start
               <br />

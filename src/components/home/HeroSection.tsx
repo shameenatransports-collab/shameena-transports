@@ -2,6 +2,9 @@ import { Link } from "react-router-dom";
 import { Phone, MessageCircle, ArrowUpRight, Truck, Factory } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Parallax } from "@/components/ui/parallax";
+import heroBg from "@/assets/hero-bg.webp";
+import heroBg800 from "@/assets/hero-bg-800.webp";
+import heroBg480 from "@/assets/hero-bg-480.webp";
 
 const verticals = [
   { icon: Truck, title: "Full Load Transport", href: "/full-truck-load-coimbatore", desc: "Dedicated lorry, door to door" },
@@ -17,8 +20,8 @@ export function HeroSection() {
     >
       <Parallax className="absolute inset-0 -z-10" distance={80} scaleTo={1.12}>
         <img
-          src="/hero-bg.webp"
-          srcSet="/hero-bg-480.webp 480w, /hero-bg-800.webp 800w, /hero-bg.webp 1600w"
+          src={heroBg}
+          srcSet={`${heroBg480} 480w, ${heroBg800} 800w, ${heroBg} 1600w`}
           sizes="100vw"
           alt=""
           width={1600}
@@ -54,7 +57,7 @@ export function HeroSection() {
           >
             STA Corporate Solutions
             <br />
-            <span className="bg-gradient-to-r from-secondary via-secondary to-primary-foreground bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-accent-bright via-accent-bright to-primary-foreground bg-clip-text text-transparent">
               Lorry, Truck &amp; Trailer Transport
             </span>
           </h1>
@@ -114,7 +117,7 @@ export function HeroSection() {
               >
                 <div className="flex items-start justify-between mb-3">
                   <div className="w-9 h-9 rounded-xl bg-secondary/15 flex items-center justify-center">
-                    <v.icon className="h-4 w-4 text-secondary" strokeWidth={2} />
+                    <v.icon className="h-4 w-4 text-accent-bright" strokeWidth={2} />
                   </div>
                   <ArrowUpRight className="h-3.5 w-3.5 text-primary-foreground/40 group-hover:text-primary-foreground transition-colors duration-500 ease-apple" />
                 </div>
