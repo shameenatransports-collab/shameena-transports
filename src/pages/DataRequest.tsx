@@ -60,7 +60,7 @@ const DataRequest = () => {
   const mountedAt = useRef(Date.now());
 
   const set = <K extends keyof DPRForm>(k: K, v: DPRForm[K] | string | boolean) =>
-    setForm((p) => ({ ...p, [k]: v as any }));
+    setForm((p) => ({ ...p, [k]: v as DPRForm[K] }));
 
   const validate = (): DPRForm | null => {
     const parsed = dprSchema.safeParse(form);

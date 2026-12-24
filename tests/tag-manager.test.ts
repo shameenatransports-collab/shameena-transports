@@ -11,15 +11,15 @@ const code = ts.transpileModule(source.slice(start, end), {
 }).outputText;
 
 function setup() {
-  const scripts: any[] = [];
-  const window = { dataLayer: [] as any[] };
-  const exports: any = {};
+  const scripts: Array<Record<string, unknown>> = [];
+  const window = { dataLayer: [] as unknown[] };
+  const exports: Record<string, unknown> = {};
   runInNewContext(code, {
     exports, window,
     document: {
       getElementById: (id: string) => scripts.find(s => s.id === id),
       createElement: () => ({}),
-      head: { appendChild: (script: any) => scripts.push(script) },
+      head: { appendChild: (script: Record<string, unknown>) => scripts.push(script) },
     },
   });
   return { scripts, window, init: exports.initTagManager };

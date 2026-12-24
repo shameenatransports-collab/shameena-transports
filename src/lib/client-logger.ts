@@ -100,13 +100,13 @@ class ClientLogger {
     // Mirror to native console with a recognizable prefix
     const prefix = `[STA:${level}]`;
     if (level === "error" || level === "fatal") {
-      // eslint-disable-next-line no-console
+       
       console.error(prefix, message, opts.stack || "", opts.meta || "");
     } else if (level === "warn") {
-      // eslint-disable-next-line no-console
+       
       console.warn(prefix, message, opts.meta || "");
     } else {
-      // eslint-disable-next-line no-console
+       
       console.info(prefix, message, opts.meta || "");
     }
   }

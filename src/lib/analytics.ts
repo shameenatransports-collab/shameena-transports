@@ -3,8 +3,9 @@
 
 declare global {
   interface Window {
-    gtag: (...args: any[]) => void;
-    dataLayer: any[];
+    gtag: (...args: unknown[]) => void;
+    dataLayer: unknown[];
+    GA_MEASUREMENT_ID?: string;
   }
 }
 
@@ -36,7 +37,7 @@ export const isLikelyBot = (): boolean => {
   if (_botCache !== null) return _botCache;
   try {
     // navigator.webdriver is true for Selenium / Playwright / Puppeteer in headless mode
-    if ((navigator as any).webdriver === true) return (_botCache = true);
+    if (navigator.webdriver === true) return (_botCache = true);
     if (BOT_UA_RE.test(navigator.userAgent || "")) return (_botCache = true);
     // No language usually = bot. No plugins on a desktop UA = often bot.
     if (!navigator.languages || navigator.languages.length === 0) return (_botCache = true);
@@ -49,7 +50,7 @@ export const isLikelyBot = (): boolean => {
 // Track custom events
 export const trackEvent = (
   eventName: string,
-  parameters?: Record<string, any>
+  parameters?: Record<string, unknown>
 ) => {
   if (isLikelyBot()) return;
   if (typeof window !== "undefined" && window.gtag) {
@@ -206,7 +207,7 @@ export const trackServiceInterest = (serviceName: string) => {
 // placeholder is treated as "no ID configured" so we never ship a fake ID.
 export const getGAMeasurementId = (): string | undefined => {
   const fromEnv = import.meta.env.VITE_LOVABLE_CONNECTOR_GOOGLE_ANALYTICS_API_KEY as string | undefined;
-  const fromWindow = (window as any).GA_MEASUREMENT_ID as string | undefined;
+  const fromWindow = window.GA_MEASUREMENT_ID;
   const id = fromEnv || fromWindow;
   if (!id || /^G-XXXXXXXXXX$/.test(id)) return undefined;
   return id;
@@ -222,7 +223,7 @@ export const initAnalytics = (): void => {
   if (!measurementId) return;
   _gaInitialized = true;
 
-  (window as any).GA_MEASUREMENT_ID = measurementId;
+  window.GA_MEASUREMENT_ID = measurementId;
   // The setup commands go into the queue now, so page views stay in order; the gtag.js library itself
   // is fetched once the page has loaded and the browser is idle, then sends everything queued.
   const load = () => {
@@ -249,11 +250,11 @@ export const initEngagementTracking = () => {
   if (typeof window === "undefined") return;
   if (isLikelyBot()) return; // skip listeners entirely for bots
 
-  let scrollMilestones = [25, 50, 75, 90, 100];
-  let trackedMilestones: number[] = [];
-  let startTime = Date.now();
-  let timeIntervals = [30, 60, 120, 300]; // seconds
-  let trackedTimes: number[] = [];
+  const scrollMilestones = [25, 50, 75, 90, 100];
+  const trackedMilestones: number[] = [];
+  const startTime = Date.now();
+  const timeIntervals = [30, 60, 120, 300]; // seconds
+  const trackedTimes: number[] = [];
 
   // Scroll tracking
   const handleScroll = () => {
