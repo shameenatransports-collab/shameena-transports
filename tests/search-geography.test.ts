@@ -48,6 +48,6 @@ test("AI citation references use the return-load hub and only current pages", ()
     for (const city of ["chennai", "madurai", "hosur", "salem", "tiruppur"]) expect(reference).toContain(`/transportation/from-coimbatore/${city}`);
     expect(reference).toContain("strictly subject to route availability");
     const current = enumerateAllUrls().map(entry => entry.path);
-    for (const [, path] of reference.matchAll(/https:\/\/sta-corporate\.in(\/[a-z0-9\/-]*)(?![a-z0-9.-]*\.txt)(?=[\s)\]]|$)/gm)) expect(current).toContain(path);
+    for (const [, path] of reference.matchAll(/https:\/\/sta-corporate\.in(\/[a-z0-9/-]*)(?![a-z0-9.-]*\.txt)(?=[\s)\]]|$)/gm)) expect(current).toContain(path);
   }
 });
