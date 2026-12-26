@@ -29,6 +29,12 @@ const contactInfo = [
     action: "https://wa.me/919443033055",
   },
   {
+    icon: Mail,
+    title: "Email",
+    details: ["stacbe@gmail.com"],
+    action: "mailto:stacbe@gmail.com",
+  },
+  {
     icon: MapPin,
     title: "Address",
     details: ["No 10/135-G, Gurusamy Pillai St Extn, Podanur, Coimbatore, Coimbatore South, Tamil Nadu, India, 641023"],
@@ -176,7 +182,7 @@ const Contact = () => {
         {/* Contact Info Cards */}
         <section className="py-12 bg-background">
           <div className="container mx-auto px-4">
-            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-4">
               {contactInfo.map((info, index) => (
                 <Card key={index} className="border-border hover:border-accent transition-colors">
                   <CardContent className="p-6 text-center">
