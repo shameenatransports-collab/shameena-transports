@@ -6,6 +6,7 @@ import { composeDescription } from "./meta";
 export const COIMBATORE_OFFICE_CONTENT = {
   name: "STA Corporate Solutions",
   phone: "+91 94430 33055",
+  email: "stacbe@gmail.com",
   whatsappUrl: "https://wa.me/919443033055",
   website: "https://sta-corporate.in/",
   address: "No 10/135-G, Gurusamy Pillai St Extn, Podanur, Coimbatore, Tamil Nadu 641023",
