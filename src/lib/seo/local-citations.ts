@@ -100,6 +100,7 @@ export function citationBusinessSchema() {
     "@id": `${office.website}#localbusiness`,
     name: office.name,
     telephone: office.phone,
+    email: office.email,
     url: office.website,
     foundingDate: "1982",
     image: `${office.website}logo.png`,

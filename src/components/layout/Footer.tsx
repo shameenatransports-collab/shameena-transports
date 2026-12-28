@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Phone, MapPin, Clock, Truck, Factory } from "lucide-react";
+import { Phone, Mail, MapPin, Clock, Truck, Factory } from "lucide-react";
 import logo from "@/assets/sta-logo.webp";
 
 const serviceLinks = [
@@ -60,6 +60,10 @@ export function Footer() {
                   <a href="tel:+919443033055" className="hover:text-accent-bright transition-colors">+91 94430 33055</a>
                   <a href="tel:+919047721209" className="hover:text-accent-bright transition-colors">+91 90477 21209</a>
                 </div>
+              </div>
+              <div className="flex items-center gap-3">
+                <Mail className="h-4 w-4 flex-shrink-0 opacity-70" />
+                <a href="mailto:stacbe@gmail.com" className="text-sm text-primary-foreground/80 hover:text-accent-bright transition-colors">stacbe@gmail.com</a>
               </div>
               <div className="flex items-center gap-3">
                 <Clock className="h-4 w-4 flex-shrink-0 opacity-70" />

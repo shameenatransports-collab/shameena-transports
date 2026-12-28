@@ -48,9 +48,9 @@ export default function LocalCitations() {
             <dl className="grid md:grid-cols-3 gap-8 text-foreground">
               <div><dt className="text-sm text-muted-foreground mb-2">Business name</dt><dd className="font-semibold">{office.name}</dd></div>
               <div><dt className="text-sm text-muted-foreground mb-2">Office address</dt><dd><address className="not-italic leading-relaxed">{office.address}</address></dd></div>
-              <div><dt className="text-sm text-muted-foreground mb-2">Phone / WhatsApp</dt><dd><a href="tel:+919443033055" className="text-primary underline">{office.phone}</a></dd><dt className="text-sm text-muted-foreground mt-4 mb-2">Website</dt><dd><a href={office.website} className="text-primary underline">sta-corporate.in</a></dd></div>
+              <div><dt className="text-sm text-muted-foreground mb-2">Phone / WhatsApp</dt><dd><a href="tel:+919443033055" className="text-primary underline">{office.phone}</a></dd><dt className="text-sm text-muted-foreground mt-4 mb-2">Email</dt><dd><a href={`mailto:${office.email}`} className="text-primary underline">{office.email}</a></dd><dt className="text-sm text-muted-foreground mt-4 mb-2">Website</dt><dd><a href={office.website} className="text-primary underline">sta-corporate.in</a></dd></div>
             </dl>
-            <p className="text-sm text-muted-foreground mt-8">These business details match the managed Google Business Profile. The Maps link is an address search, not confirmation that Google verification is complete.</p>
+            <p className="text-sm text-muted-foreground mt-8">Use these exact details on every directory listing. The Maps link is an address search, not a verified Google listing.</p>
             <div className="flex flex-wrap gap-4 mt-6">
               <Button asChild variant="outline"><a href={OFFICE_MAPS_URL} target="_blank" rel="noopener noreferrer"><MapPin className="h-4 w-4 mr-2" />Find the Podanur office</a></Button>
               <Button asChild><a href={`${office.whatsappUrl}?text=${encodeURIComponent("Hello STA, I’m enquiring about transport from your Podanur office. Please confirm availability.")}`} target="_blank" rel="noopener noreferrer"><MessageCircle className="h-4 w-4 mr-2" />WhatsApp enquiry</a></Button>

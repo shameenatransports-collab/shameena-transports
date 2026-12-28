@@ -13,12 +13,14 @@ export const organizationSchema = {
   "logo": "https://sta-corporate.in/logo.png",
   "description": "STA Corporate Solutions — lorry transport since 1982 (44+ years) for businesses in Coimbatore district, headquartered in Coimbatore.",
   "foundingDate": "1982",
+  "email": "stacbe@gmail.com",
   "slogan": "Lorry Transport Since 1982 · Coimbatore",
   "address": citationBusinessSchema().address,
   "contactPoint": [
     {
       "@type": "ContactPoint",
       "telephone": "+91-94430-33055",
+      "email": "stacbe@gmail.com",
       "contactType": "customer service",
       "areaServed": ["Coimbatore", "Chennai", "Madurai", "Hosur", "Salem", "Tiruppur", "Kerala", "Karnataka"],
       "availableLanguage": ["English", "Tamil"]
