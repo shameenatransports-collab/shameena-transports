@@ -4,7 +4,7 @@
 export const LANES_HUB_PATH = "/transportation/from-coimbatore";
 export const RETURN_AVAILABILITY = "Return loads are strictly subject to route availability and vehicle suitability; never guaranteed.";
 export const VEHICLES = [
-  { slug: "lorry", name: "Lorry", cargo: "bagged building material, steel, textile bales and crated engineering goods", limit: "Open-body lorries are not suitable for containers, loose sand or gravel, liquids, temperature-controlled goods or oversize machinery." },
+  { slug: "lorry", name: "Lorry", cargo: "bagged building material, steel, textile bales and crated engineering goods", limit: "Open-body lorries are not suitable for containers, loose sand or gravel, liquids, temperature-controlled goods or oversize machinery. Loose sand, gravel and soil go by tipper lorry instead." },
   { slug: "truck", name: "Truck", cargo: "packed commercial goods, pipes, pumps, motors and warehouse stock", limit: "12-wheeler, 14-wheeler and 40 ft open-truck requests are checked against the allotted vehicle, permitted load and cargo dimensions." },
   { slug: "trailer", name: "Trailer", cargo: "company equipment shifting, machinery and construction material", limit: "Trailer suitability, loading equipment, permitted load and route access must be checked per booking; no size or capacity is promised." },
 ] as const;
