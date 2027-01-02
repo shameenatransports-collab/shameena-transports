@@ -57,7 +57,7 @@ export const PILLARS: Pillar[] = [
         keywords: ["open body lorry", "open truck on hire", "open body truck booking", "goods lorry", "lorry booking", "open lorry transport"],
         benefits: ["Side and rear loading", "Tarpaulin cover for weather-sensitive cargo", "Suited to long and bulky items", "Vehicle and load confirmed per booking"],
         tell: ["Pickup and delivery addresses", "Cargo type, weight and packing", "Longest item length, if any", "Loading and unloading help needed", "Preferred date and time"],
-        caution: "Not suited to containers, loose sand or gravel, liquids, temperature-controlled goods or oversize machinery.",
+        caution: "Not suited to containers, loose sand or gravel, liquids, temperature-controlled goods or oversize machinery. Loose sand, gravel and soil go by tipper lorry instead.",
         faqs: [
           { q: "How do I book an open-body lorry in Coimbatore?", a: "Call or WhatsApp +91 94430 33055 with pickup, destination, cargo and date. Vehicle, load and freight are confirmed per booking." },
           { q: "Do you quote a fixed price?", a: "No fixed rate card. Freight depends on distance, cargo weight, loading and unloading time, and waiting. You get a quote after sharing the details." },
@@ -160,7 +160,7 @@ export const PILLARS: Pillar[] = [
         keywords: ["cement transport", "cement lorry", "cement bag transport", "building material lorry"],
         benefits: ["Flat, stable loading of bags", "Tarpaulin cover against rain", "Delivery to site or godown", "Loading and unloading help on request"],
         tell: ["Number of bags and total weight", "Loading point (dealer, godown or plant)", "Site access for a lorry", "Who will unload", "Delivery date"],
-        caution: "Cement bags are suitable. Loose sand and gravel are not suited to our vehicles.",
+        caution: "Cement bags go by open-body lorry. Loose sand and gravel go by tipper lorry, arranged separately.",
         faqs: [{ q: "Is cement protected from rain on the lorry?", a: "Bags are sheeted with tarpaulin. Tell us if the trip is in wet weather so extra cover is arranged." }],
       },
       {

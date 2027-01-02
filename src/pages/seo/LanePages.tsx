@@ -32,6 +32,7 @@ export default function LanePages() {
       { q: `What goods are sent from Coimbatore to ${destination.name}?`, a: destination.context },
       { q: `What should I confirm before a ${destination.name} delivery?`, a: `${destination.preparation} ${destination.name} is a delivery destination, not an STA branch.` },
       { q: `What is the Coimbatore to ${destination.name} lorry service phone number?`, a: "Call or WhatsApp +91 94430 33055, or sales on +91 90477 21209, Monday to Saturday, 9 AM to 7 PM." },
+      { q: `Is there a regular lorry service from Coimbatore to ${destination.name}?`, a: `Yes. Regular and daily lorry service from Coimbatore to ${destination.name} is arranged for repeat dispatches. Share how often you dispatch, the cargo and the delivery points on +91 94430 33055 to set it up.` },
       { q: `What are the Coimbatore to ${destination.name} lorry service rates?`, a: "Quote on enquiry: there is no fixed rate card. Best prices in the market, guaranteed. The freight depends on the vehicle, cargo, weight, loading time and date." },
     ] : [{ q: "Where do outbound trips originate?", a: intro }]),
     ...(hasReturn ? [{ q: destination ? `Is there ${destination.name} to Coimbatore lorry transport?` : "Are inbound return loads guaranteed?", a: `No. ${RETURN_AVAILABILITY} Enquiries are for vehicles returning from Chennai, Madurai, Hosur, Salem, Tiruppur, Kerala or Karnataka towards Coimbatore, not fixed departures.` }] : []),

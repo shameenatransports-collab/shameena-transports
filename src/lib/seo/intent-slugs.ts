@@ -5,6 +5,8 @@ export const INTENT_SLUGS = [
   "truck-on-hire-coimbatore",
   "trailer-on-hire-coimbatore",
   "lorry-rent-per-km-coimbatore",
+  "mini-truck-eicher-coimbatore",
+  "tipper-lorry-coimbatore",
   "full-truck-load-coimbatore",
   "transporters-in-coimbatore",
   "goods-transport-service-coimbatore",
