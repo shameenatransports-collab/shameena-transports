@@ -78,7 +78,7 @@ export function localPageContent(pillar: Pillar, city: City) {
   const local = LOCAL_CONTEXT[city.slug];
   const heritage = practiceHeritage(pillar.id);
   const headings: Record<string, string> = {
-    transportation: city.slug === "coimbatore" ? "Transport & Road Logistics in Coimbatore" : `Lorry Transport in ${city.name}`,
+    transportation: city.slug === "coimbatore" ? "Transport & Road Logistics in Coimbatore" : `Lorry Transport and Lorry Booking in ${city.name}`,
   };
   const preparation: Record<string, string[]> = {
     transportation: ["Pickup and delivery addresses, including site access", "Cargo type, weight, dimensions and packaging", "Preferred loading date and loading/unloading arrangements"],
@@ -89,9 +89,9 @@ export function localPageContent(pillar: Pillar, city: City) {
   const heading = headings[pillar.id] ?? `${pillar.name} in ${city.name}`;
   return {
     heading,
-    metaTitle: city.slug === "coimbatore" ? "Coimbatore Transport & Road Logistics | Podanur | STA" : `Lorry & Truck Transport in ${city.name}, Coimbatore | STA`,
+    metaTitle: city.slug === "coimbatore" ? "Coimbatore Transport & Road Logistics | Podanur | STA" : `Lorry Transport & Lorry Booking in ${city.name} | STA`,
     metaDescription: city.slug === "coimbatore" ? "Coimbatore lorry, truck & trailer transport from Podanur since 1982. Factory cargo and routes to and from Coimbatore. Call or WhatsApp 94430 33055." : composeDescription(`Lorry, truck and trailer transport in ${city.name} for ${local?.typical ?? "packed goods"}.`, "Call or WhatsApp +91 94430 33055."),
-    intro: city.slug === "coimbatore" ? COIMBATORE_OFFICE_CONTENT.intro : `Lorry, truck and trailer enquiries in ${city.name}, Coimbatore district, coordinated from our Podanur office since 1982. Enquire about ${local?.typical ?? "packed goods"}; vehicle suitability and the loading date are confirmed individually.`,
+    intro: city.slug === "coimbatore" ? COIMBATORE_OFFICE_CONTENT.intro : `Lorry, truck and trailer enquiries in ${city.name}, Coimbatore district, coordinated from our Podanur office since 1982. Lorry booking for ${city.name} is handled by our Coimbatore booking office on +91 94430 33055; there is no separate ${city.name} office. Enquire about ${local?.typical ?? "packed goods"}; vehicle suitability and the loading date are confirmed individually.`,
     localNote: local?.planning ?? `For ${city.name} enquiries in ${city.region}, share the exact pickup and delivery addresses, cargo details and preferred date so vehicle suitability and route availability can be checked.`,
     connections: local?.connections,
     typical: local?.typical,

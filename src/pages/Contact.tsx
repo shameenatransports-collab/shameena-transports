@@ -146,7 +146,7 @@ const Contact = () => {
     <>
       <Helmet>
         <title>Coimbatore Lorry Transport Contact Number: 94430 33055 | STA</title>
-        <meta name="description" content="STA lorry transport contact number in Coimbatore: call or WhatsApp +91 94430 33055, sales +91 90477 21209, email stacbe@gmail.com. Podanur office, Mon–Sat 9 AM–7 PM." />
+        <meta name="description" content="STA lorry transport contact number in Coimbatore: call or WhatsApp +91 94430 33055, sales +91 90477 21209, email stacbe@gmail.com. Lorry booking office in Podanur, Mon–Sat 9 AM–7 PM." />
         <link rel="canonical" href="https://sta-corporate.in/contact" />
         <meta property="og:title" content="Coimbatore Lorry Transport Contact Number | STA" />
         <meta property="og:description" content="Call or WhatsApp +91 94430 33055, sales +91 90477 21209, email stacbe@gmail.com." />
@@ -176,7 +176,7 @@ const Contact = () => {
                 detailed enquiry below.
               </p>
               <div className="mt-6 max-w-2xl text-primary-foreground">
-                <h2 className="text-lg font-semibold mb-2">Lorry transport contact number, Coimbatore</h2>
+                <h2 className="text-lg font-semibold mb-2">Lorry transport contact number and booking office, Coimbatore</h2>
                 <ul className="space-y-1 text-base text-primary-foreground/90">
                   <li>Call or WhatsApp: <a href="tel:+919443033055" className="font-semibold underline underline-offset-4">+91 94430 33055</a></li>
                   <li>Sales: <a href="tel:+919047721209" className="font-semibold underline underline-offset-4">+91 90477 21209</a></li>

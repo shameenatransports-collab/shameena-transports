@@ -104,6 +104,7 @@ export const PILLARS: Pillar[] = [
           { q: "Which trucks can I hire in Coimbatore?", a: "12-wheeler and 14-wheeler trucks and open trucks with a 40 ft platform, confirmed per booking. Share your cargo and date to confirm." },
           { q: "Can I book a truck from Coimbatore to Chennai, Bangalore or Kochi?", a: "Yes, full-load trucks run to Chennai, Madurai, Hosur, Salem and Tiruppur and on Kerala and Karnataka corridors, confirmed per booking." },
           { q: "Do you serve SIDCO Kurichi and Malumichampatti units?", a: "Yes. Pickups are arranged across Coimbatore industrial areas, coordinated from Podanur." },
+          { q: "What is the truck transport contact number in Coimbatore?", a: "Call or WhatsApp +91 94430 33055, or sales on +91 90477 21209. Email stacbe@gmail.com. Office hours are Monday to Saturday, 9 AM to 7 PM." },
         ],
       },
       {
@@ -118,6 +119,7 @@ export const PILLARS: Pillar[] = [
           { q: "What does a trailer carry?", a: "Company equipment shifting and construction material are the common loads. Tell us the dimensions and weight and we confirm if a trailer suits it." },
           { q: "Can you move factory machinery out of Coimbatore?", a: "Yes, for loads a trailer can legally carry. Share the machine dimensions, weight and loading crane availability." },
           { q: "Do you run trailers to Chennai, Madurai, Hosur, Salem, Tiruppur, Kerala and Karnataka?", a: "Yes, on corridors such as Palakkad, Kochi and Bangalore, confirmed per booking." },
+          { q: "What is the trailer transport contact number in Coimbatore?", a: "Call or WhatsApp +91 94430 33055, or sales on +91 90477 21209. Email stacbe@gmail.com. Office hours are Monday to Saturday, 9 AM to 7 PM." },
         ],
       },
       {
